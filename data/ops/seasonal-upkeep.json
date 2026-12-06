@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:32:35.911Z",
+  "generatedAt": "2026-12-06T11:31:57.366Z",
   "season": "2026-27",
   "phase": "regular",
   "tipDate": "2026-10-20",
@@ -8,6 +8,11 @@
       "id": "gm-seed",
       "severity": "info",
       "detail": "GM Lab seeds under src/gm/seed stay year-locked; reseed after the draft / media day when the sim should match the new league year"
+    },
+    {
+      "id": "season-tables-stale-gp",
+      "severity": "warn",
+      "detail": "2026-27 cached player GP max 21 trails ESPN standings max 24; refresh NBA season totals on the home runner. The snapshot generatedAt alone is not a freshness check."
     }
   ]
 }

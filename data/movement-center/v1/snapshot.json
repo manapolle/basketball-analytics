@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-05",
+    "snapshotDate": "2026-12-06",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-05T11:34:11.093Z",
+    "builtAt": "2026-12-06T11:33:13.808Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 21728,
-    "latestHeadlineAt": "2026-12-05T11:33:14.000Z",
+    "headlinesScanned": 21982,
+    "latestHeadlineAt": "2026-12-06T11:30:00.000Z",
     "latestTransactionDate": "2026-12-03",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -148,7 +148,7 @@
     },
     "outlet:fadeaway-world": {
       "label": "Fadeaway World",
-      "credibility": 16
+      "credibility": 12
     },
     "outlet:sporting-news": {
       "label": "Sporting News",
@@ -605,7 +605,7 @@
         "mv-fc43e842c7eee4c2"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-09-28T13:36:03.000Z",
       "lastMeaningfulAt": "2026-10-06T13:32:26.000Z",
       "linkedPlayerIds": [
@@ -787,14 +787,13 @@
         "mv-d6c5bab8f403b81a",
         "mv-79dcf311d8fc891e",
         "mv-47146df84036823c",
-        "mv-5d311963663a27d0",
-        "mv-bc7aa3581b23f3ec",
-        "mv-a98523229d26230d"
+        "mv-beadb8027b73539f",
+        "mv-c0e97085880bf484"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-05T08:36:48.000Z",
+      "lastMeaningfulAt": "2026-12-05T13:58:00.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -807,9 +806,7 @@
         "3136195",
         "3102531",
         "4395725",
-        "3059318",
-        "4397688",
-        "3975"
+        "3059318"
       ],
       "linkedTeamIds": [
         "6",
@@ -828,9 +825,8 @@
         "21",
         "7",
         "2",
-        "22",
-        "15",
-        "3"
+        "4",
+        "15"
       ]
     },
     {
@@ -939,7 +935,7 @@
         "mv-ecd9d7ad249d8662"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-02T15:41:33.000Z",
       "lastMeaningfulAt": "2026-10-06T16:45:42.000Z",
       "linkedPlayerIds": [
@@ -1450,18 +1446,25 @@
         "mv-343d67c872f59777",
         "mv-ced8dafb21f99fef",
         "mv-950c2977b62c16cd",
-        "mv-711b218e94840dbf"
+        "mv-711b218e94840dbf",
+        "mv-7edc10a3fed9d4ef",
+        "mv-5d311963663a27d0",
+        "mv-bc7aa3581b23f3ec",
+        "mv-a98523229d26230d"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-13T01:41:37.000Z",
-      "lastMeaningfulAt": "2026-12-02T20:00:00.000Z",
+      "lastMeaningfulAt": "2026-12-05T08:36:48.000Z",
       "linkedPlayerIds": [
         "4432816",
         "3064514",
         "4396971",
         "3975",
-        "4277847"
+        "4277847",
+        "4433287",
+        "6583",
+        "4397688"
       ],
       "linkedTeamIds": [
         "16",
@@ -1470,7 +1473,10 @@
         "9",
         "5",
         "19",
-        "17"
+        "22",
+        "17",
+        "27",
+        "3"
       ]
     },
     {
@@ -2743,12 +2749,13 @@
         "mv-86b8ddf0866d1122",
         "mv-2323f9851bf83e87",
         "mv-ac4fc491fd6aa90f",
-        "mv-508e0a30fe6ef124"
+        "mv-508e0a30fe6ef124",
+        "mv-a84af5664b555cfa"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-12-04T09:47:37.000Z",
+      "lastMeaningfulAt": "2026-12-06T08:07:27.000Z",
       "linkedPlayerIds": [
         "3064440",
         "3155942",
@@ -2910,18 +2917,20 @@
     },
     {
       "id": "mv-trade-5104157-20261121",
-      "headline": "Victor Wembanyama: trade talk",
+      "headline": "Victor Wembanyama and De'Aaron Fox: trade talk",
       "primaryClaimId": "mv-1fea46641fa8d3e2",
       "claimIds": [
         "mv-1fea46641fa8d3e2",
-        "mv-3638d3c6e334fb1e"
+        "mv-3638d3c6e334fb1e",
+        "mv-47a6eb6d62a497ad"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-21T21:21:23.000Z",
-      "lastMeaningfulAt": "2026-11-25T03:43:20.000Z",
+      "lastMeaningfulAt": "2026-12-05T14:12:05.000Z",
       "linkedPlayerIds": [
-        "5104157"
+        "5104157",
+        "4066259"
       ],
       "linkedTeamIds": [
         "24"
@@ -17356,8 +17365,27 @@
       "isOriginal": false
     },
     {
+      "id": "mv-7edc10a3fed9d4ef",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "What’s Going On With Naz Reid? Shoving Brandon Miller, Shooting Struggles, And Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T17:11:25.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba/charlotte-hornets/whats-going-on-with-naz-reid-shoving-brandon-miller-shooting-struggles-and-trade-rumors",
+      "playerIds": [
+        "4396971",
+        "4433287"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
       "id": "mv-5d311963663a27d0",
-      "clusterId": "mv-trade-6442-20261001",
+      "clusterId": "mv-trade-4432816-20261013",
       "summary": "Clutch Scoops: Latest coach firings, Steph Curry injury update, trade rumors involving Anthony Davis, Trey Murphy III",
       "claimType": "trade_interest",
       "evidenceClass": "rumored",
@@ -17397,7 +17425,7 @@
     },
     {
       "id": "mv-bc7aa3581b23f3ec",
-      "clusterId": "mv-trade-6442-20261001",
+      "clusterId": "mv-trade-4432816-20261013",
       "summary": "Anthony Davis is getting linked to 1 team in trade rumors",
       "claimType": "trade_interest",
       "evidenceClass": "rumored",
@@ -17434,7 +17462,7 @@
     },
     {
       "id": "mv-a98523229d26230d",
-      "clusterId": "mv-trade-6442-20261001",
+      "clusterId": "mv-trade-4432816-20261013",
       "summary": "Trail Blazers could target Anthony Davis",
       "claimType": "trade_interest",
       "evidenceClass": "reported",
@@ -17452,6 +17480,91 @@
         "22"
       ],
       "isOriginal": false
+    },
+    {
+      "id": "mv-beadb8027b73539f",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Insider Drops Major 76ers Trade Intel as Philadelphia Looks to Address Joel Embiid Problem",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "sourceId": "reporter:jake-fischer",
+      "sourceLabel": "Basketball News, citing Jake Fischer (The Stein Line)",
+      "reporterLabel": "Jake Fischer",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-nba-insider-jake-fischer-drops-major-philadelphia-sixers-trade-intel-as-philadelphia-looks-to-address-joel-embiid-problem/",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c0e97085880bf484",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Trade Rumors: Nuggets’ Nikola Jokic Crisis, Bulls Changing Outlook & the Big Board",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-05T13:58:00.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/nba-trade-rumors-nuggets-nikola-jokic-crisis-bulls-changing-outlook-the-big-board/",
+      "playerIds": [
+        "3112335"
+      ],
+      "teamIds": [
+        "4",
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-47a6eb6d62a497ad",
+      "clusterId": "mv-trade-5104157-20261121",
+      "summary": "Victor Wembanyama Sends Clear Message on De’Aaron Fox’s Spurs Role Amid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-05T14:12:05.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-victor-wembanyama-sends-clear-message-on-deaaron-foxs-san-antonio-spurs-role-amid-trade-rumors/",
+      "playerIds": [
+        "4066259",
+        "5104157"
+      ],
+      "teamIds": [
+        "24"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-a84af5664b555cfa",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Kings find little trade interest in Sabonis, Monk, LaVine",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-06T08:07:27.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/232307-kings-find-little-trade-interest-in-sabonis-monk-lavine",
+      "playerIds": [
+        "3064440",
+        "3155942"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
     },
     {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
@@ -19040,7 +19153,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-05T11:34:11.093Z"
+      "resolvedAt": "2026-12-06T11:33:13.808Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -19078,7 +19191,16 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-05T11:34:11.093Z"
+      "resolvedAt": "2026-12-06T11:33:13.808Z"
+    },
+    {
+      "clusterId": "mv-trade-4433621-20260928",
+      "playerIds": [
+        "4433621",
+        "6583"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-06T11:33:13.808Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -19096,7 +19218,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-05T11:34:11.093Z"
+      "resolvedAt": "2026-12-06T11:33:13.808Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -19114,7 +19236,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-05T11:34:11.093Z"
+      "resolvedAt": "2026-12-06T11:33:13.808Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -19122,7 +19244,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-05T11:34:11.093Z"
+      "resolvedAt": "2026-12-06T11:33:13.808Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -19136,12 +19258,21 @@
       "suppressTradeSpeculation": false
     },
     {
+      "clusterId": "mv-contract-4431823-20261002",
+      "playerIds": [
+        "4431823",
+        "3136195"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-06T11:33:13.808Z"
+    },
+    {
       "clusterId": "mv-trade-4278078-20261005",
       "playerIds": [
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-05T11:34:11.093Z"
+      "resolvedAt": "2026-12-06T11:33:13.808Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
