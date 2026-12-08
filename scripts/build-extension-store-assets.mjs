@@ -69,7 +69,13 @@ async function screenshotPreviews() {
     for (const shot of shots) {
       const page = await browser.newPage({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
       await page.goto(shot.url, { waitUntil: "networkidle" });
-      await page.waitForTimeout(400);
+      // Wait for ESPN logos + headshots so store shots aren't blank placeholders.
+      await page.waitForFunction(() => {
+        const imgs = [...document.querySelectorAll("img.team-mark, img.headshot, img.team-choice-logo")];
+        if (!imgs.length) return true;
+        return imgs.every((img) => img.complete && img.naturalWidth > 0);
+      }, { timeout: 15000 }).catch(() => {});
+      await page.waitForTimeout(500);
       const out = join(dist, shot.file);
       await page.screenshot({ path: out, type: "png" });
       await page.close();

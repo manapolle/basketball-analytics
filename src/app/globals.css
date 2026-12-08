@@ -2572,77 +2572,77 @@ svg [data-motion-dot] {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  /* Chart hover should track the cursor. Keep entrance motion elsewhere. */
   [data-hover-item],
   [data-hover-point] {
     transition:
-      opacity 180ms ease,
-      filter 200ms ease;
+      opacity 70ms ease,
+      filter 70ms ease;
   }
 
   [data-hover-item] [data-motion-bar] {
     transition:
-      transform 220ms var(--motion-ease),
-      filter 220ms ease;
+      transform 90ms ease-out,
+      filter 90ms ease-out;
   }
 
-  [data-hover-item] :is([data-motion-mark], [data-motion-dot]) {
-    transition: transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
-  }
-
-  [data-hover-svg] [data-motion-dot] {
+  [data-hover-item] :is([data-motion-mark], [data-motion-dot]),
+  [data-hover-svg] [data-motion-dot],
+  [data-compare-chart] [data-motion-dot],
+  .compare-snapshot [data-hover-svg] [data-motion-dot] {
     transition:
-      transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1),
-      opacity 180ms ease,
-      filter 180ms ease;
+      transform 90ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      opacity 70ms ease,
+      filter 70ms ease;
   }
 
   [data-hover-guide] {
-    transition: opacity 160ms ease;
+    transition: opacity 80ms ease;
   }
 
   .chart-hover-tip {
     transition:
-      opacity 140ms ease,
-      translate 200ms var(--motion-ease),
-      scale 200ms var(--motion-ease);
+      opacity 60ms ease,
+      translate 90ms var(--motion-ease),
+      scale 90ms var(--motion-ease);
   }
 
   .chart-hover-tip[data-glide] {
     transition:
-      opacity 140ms ease,
-      translate 200ms var(--motion-ease),
-      scale 200ms var(--motion-ease),
-      left 180ms var(--motion-ease),
-      top 180ms var(--motion-ease);
+      opacity 50ms ease,
+      translate 80ms var(--motion-ease),
+      scale 80ms var(--motion-ease),
+      left 70ms var(--motion-ease),
+      top 70ms var(--motion-ease);
   }
 
   .chart-snap-mark,
   .chart-snap-tip {
     transition:
-      opacity 120ms ease,
-      scale 160ms var(--motion-ease);
+      opacity 80ms ease,
+      scale 100ms var(--motion-ease);
   }
 
   .chart-snap-mark[data-glide],
   .chart-snap-tip[data-glide] {
     transition:
-      opacity 120ms ease,
-      scale 160ms var(--motion-ease),
-      left 170ms var(--motion-ease),
-      top 170ms var(--motion-ease),
-      translate 200ms var(--motion-ease);
+      opacity 70ms ease,
+      scale 90ms var(--motion-ease),
+      left 80ms var(--motion-ease),
+      top 80ms var(--motion-ease),
+      translate 90ms var(--motion-ease);
   }
 
   .chart-race-line,
   .chart-race-guide {
-    transition: opacity 140ms ease;
+    transition: opacity 80ms ease;
   }
 
   .chart-race-guide[data-glide] {
     transition:
-      opacity 140ms ease,
-      left 170ms var(--motion-ease),
-      top 170ms var(--motion-ease);
+      opacity 70ms ease,
+      left 80ms var(--motion-ease),
+      top 80ms var(--motion-ease);
   }
 
   @starting-style {
@@ -2653,10 +2653,10 @@ svg [data-motion-dot] {
 
   .chart-tip-float {
     transition:
-      left 160ms var(--motion-ease),
-      top 160ms var(--motion-ease),
-      opacity 140ms ease,
-      scale 180ms var(--motion-ease);
+      left 70ms var(--motion-ease),
+      top 70ms var(--motion-ease),
+      opacity 60ms ease,
+      scale 90ms var(--motion-ease);
   }
 
   @starting-style {
@@ -2671,8 +2671,8 @@ svg [data-motion-dot] {
     will-change: transform;
     transform-origin: top left;
     transition:
-      opacity 140ms ease,
-      scale 180ms var(--motion-ease);
+      opacity 60ms ease,
+      scale 90ms var(--motion-ease);
   }
 
   @starting-style {
@@ -2712,6 +2712,31 @@ svg [data-motion-dot] {
   :is([data-hover-point]:hover [data-motion-dot], [data-motion-dot][data-hover-point]:hover) {
     transform: scale(1.8);
     filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.35));
+  }
+
+  /* Dense point charts dim siblings in CSS so React never re-renders the pool. */
+  :is([data-hover-svg], [data-compare-chart]):has([data-hover-point]:hover)
+    [data-hover-point]:not([data-hover-mark]):not(:hover) {
+    opacity: 0.28;
+  }
+
+  :is([data-hover-svg], [data-compare-chart]):has([data-hover-point]:hover)
+    :is([data-hover-point]:hover, [data-hover-mark]) {
+    opacity: 1;
+  }
+
+  :is([data-hover-svg], [data-compare-chart]) [data-hover-point]:hover [data-motion-dot] {
+    transform: scale(2.1);
+    fill-opacity: 0.85;
+  }
+
+  :is([data-hover-svg], [data-compare-chart]) [data-hover-mark]:hover [data-motion-dot] {
+    transform: scale(1.35);
+  }
+
+  /* Shot / mark clouds: grow the hovered mark without a React focus pass. */
+  [data-hover-svg] [data-hover-point]:hover {
+    filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.28));
   }
 
   [data-hover-point]:hover [data-hover-guide] {
@@ -3546,7 +3571,8 @@ svg [data-motion-dot] {
   box-shadow: 0 18px 50px -20px rgb(0 0 0 / 35%);
   backdrop-filter: blur(16px) saturate(1.2);
   -webkit-backdrop-filter: blur(16px) saturate(1.2);
-  animation: home-warmup-in 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s both;
+  /* Show on the first frame so a hard load is not a blank grey void. */
+  animation: home-warmup-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
 .home-warmup__steps {
@@ -3660,13 +3686,14 @@ svg [data-motion-dot] {
   contain-intrinsic-size: auto 6.25rem;
 }
 
-/* Game shot chart: makes pop with a ripple, misses drop in and settle. */
+/* Game shot chart: markers sit in a translate(cx,cy) group at the origin.
+   Animate with scale only — CSS px translates + fill-box drift off the spot. */
 .shot-make,
 .shot-miss,
 .shot-ripple,
 .shot-latest {
-  transform-box: fill-box;
-  transform-origin: center;
+  transform-box: view-box;
+  transform-origin: 0 0;
 }
 
 .shot-make {
@@ -3713,21 +3740,18 @@ svg [data-motion-dot] {
 
 @keyframes shot-miss {
   0% {
-    transform: translateY(-1.5px) scale(1.9);
+    transform: scale(1.9);
     opacity: 0;
   }
   45% {
-    transform: translateY(0) scale(0.85);
+    transform: scale(0.85);
     opacity: 1;
   }
   70% {
-    transform: translateX(0.6px) scale(1.05);
-  }
-  85% {
-    transform: translateX(-0.4px) scale(1);
+    transform: scale(1.05);
   }
   100% {
-    transform: none;
+    transform: scale(1);
   }
 }
 

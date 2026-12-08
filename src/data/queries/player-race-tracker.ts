@@ -500,15 +500,15 @@ export const getPlayerRaceTrackerSeasonOptions = cache(
     const fromLogs = await resolvePlayerGameLogSeasons({
       minFiles: PLAYER_GAME_LOG_RACE_MIN_FILES,
     });
-    if (fromLogs.length) return fromLogs;
-    const seasons = brefAdvancedSnapshotMeta().seasons;
-    if (Array.isArray(seasons) && seasons.length) {
-      return [...seasons]
-        .filter((season) => /^\d{4}-\d{2}$/.test(season))
+  if (fromLogs.length) return fromLogs;
+  const seasons = brefAdvancedSnapshotMeta().seasons;
+  if (Array.isArray(seasons) && seasons.length) {
+    return [...seasons]
+      .filter((season) => /^\d{4}-\d{2}$/.test(season))
         .sort((a, b) => b.localeCompare(a))
         .slice(0, 8);
-    }
-    return ["2024-25", "2025-26"];
+  }
+  return ["2024-25", "2025-26"];
   }
 );
 
@@ -699,14 +699,14 @@ export const getPlayerRaceTrackerPayload = cache(
 
         if (games.length) {
           const player = buildPlayerRacePlayer({
-            playerId,
-            espnId: candidate.espnId,
-            nbaId: candidate.nbaId,
-            displayName: candidate.displayName,
-            teamId: candidate.teamId,
-            teamAbbr: candidate.teamAbbr,
-            games,
-            metric,
+          playerId,
+          espnId: candidate.espnId,
+          nbaId: candidate.nbaId,
+          displayName: candidate.displayName,
+          teamId: candidate.teamId,
+          teamAbbr: candidate.teamAbbr,
+          games,
+          metric,
             seasonTotal: playerRaceUsesSeasonOverlay(metric)
               ? candidate.total
               : null,

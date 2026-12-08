@@ -1,18 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import { Suspense } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
-import { NextIntlClientProvider } from "next-intl";
-import { getLocale, getMessages, getTranslations } from "next-intl/server";
+import { getLocale } from "next-intl/server";
 
 import { BouncingBasketball } from "@/components/brand/bouncing-basketball";
-import { OwnerThemeProvider } from "@/components/design-system/theme-provider";
-import { SportsShell } from "@/components/sports/sports-shell";
-import { SmoothScroll } from "@/components/smooth-scroll";
-import { ChartHoverTip } from "@/components/charts/chart-hover-tip";
-import { ScrollHoverGuard } from "@/components/continuity/scroll-hover-guard";
-import { SortableTables } from "@/components/continuity/sortable-tables";
-import { pickClientMessages } from "@/i18n/client-messages";
-import { LocaleNavSync } from "@/components/i18n/locale-nav-sync";
+import {
+  RootAppChrome,
+  RootAppChromeFallback,
+} from "@/components/layout/root-app-chrome";
 import { htmlLang } from "@/i18n/config";
 import {
   APP_BOOT_CRITICAL_CSS,
@@ -102,10 +98,9 @@ export default async function RootLayout({
 }: {
   children: ReactNode;
 }) {
+  // Locale only — message catalogs load inside Suspense so `#app-boot` can
+  // flush in the first HTML before the heavy i18n work finishes.
   const locale = await getLocale();
-  const allMessages = await getMessages();
-  const clientMessages = pickClientMessages(allMessages);
-  const t = await getTranslations("Common");
 
   return (
     <html
@@ -114,7 +109,7 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
       <body className="min-h-dvh min-w-0 overflow-x-clip bg-background font-sans text-base text-foreground">
-        {/* Plain <script>/<style> so standalone splash paints before first
+        {/* Plain <script>/<style> so hard-load splash paints before first
             frame; next/script beforeInteractive waits on the runtime. */}
         <script
           id="owner-theme-boot"
@@ -143,30 +138,9 @@ export default async function RootLayout({
           <div className="bb-meter" />
         </div>
         <script id="app-boot-script" dangerouslySetInnerHTML={{ __html: APP_BOOT_SCRIPT }} />
-        {/* Server Components still receive full catalogs via getTranslations.
-            Client provider gets only namespaces used by useTranslations. */}
-        <NextIntlClientProvider locale={locale} messages={clientMessages}>
-          <OwnerThemeProvider>
-            <LocaleNavSync />
-            <SmoothScroll />
-            <ChartHoverTip />
-            <ScrollHoverGuard />
-            <SortableTables />
-            <a
-              href="#main-content"
-              className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-foreground focus:px-3 focus:py-2 focus:text-background"
-            >
-              {t("skipToContent")}
-            </a>
-            <div
-              id="main-content"
-              data-sortable-tables
-              className="flex min-h-dvh min-w-0 flex-col overflow-x-clip"
-            >
-              <SportsShell>{children}</SportsShell>
-            </div>
-          </OwnerThemeProvider>
-        </NextIntlClientProvider>
+        <Suspense fallback={<RootAppChromeFallback>{children}</RootAppChromeFallback>}>
+          <RootAppChrome locale={locale}>{children}</RootAppChrome>
+        </Suspense>
       </body>
     </html>
   );

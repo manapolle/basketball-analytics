@@ -74,7 +74,7 @@ test("tags paint mid and three from located spots", () => {
   assert.equal(countTaggedPlays(tags, "paint"), 1);
 });
 
-test("tags fast break from running wording", () => {
+test("tags fast break from transition finishes, not running jumpers", () => {
   const events = [
     play({
       id: "fb",
@@ -85,9 +85,29 @@ test("tags fast break from running wording", () => {
       locX: 0,
       locY: 2,
     }),
+    play({
+      id: "pull",
+      description: "A misses running pullup jump shot",
+      isFieldGoal: true,
+      shotResult: "Missed",
+      locX: 5,
+      locY: 18,
+    }),
+    play({
+      id: "runj",
+      description: "A makes 25-foot running jump shot",
+      isFieldGoal: true,
+      shotResult: "Made",
+      actionType: "3pt",
+      points: 3,
+      locX: 0,
+      locY: 25,
+    }),
   ];
   const tags = tagPlayContexts(events, "HOM", "AWY");
   assert.equal(tags.get("fb")?.has("fastBreak"), true);
+  assert.equal(tags.get("pull")?.has("fastBreak") ?? false, false);
+  assert.equal(tags.get("runj")?.has("fastBreak") ?? false, false);
 });
 
 test("tags second chance after offensive rebound", () => {

@@ -684,6 +684,7 @@ export default async function PlayerPage({
               season={statsCtx.statsSeason}
               seasonType={seasonType}
               teamKey={teamKey}
+              seasonOptions={seasonOptions}
             />
           </Suspense>
         ) : null}

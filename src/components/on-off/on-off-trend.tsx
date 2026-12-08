@@ -81,7 +81,8 @@ export function OnOffTrendChart({ points, color }: { points: TrendPoint[]; color
             const rect = e.currentTarget.getBoundingClientRect();
             const x = ((e.clientX - rect.left) * width) / Math.max(1, rect.width);
             const i = Math.floor((x - PAD.left) / step);
-            setHover(i >= 0 && i < points.length ? i : null);
+            const next = i >= 0 && i < points.length ? i : null;
+            setHover((prev) => (prev === next ? prev : next));
           }}
           onPointerLeave={() => setHover(null)}
         >

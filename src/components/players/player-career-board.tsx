@@ -339,7 +339,7 @@ export function PlayerCareerBoard({
   fromHistory = false,
   themeMode = "historical",
   gameLogs = [],
-  chart = "games",
+  chart = "seasons",
   hideTitle = false,
   initialMetric,
   showFilters = true,
@@ -370,16 +370,25 @@ export function PlayerCareerBoard({
   useEffect(() => {
     setChartMode(chart);
   }, [chart]);
+  // Playoffs / player swaps often drop impact overlays. Don't keep a metric
+  // that has no points — that painted "DARKO is not published for these seasons."
+  useEffect(() => {
+    if (rows.some((row) => metricValue(row, metric) != null)) return;
+    const preferred =
+      initialMetric &&
+      rows.some((row) => metricValue(row, initialMetric) != null)
+        ? initialMetric
+        : defaultCareerMetric(rows);
+    if (preferred !== metric) setMetric(preferred);
+  }, [rows, initialMetric, metric]);
   const primary = useMemo(
     () =>
       PRIMARY.filter(
         (m) =>
-          m.id === "darko" ||
-          m.id === metric ||
           m.category !== "impact" ||
           rows.some((row) => metricValue(row, m.id) != null)
       ),
-    [metric, rows]
+    [rows]
   );
   const [tableCat, setTableCat] = useState<TableCategory | "all">("profile");
   const wash = brandAtmosphereColors(

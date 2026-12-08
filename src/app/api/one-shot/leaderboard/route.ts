@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 
 import { readAllTime, submitAllTime } from "@/one-shot/all-time-store";
+import {
+  MAX_JSON_BODY_BYTES,
+  contentLengthExceeds,
+} from "@/lib/abuse/limits";
 
 export const dynamic = "force-dynamic";
 
@@ -13,6 +17,9 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  if (contentLengthExceeds(request, MAX_JSON_BODY_BYTES)) {
+    return boardJson({ error: "Request body too large." }, 413);
+  }
   let body: unknown;
   try {
     body = await request.json();

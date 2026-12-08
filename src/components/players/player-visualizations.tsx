@@ -9,6 +9,7 @@ import {
 import { PlayerOnOffCard } from "@/components/players/player-on-off";
 import { PlayerPlayTypesCard } from "@/components/players/player-play-types";
 import { PlayerShotMapView } from "@/components/players/player-shot-map";
+import { PlayerShootingFilters } from "@/components/players/player-shooting-filters";
 import { getPlayerOnOff } from "@/data/runtime/on-off-snapshot";
 import {
   getLeagueShotZones,
@@ -313,7 +314,17 @@ export async function PlayerVisualizationsIsland({
           className="scroll-mt-16 flex flex-col gap-4"
           aria-label="Shooting"
         >
-          <h2 className={type.heading}>Shooting</h2>
+          <div>
+            <h2 className={type.heading}>Shooting</h2>
+            <p className={cn(type.bodySm, "mt-1 text-muted-foreground")}>
+              Shot chart, zones, and shot diet for the selected season.
+            </p>
+          </div>
+          <PlayerShootingFilters
+            seasons={seasons}
+            season={season}
+            seasonType={seasonType}
+          />
           <GlassSurface
             variant="subtle"
             effect="css"
@@ -376,7 +387,17 @@ export async function PlayerVisualizationsIsland({
         className="scroll-mt-16 flex flex-col gap-4"
         aria-label="Shooting"
       >
-        <h2 className={type.heading}>Shooting</h2>
+        <div>
+          <h2 className={type.heading}>Shooting</h2>
+          <p className={cn(type.bodySm, "mt-1 text-muted-foreground")}>
+            Shot chart, zones, and shot diet for the selected season.
+          </p>
+        </div>
+        <PlayerShootingFilters
+          seasons={seasons}
+          season={season}
+          seasonType={seasonType}
+        />
         {coverageLabel ? (
           <GlassSurface
             variant="subtle"
@@ -395,6 +416,7 @@ export async function PlayerVisualizationsIsland({
           map={map}
           seasons={seasons}
           leagueZones={getLeagueShotZones(map.season)}
+          showSeasonChips={false}
         />
         <UsageEfficiencyBlock
           playerId={playerId}
@@ -412,7 +434,17 @@ export async function PlayerVisualizationsIsland({
         className="scroll-mt-16 flex flex-col gap-4"
         aria-label="Shooting"
       >
-        <h2 className={type.heading}>Shooting</h2>
+        <div>
+          <h2 className={type.heading}>Shooting</h2>
+          <p className={cn(type.bodySm, "mt-1 text-muted-foreground")}>
+            Shot chart, zones, and shot diet for the selected season.
+          </p>
+        </div>
+        <PlayerShootingFilters
+          seasons={seasons}
+          season={season}
+          seasonType={seasonType}
+        />
         <UsageEfficiencyBlock
           playerId={playerId}
           season={season}

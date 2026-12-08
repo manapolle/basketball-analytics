@@ -337,7 +337,7 @@ export function PlayerCareerResume({
               {peakImpact.primary.season} · {peakImpact.primary.metricLabel}{" "}
               {peakImpact.primary.display}
             </Link>
-          </div>
+        </div>
           <p className={cn(type.caption, "mt-1 text-muted-foreground")}>
             {peakImpact.note}
           </p>
@@ -358,13 +358,13 @@ export function PlayerCareerResume({
           peakImpact.primary.metricId !== "bpm" ? (
             <p className={cn(type.caption, "mt-1 text-muted-foreground")}>
               BPM peak:{" "}
-              <Link
+                  <Link
                 href={peakImpact.byMetric.bpm.seasonHref}
-                className="font-semibold underline-offset-2 hover:underline"
-              >
+                    className="font-semibold underline-offset-2 hover:underline"
+                  >
                 {peakImpact.byMetric.bpm.season} ·{" "}
                 {peakImpact.byMetric.bpm.display}
-              </Link>
+                  </Link>
             </p>
           ) : null}
         </div>

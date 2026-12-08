@@ -290,6 +290,8 @@ export function startNextSeason(state: GmLeagueState): GmLeagueState {
     priorLine: player.seasonLine && player.seasonLine.gp > 0 ? player.seasonLine : player.priorLine,
     seasonLine: undefined,
     seasonPossessions: undefined,
+    // Next season: entry NBA rates no longer drive the box; sheet owns rates.
+    entryBoxWeight: 0,
   }));
   const players = [...carried, ...prospects];
   const teams = filled.teams

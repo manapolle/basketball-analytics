@@ -1,0 +1,182 @@
+{
+  "measuredAt": "2026-10-24T02:37:32.340Z",
+  "base": "https://drbl.io",
+  "results": [
+    {
+      "route": "home",
+      "path": "/",
+      "environment": "workers.dev",
+      "browser": "Chromium desktop 1280x800, no CPU/network throttle",
+      "note": "Warm-ish navigations (no browser cache clear between runs). Worker EDGE/HIT may apply. Not field CWV. Not OpenNext preview.",
+      "runs": [
+        {
+          "fcp": 1856,
+          "lcp": 6984,
+          "lcpTag": "P",
+          "lcpText": "6 of 9 from the field and 6 of 8 from three, and 2 of 2 at the line, for 20 points.",
+          "lcpUrl": null,
+          "wall": 7376,
+          "status": 200,
+          "cache": "EDGE"
+        },
+        {
+          "fcp": 1044,
+          "lcp": 4024,
+          "lcpTag": "P",
+          "lcpText": "6 of 9 from the field and 6 of 8 from three, and 2 of 2 at the line, for 20 points.",
+          "lcpUrl": null,
+          "wall": 6537,
+          "status": 200,
+          "cache": "EDGE"
+        },
+        {
+          "fcp": 1468,
+          "lcp": 4444,
+          "lcpTag": "P",
+          "lcpText": "6 of 9 from the field and 6 of 8 from three, and 2 of 2 at the line, for 20 points.",
+          "lcpUrl": null,
+          "wall": 6960,
+          "status": 200,
+          "cache": "EDGE"
+        }
+      ],
+      "median": {
+        "fcp": 1468,
+        "lcp": 4444,
+        "wall": 6960
+      }
+    },
+    {
+      "route": "explore",
+      "path": "/explore/players",
+      "environment": "workers.dev",
+      "browser": "Chromium desktop 1280x800, no CPU/network throttle",
+      "note": "Warm-ish navigations (no browser cache clear between runs). Worker EDGE/HIT may apply. Not field CWV. Not OpenNext preview.",
+      "runs": [
+        {
+          "fcp": 1268,
+          "lcp": 1268,
+          "lcpTag": "H1",
+          "lcpText": "Players",
+          "lcpUrl": null,
+          "wall": 6669,
+          "status": 200,
+          "cache": "EDGE"
+        },
+        {
+          "fcp": 244,
+          "lcp": 244,
+          "lcpTag": "H1",
+          "lcpText": "Players",
+          "lcpUrl": null,
+          "wall": 5681,
+          "status": 200,
+          "cache": "EDGE"
+        },
+        {
+          "fcp": 236,
+          "lcp": 236,
+          "lcpTag": "H1",
+          "lcpText": "Players",
+          "lcpUrl": null,
+          "wall": 5719,
+          "status": 200,
+          "cache": "EDGE"
+        }
+      ],
+      "median": {
+        "fcp": 244,
+        "lcp": 244,
+        "wall": 5719
+      }
+    },
+    {
+      "route": "standings",
+      "path": "/standings",
+      "environment": "workers.dev",
+      "browser": "Chromium desktop 1280x800, no CPU/network throttle",
+      "note": "Warm-ish navigations (no browser cache clear between runs). Worker EDGE/HIT may apply. Not field CWV. Not OpenNext preview.",
+      "runs": [
+        {
+          "fcp": 244,
+          "lcp": 860,
+          "lcpTag": "P",
+          "lcpText": "Conference standings, playoff bracket, and team efficiency. Click a team to open its profile.",
+          "lcpUrl": null,
+          "wall": 5732,
+          "status": 200,
+          "cache": "EDGE"
+        },
+        {
+          "fcp": 236,
+          "lcp": 840,
+          "lcpTag": "P",
+          "lcpText": "Conference standings, playoff bracket, and team efficiency. Click a team to open its profile.",
+          "lcpUrl": null,
+          "wall": 5728,
+          "status": 200,
+          "cache": "EDGE"
+        },
+        {
+          "fcp": 240,
+          "lcp": 856,
+          "lcpTag": "P",
+          "lcpText": "Conference standings, playoff bracket, and team efficiency. Click a team to open its profile.",
+          "lcpUrl": null,
+          "wall": 5746,
+          "status": 200,
+          "cache": "EDGE"
+        }
+      ],
+      "median": {
+        "fcp": 240,
+        "lcp": 856,
+        "wall": 5732
+      }
+    },
+    {
+      "route": "player",
+      "path": "/players/4065648",
+      "environment": "workers.dev",
+      "browser": "Chromium desktop 1280x800, no CPU/network throttle",
+      "note": "Warm-ish navigations (no browser cache clear between runs). Worker EDGE/HIT may apply. Not field CWV. Not OpenNext preview.",
+      "runs": [
+        {
+          "fcp": 1912,
+          "lcp": 2888,
+          "lcpTag": "H1",
+          "lcpText": "Player data did not finish loading.",
+          "lcpUrl": null,
+          "wall": 7398,
+          "status": 200,
+          "cache": "EDGE"
+        },
+        {
+          "fcp": 240,
+          "lcp": 1448,
+          "lcpTag": "H1",
+          "lcpText": "Player data did not finish loading.",
+          "lcpUrl": null,
+          "wall": 5727,
+          "status": 200,
+          "cache": "EDGE"
+        },
+        {
+          "fcp": 1312,
+          "lcp": 2248,
+          "lcpTag": "H1",
+          "lcpText": "Player data did not finish loading.",
+          "lcpUrl": null,
+          "wall": 6757,
+          "status": 200,
+          "cache": "EDGE"
+        }
+      ],
+      "median": {
+        "fcp": 1312,
+        "lcp": 2248,
+        "wall": 6757
+      }
+    }
+  ]
+}

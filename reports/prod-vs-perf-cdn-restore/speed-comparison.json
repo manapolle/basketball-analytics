@@ -1,0 +1,189 @@
+{
+  "note": "Perf numbers are archived lab from perf/cdn-html-cache@99a73278 on workers.dev. That branch is not separately deployed now; workers.dev serves current main. Site lab is fresh on https://drbl.io.",
+  "perf_lab": {
+    "base": "https://basketball-analytics.drbl-analytics.workers.dev",
+    "measuredAt": "2026-10-23T19:29:00.351Z",
+    "medians": {
+      "home": {
+        "fcp": 896,
+        "lcp": 4048,
+        "wall": 6384
+      },
+      "explore": {
+        "fcp": 268,
+        "lcp": 816,
+        "wall": 5725
+      },
+      "standings": {
+        "fcp": 232,
+        "lcp": 864,
+        "wall": 5702
+      },
+      "player": {
+        "fcp": 284,
+        "lcp": 1080,
+        "wall": 5804
+      }
+    }
+  },
+  "site_lab": {
+    "base": "https://drbl.io",
+    "measuredAt": "2026-10-24T03:00:57.850Z",
+    "medians": {
+      "home": {
+        "fcp": 1424,
+        "lcp": 5624,
+        "wall": 6942
+      },
+      "explore": {
+        "fcp": 1828,
+        "lcp": 2420,
+        "wall": 7307
+      },
+      "standings": {
+        "fcp": 1668,
+        "lcp": 2296,
+        "wall": 7155
+      },
+      "player": {
+        "fcp": 1284,
+        "lcp": 2248,
+        "wall": 6738
+      }
+    }
+  },
+  "wire_ttfb": [
+    {
+      "host": "site",
+      "path": "/",
+      "ttfb_med_s": 0.058,
+      "wire_bytes": 35376,
+      "runs": [
+        0.085,
+        0.056,
+        0.058
+      ]
+    },
+    {
+      "host": "site",
+      "path": "/explore/players",
+      "ttfb_med_s": 0.071,
+      "wire_bytes": 30724,
+      "runs": [
+        2.036,
+        0.071,
+        0.066
+      ]
+    },
+    {
+      "host": "site",
+      "path": "/standings",
+      "ttfb_med_s": 1.136,
+      "wire_bytes": 30047,
+      "runs": [
+        0.962,
+        1.136,
+        1.835
+      ]
+    },
+    {
+      "host": "site",
+      "path": "/players/4065648",
+      "ttfb_med_s": 0.079,
+      "wire_bytes": 36249,
+      "runs": [
+        0.079,
+        1.616,
+        0.071
+      ]
+    },
+    {
+      "host": "site",
+      "path": "/scores",
+      "ttfb_med_s": 1.068,
+      "wire_bytes": 26588,
+      "runs": [
+        1.796,
+        0.068,
+        1.068
+      ]
+    },
+    {
+      "host": "site",
+      "path": "/games/401914126",
+      "ttfb_med_s": 0.07,
+      "wire_bytes": 40943,
+      "runs": [
+        0.07,
+        0.085,
+        0.065
+      ]
+    },
+    {
+      "host": "workers",
+      "path": "/",
+      "ttfb_med_s": 0.079,
+      "wire_bytes": 34727,
+      "runs": [
+        0.641,
+        0.079,
+        0.078
+      ]
+    },
+    {
+      "host": "workers",
+      "path": "/explore/players",
+      "ttfb_med_s": 0.277,
+      "wire_bytes": 30076,
+      "runs": [
+        0.09,
+        0.277,
+        1.871
+      ]
+    },
+    {
+      "host": "workers",
+      "path": "/standings",
+      "ttfb_med_s": 0.088,
+      "wire_bytes": 29379,
+      "runs": [
+        0.071,
+        0.088,
+        0.102
+      ]
+    },
+    {
+      "host": "workers",
+      "path": "/players/4065648",
+      "ttfb_med_s": 0.082,
+      "wire_bytes": 35628,
+      "runs": [
+        0.082,
+        1.675,
+        0.069
+      ]
+    },
+    {
+      "host": "workers",
+      "path": "/scores",
+      "ttfb_med_s": 0.076,
+      "wire_bytes": 25928,
+      "runs": [
+        0.06,
+        0.942,
+        0.076
+      ]
+    },
+    {
+      "host": "workers",
+      "path": "/games/401914126",
+      "ttfb_med_s": 0.072,
+      "wire_bytes": 40269,
+      "runs": [
+        0.064,
+        0.1,
+        0.072
+      ]
+    }
+  ]
+}

@@ -151,13 +151,23 @@ export function priorSeasonBoardCatchUpNotice(
 }
 
 /**
- * Explore Players board default: keep the last completed season selected until
- * regular-season tip. After the opener, default to the current league year only
- * when a baked peer board is ready — otherwise every future tip-off would open
- * on an empty Cloudflare board until season-tables catch up.
- * Upcoming season remains pickable in the season control before tip.
+ * Explore Players board default: All seasons (current board + career search).
  */
 export function defaultExplorePlayersSeason(
+  _availableSeasons?: readonly string[],
+  _now?: Date,
+  _options?: {
+    boardReadySeasons?: readonly string[];
+  }
+): string {
+  return "ALL";
+}
+
+/**
+ * Concrete season for styles / visualizations (All is not a board year).
+ * Pre-tip and unbaked current years fall back to the last completed season.
+ */
+export function defaultExploreConcretePlayersSeason(
   availableSeasons: readonly string[],
   now = new Date(),
   options?: {
@@ -185,20 +195,26 @@ export function defaultExplorePlayersSeason(
 /**
  * Qualifying minutes for Explore. The usual 500 floor hides every opener
  * line in week 1 — drop to 0 until the campaign has had time to accumulate.
+ *
+ * `ALL` is the current board plus career name-search extras, so it must use
+ * the current league year's early-week floor — otherwise opener lines vanish
+ * behind a 500-minute gate and the board looks empty.
  */
 export function defaultExploreMinimumMinutes(
   season: string,
   now = new Date()
 ): number {
-  if (
-    !season ||
-    season.toUpperCase() === "ALL" ||
-    !isCurrentNbaSeason(season, now) ||
-    !leagueRegularSeasonHasOpened(season, now)
-  ) {
+  const key = String(season ?? "").trim();
+  if (!key || key.toUpperCase() === "ALL") {
+    return defaultExploreMinimumMinutes(
+      canonicalSeasonFromStartYear(currentNbaStartYear(now)),
+      now
+    );
+  }
+  if (!isCurrentNbaSeason(key, now) || !leagueRegularSeasonHasOpened(key, now)) {
     return DEFAULT_PLAYER_MINIMUM_MINUTES;
   }
-  const opener = firstRegularSeasonTipDate(season);
+  const opener = firstRegularSeasonTipDate(key);
   if (!opener) return DEFAULT_PLAYER_MINIMUM_MINUTES;
   const today = nbaTodayIso(now);
   const tipMs = Date.parse(`${opener}T12:00:00.000Z`);

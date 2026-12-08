@@ -162,7 +162,7 @@ export interface GmCountingLine {
   astPct?: number;
 }
 
-/** 25–99 skills. Overall is a position-weighted blend of these, not a separate stat. */
+/** 25–99 skills. Flavor the card and prospect box rates; OVR reads from O/D latent. */
 export interface GmAttributes {
   closeShot: number;
   drivingLayup: number;
@@ -291,6 +291,11 @@ export interface GmPlayer {
   nbaPlayerId?: string;
   /** Real NBA season the player entered this save with. Totals, not averages. */
   nbaSeason?: GmCountingLine;
+  /**
+   * How much `nbaSeason` still drives sim box rates (1 = full entry line, 0 = sheet attrs).
+   * Undefined means 1 at franchise start. Summer progression / next-season carry sets 0.
+   */
+  entryBoxWeight?: number;
   /**
    * DRBL/100 from the season they entered with.
    * Unset when that season has no DRBL row. Never use 0 as a stand-in.

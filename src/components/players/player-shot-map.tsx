@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, type CSSProperties } from "react";
+import { useMemo, useRef, useState, type CSSProperties } from "react";
 
 import { NbaHalfCourtLines } from "@/components/charts/nba-half-court-lines";
 import { GlassSurface } from "@/components/brand/glass-surface";
@@ -121,11 +121,14 @@ export function PlayerShotMapView({
   map,
   seasons = [],
   leagueZones = null,
+  showSeasonChips = true,
 }: {
   map: PlayerShotMap;
   seasons?: string[];
   /** League FGM/FGA by NBA zone for this season, when baked. */
   leagueZones?: LeagueShotZones | null;
+  /** When false, season lives in the tab filter bar above. */
+  showSeasonChips?: boolean;
 }) {
   const queryNav = useQueryNavOptional();
   const { surface } = useChartTheme();
@@ -133,7 +136,19 @@ export function PlayerShotMapView({
   const [showMakes, setShowMakes] = useState(true);
   const [showMisses, setShowMisses] = useState(true);
   const [mode, setMode] = useState<MapMode>("shots");
-  const [focusZone, setFocusZone] = useState<string | null>(null);
+  const courtRef = useRef<SVGSVGElement>(null);
+
+  const setFocusZone = (zone: string | null) => {
+    const svg = courtRef.current;
+    if (!svg) return;
+    svg.querySelectorAll("[data-zone-on]").forEach((el) => {
+      el.removeAttribute("data-zone-on");
+    });
+    if (!zone) return;
+    svg
+      .querySelectorAll(`[data-zone="${CSS.escape(zone)}"]`)
+      .forEach((el) => el.setAttribute("data-zone-on", ""));
+  };
 
   const makeColor = percentileSavantColor(90, surface);
   const missColor = percentileSavantColor(10, surface);
@@ -211,7 +226,7 @@ export function PlayerShotMapView({
   }
 
   const seasonChips =
-    seasons.length > 1 ? (
+    showSeasonChips && seasons.length > 1 ? (
       <div className="flex flex-wrap gap-1" role="group" aria-label="Shot map season">
         {[...seasons]
           .sort((a, b) => b.localeCompare(a))
@@ -315,6 +330,7 @@ export function PlayerShotMapView({
 
         <div className="mx-auto w-full max-w-lg">
           <svg
+            ref={courtRef}
             viewBox={`0 0 ${COURT_SVG.width} ${COURT_SVG.height}`}
             className="h-auto w-full rounded-xl bg-foreground/[0.035] text-foreground ring-1 ring-border/50"
             role="img"
@@ -330,9 +346,9 @@ export function PlayerShotMapView({
                       key={`${shot.x}-${shot.y}-${i}`}
                       data-motion-dot
                       data-hover-point
+                      data-zone={shot.zone}
                       data-tip={`${shot.made ? "Make" : "Miss"} · ${shot.dist.toFixed(0)} ft`}
                       data-tip-sub={`${shot.kind} · ${shot.zone}`}
-                      data-zone-on={focusZone && shot.zone === focusZone ? "" : undefined}
                       style={{ "--i": i % 48 } as CSSProperties}
                       cx={courtX(shot.x)}
                       cy={courtY(shot.y)}
@@ -354,9 +370,9 @@ export function PlayerShotMapView({
                       key={`${bin.x}-${bin.y}`}
                       data-motion-dot
                       data-hover-point
+                      data-zone={bin.zone}
                       data-tip={`${bin.fgm} of ${bin.fga} · ${formatPct(pct)}`}
                       data-tip-sub={`${league != null ? `League ${formatPct(league)} in ${bin.zone}` : bin.zone}${small ? " · small sample" : ""}`}
-                      data-zone-on={focusZone && bin.zone === focusZone ? "" : undefined}
                       style={{ "--i": i % 30 } as CSSProperties}
                       cx={courtX(bin.x)}
                       cy={courtY(bin.y)}

@@ -88,6 +88,26 @@
 				"limit": 60,
 				"period": 60
 			}
+		},
+		{
+			// Heavy SSR pages (/compare, /acquisitions, /ask?q=). Verify deny works in
+			// dashboard after deploy; if this namespace never trips, zone WAF RL is the backup
+			// (see docs/CLOUDFLARE_BOT_PROTECTION.md).
+			"name": "HEAVY_PAGE_RATE_LIMITER",
+			"namespace_id": "1002",
+			"simple": {
+				"limit": 30,
+				"period": 60
+			}
+		},
+		{
+			// POST /api/gm/league, one-shot leaderboard, suggestions.
+			"name": "WRITE_API_RATE_LIMITER",
+			"namespace_id": "1003",
+			"simple": {
+				"limit": 12,
+				"period": 60
+			}
 		}
 	],
 	"vars": {

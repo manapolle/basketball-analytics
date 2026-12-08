@@ -167,25 +167,36 @@ function MarginChart({
           strokeWidth={2}
           points={poly}
         />
-        {timeline.map((p, i) => {
-          const x = (p.elapsedGameTime / maxT) * w;
-          const y = mid - (p.margin / maxAbs) * (h / 2 - 8);
-          const selected =
-            activeIdx === i ||
-            (selectedEventIndex != null && p.eventIndex === selectedEventIndex);
-          return (
-            <circle
-              key={i}
-              cx={x}
-              cy={y}
-              r={selected ? 4.5 : 2.5}
-              className="fill-foreground cursor-pointer"
-              onMouseEnter={() => setHover(i)}
-              onMouseLeave={() => setHover(null)}
-              onClick={() => onSelectPoint?.(p)}
-            />
-          );
-        })}
+        <g data-hover-svg>
+          {timeline.map((p, i) => {
+            const x = (p.elapsedGameTime / maxT) * w;
+            const y = mid - (p.margin / maxAbs) * (h / 2 - 8);
+            const selected =
+              selectedEventIndex != null && p.eventIndex === selectedEventIndex;
+            return (
+              <g
+                key={i}
+                data-hover-point
+                data-hover-mark={selected ? "" : undefined}
+                transform={`translate(${x} ${y})`}
+                className="cursor-pointer"
+                onMouseEnter={() =>
+                  setHover((prev) => (prev === i ? prev : i))
+                }
+                onMouseLeave={() => setHover(null)}
+                onClick={() => onSelectPoint?.(p)}
+              >
+                <circle
+                  data-motion-dot
+                  cx={0}
+                  cy={0}
+                  r={selected ? 4.5 : 2.5}
+                  className="fill-foreground"
+                />
+              </g>
+            );
+          })}
+        </g>
       </svg>
       {active ? (
         <div className="mt-2 flex flex-wrap items-center gap-2 text-[12px] tabular-nums text-muted-foreground">

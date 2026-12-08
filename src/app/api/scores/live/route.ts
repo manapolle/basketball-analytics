@@ -31,15 +31,19 @@ export async function GET(request: Request) {
       signal: request.signal,
     });
 
-    return jsonOk({
-      retrievedAt: data.retrievedAt,
-      season: data.season,
-      count: data.games.length,
-      data: data.games,
-      source: data.source ?? "live-espn",
-      warnings: data.warnings ?? [],
-      isStale: data.isStale ?? false,
-    });
+    // Anonymous scoreboard — short CDN/browser cache; force=1 still re-pulls upstream.
+    return jsonOk(
+      {
+        retrievedAt: data.retrievedAt,
+        season: data.season,
+        count: data.games.length,
+        data: data.games,
+        source: data.source ?? "live-espn",
+        warnings: data.warnings ?? [],
+        isStale: data.isStale ?? false,
+      },
+      { cacheControl: "public, max-age=15, stale-while-revalidate=45" }
+    );
   } catch (error) {
     return jsonError(error);
   }

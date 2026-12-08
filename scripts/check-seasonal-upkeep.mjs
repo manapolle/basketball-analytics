@@ -81,7 +81,7 @@ async function main() {
 
   // Cloudflare Explore boards need season-tables for the live league year.
   // stats.nba.com only reaches the home runner — flag when tip has passed and
-  // the bake is still missing so every future opener is caught the same way.
+  // the bake is still missing / stuck on an early slate so every opener is caught.
   if (info.shouldRefreshPlayerViz && info.tipDate) {
     const tables = await readJson(
       path.join(ROOT, "src/data/runtime/season-tables-snapshot.json"),
@@ -89,11 +89,22 @@ async function main() {
     );
     const live = tables?.seasons?.[info.season];
     const advancedRows = Array.isArray(live?.advanced) ? live.advanced.length : 0;
+    const perGame = Array.isArray(live?.perGame) ? live.perGame : [];
+    const teams = new Set(perGame.map((row) => row?.t).filter(Boolean));
     if (!live || advancedRows === 0) {
       items.push({
         id: "season-tables-live",
         severity: "warn",
         detail: `${info.season} is open (tip ${info.tipDate}) but season-tables has no rows; run scripts/local/stats-nba-refresh.sh on the home stats runner`,
+      });
+    } else if (teams.size > 0 && teams.size < 20) {
+      // A full slate night puts most of the league on the board; <20 teams after
+      // tip usually means the home runner is still on an old install that never
+      // rebuilt season-tables (Explore then freezes on the first tip's six teams).
+      items.push({
+        id: "season-tables-stale-slate",
+        severity: "warn",
+        detail: `${info.season} season-tables only covers ${teams.size} teams (${advancedRows} rows, generated ${tables?.generatedAt ?? "?"}); reinstall and run the home stats runner so Explore picks up last night's games`,
       });
     }
   }

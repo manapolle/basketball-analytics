@@ -47,7 +47,7 @@ function PerformerRow({ p, teamKey }: { p: PlayerGame; teamKey: string }) {
           {p.threePointersAttempted > 0
             ? ` · ${p.threePointersMade}-${p.threePointersAttempted} 3P`
             : ""}
-          {minutes > 0 ? ` · ${minutes} min` : ""}
+          {minutes > 0 ? ` · ${minutes}'` : ""}
         </span>
       </div>
       <div className="grid shrink-0 grid-cols-3 gap-2.5">

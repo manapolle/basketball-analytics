@@ -247,6 +247,8 @@ async function hydrateFromEspnCdn(
     return { box: null, playByPlay: null };
   }
 
+  // CDN first on Workers (site.api often 403s / burns the hydrate budget).
+  // The lab client polls /api/.../play-by-play for the fresher site.api feed.
   const summary = await fetchEspnCdnGameSummary(gameId, { preferPlays: true });
   if (!summary) return { box: null, playByPlay: null };
   const boxTeams = (summary as { boxscore?: { teams?: Parameters<typeof parseOfficialTeamStats>[0] } })

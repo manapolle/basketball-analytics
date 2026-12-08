@@ -11,11 +11,13 @@ export async function PlayerGamesIsland({
   season,
   seasonType = "regular",
   teamKey,
+  seasonOptions = [],
 }: {
   playerId: string;
   season: string;
   seasonType?: PlayerSeasonKind;
   teamKey?: string | null;
+  seasonOptions?: string[];
 }) {
   try {
     const { slimEdgeProductEnabled } = await import(
@@ -55,6 +57,7 @@ export async function PlayerGamesIsland({
         <PlayerGameLogBoard
           games={gameLog}
           season={season}
+          seasonOptions={seasonOptions}
           seasonType={seasonType}
           seasonTypeLabel={kindLabel}
           accentColor={wash?.colorA}

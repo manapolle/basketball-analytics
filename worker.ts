@@ -16,6 +16,8 @@ type PageCacheBinding = {
 
 type WorkerEnv = Record<string, unknown> & {
   API_RATE_LIMITER?: RateLimitBinding;
+  HEAVY_PAGE_RATE_LIMITER?: RateLimitBinding;
+  WRITE_API_RATE_LIMITER?: RateLimitBinding;
   PAGE_CACHE?: PageCacheBinding;
   CF_VERSION_METADATA?: { id?: string };
   /** Optional deploy override: force English (or another implemented locale) for all HTML. */
@@ -33,11 +35,24 @@ type CachePolicy = { fresh: number; stale: number };
 // Seconds a cached page is served as-is, then how much longer it may be served
 // while a background render replaces it. HTML is locale-sensitive (cookie +
 // Accept-Language), so cache keys include the resolved locale segment.
-const LIVE_POLICY: CachePolicy = { fresh: 60, stale: 10 * 60 };
+/** Scores / slate boards — longer fresh window so game-night traffic is not a MISS storm. */
+const LIVE_BOARD_POLICY: CachePolicy = { fresh: 180, stale: 10 * 60 };
+/**
+ * Same cadence as live boards. Tip-off flip is handled by client route refresh
+ * (RSC, uncached) plus prefer-live shell; a short HTML TTL forced cold ~14s
+ * SSR every minute. KV still requires expirationTtl ≥ 60s.
+ */
+const LIVE_GAME_POLICY: CachePolicy = { fresh: 60, stale: 10 * 60 };
+/** Homepage is the coldest path after deploy; fewer re-renders = fewer OOMs. */
+const HOME_POLICY: CachePolicy = { fresh: 5 * 60, stale: 30 * 60 };
 const DAILY_POLICY: CachePolicy = { fresh: 15 * 60, stale: 6 * 60 * 60 };
+/** Cloudflare KV minimum TTL; puts below this fail and leave the path uncached. */
+const PAGE_CACHE_MIN_TTL_SECONDS = 60;
 const PAGE_CACHE_MAX_BYTES = 5 * 1024 * 1024;
 const UNCACHED_PATH = /^\/(?:api|internal|_next)(?:\/|$)|\.[a-z0-9]+$/i;
-const LIVE_PATH = /^\/(?:scores|dashboard|explore\/games|games\/[^/]+)?$/;
+const LIVE_BOARD_PATH = /^\/(?:scores|dashboard|explore\/games)$/;
+const LIVE_GAME_PATH = /^\/games\/[^/]+$/;
+const HOME_PATH = /^\/$/;
 // Query params pages read that are safe to key on. Any other param could change
 // the HTML in ways the key can't see, so those requests skip the cache.
 const CACHEABLE_PARAMS = new Set([
@@ -83,7 +98,14 @@ function pageCacheEntry(request: Request, env: WorkerEnv): PageCacheEntry | null
   });
   const key = `page:${version}:${locale}:${url.pathname}${query ? `?${query}` : ""}`;
   if (key.length > 480) return null;
-  return { key, policy: LIVE_PATH.test(url.pathname) ? LIVE_POLICY : DAILY_POLICY };
+  const policy = HOME_PATH.test(url.pathname)
+    ? HOME_POLICY
+    : LIVE_GAME_PATH.test(url.pathname)
+      ? LIVE_GAME_POLICY
+      : LIVE_BOARD_PATH.test(url.pathname)
+        ? LIVE_BOARD_POLICY
+        : DAILY_POLICY;
+  return { key, policy };
 }
 
 function cachedResponse(raw: string, policy: CachePolicy): { response: Response; stale: boolean } | null {
@@ -133,7 +155,10 @@ async function storePage(
   }
   const meta = JSON.stringify({ at: Date.now(), headers: replayed });
   await env.PAGE_CACHE!.put(key, `${meta}\n${html}`, {
-    expirationTtl: policy.fresh + policy.stale,
+    expirationTtl: Math.max(
+      PAGE_CACHE_MIN_TTL_SECONDS,
+      policy.fresh + policy.stale
+    ),
   });
 }
 
@@ -178,15 +203,36 @@ async function servePage(
 
 const RETRY_AFTER_SECONDS = 60;
 
-function tooManyRequests(): Response {
+function tooManyRequests(kind: string): Response {
+  // No IP / query in logs — privacy page promises no request logging.
+  console.warn(JSON.stringify({ drbl_abuse: true, kind: "rate_limited", route: kind }));
   return new Response(JSON.stringify({ error: "Too many requests. Try again in a minute." }), {
     status: 429,
     headers: {
       "content-type": "application/json; charset=utf-8",
       "retry-after": String(RETRY_AFTER_SECONDS),
       "cache-control": "no-store",
+      "x-drbl-rate-limit": kind,
     },
   });
+}
+
+function isHeavySsrPath(pathname: string, searchParams: URLSearchParams): boolean {
+  if (pathname === "/ask" && searchParams.has("q")) return true;
+  if (pathname === "/compare" && (searchParams.has("a") || searchParams.has("b") || searchParams.has("teamA"))) {
+    return true;
+  }
+  if (pathname === "/acquisitions" && searchParams.has("player")) return true;
+  return false;
+}
+
+function isWriteApi(pathname: string, method: string): boolean {
+  if (method !== "POST" && method !== "PUT" && method !== "PATCH") return false;
+  return (
+    pathname === "/api/gm/league" ||
+    pathname === "/api/one-shot/leaderboard" ||
+    pathname === "/api/suggestions"
+  );
 }
 
 const CANONICAL_HOST = "drbl.io";
@@ -200,10 +246,34 @@ const worker = {
     }
     const { pathname } = url;
     // Internal subrequests (service binding, cache revalidation) carry no client IP.
+    // Never trust X-Forwarded-For here — spoofable outside Cloudflare.
     const ip = request.headers.get("cf-connecting-ip");
-    if (pathname.startsWith("/api/") && ip && env.API_RATE_LIMITER) {
-      const { success } = await env.API_RATE_LIMITER.limit({ key: `api:${ip}` });
-      if (!success) return tooManyRequests();
+    if (ip) {
+      if (isWriteApi(pathname, request.method) && env.WRITE_API_RATE_LIMITER) {
+        const { success } = await env.WRITE_API_RATE_LIMITER.limit({
+          key: `write:${pathname}:${ip}`,
+        });
+        if (!success) return tooManyRequests("write-api");
+      }
+
+      if (isHeavySsrPath(pathname, url.searchParams) && env.HEAVY_PAGE_RATE_LIMITER) {
+        const { success } = await env.HEAVY_PAGE_RATE_LIMITER.limit({
+          key: `heavy:${pathname}:${ip}`,
+        });
+        if (!success) return tooManyRequests("heavy-page");
+      }
+
+      if (env.API_RATE_LIMITER) {
+        // Ask deep-links (`?q=`) SSR the full query engine and were the top isolate
+        // OOM source; rate them with /api so crawler storms cannot tip the homepage.
+        const askQuery = pathname === "/ask" && url.searchParams.has("q");
+        if (pathname.startsWith("/api/") || askQuery) {
+          const { success } = await env.API_RATE_LIMITER.limit({
+            key: `${askQuery ? "ask" : "api"}:${ip}`,
+          });
+          if (!success) return tooManyRequests(askQuery ? "ask" : "api");
+        }
+      }
     }
     const cacheEntry = pageCacheEntry(request, env);
     if (cacheEntry) return servePage(request, env, ctx, cacheEntry);

@@ -320,8 +320,8 @@ export function TimeMachineLanding({
             {dialEra.name}
             <span className="text-muted-foreground/50"> · </span>
             <span className="tabular-nums">{dialSeason}</span>
-          </p>
-        </header>
+        </p>
+      </header>
 
         <div className="mt-6">
           <div className="relative h-3">
@@ -533,9 +533,9 @@ export function TimeMachineLanding({
               ) : null}
             </div>
 
-            <button
-              type="submit"
-              disabled={pending}
+        <button
+          type="submit"
+          disabled={pending}
               className={cn(
                 "sports-pill inline-flex h-12 shrink-0 items-center justify-center gap-1.5 px-5 text-[14px] font-semibold",
                 "bg-foreground text-background hover:bg-foreground/90",
@@ -599,13 +599,13 @@ export function TimeMachineLanding({
                 <p className="text-[13px] leading-relaxed text-muted-foreground">
                   {game.blurb}
                 </p>
-                <Link
+            <Link
                   href={game.historyHref}
                   className="relative z-[1] mt-auto pt-1 text-[12px] font-semibold text-muted-foreground underline-offset-2 hover:text-foreground hover:underline"
-                >
+            >
                   Open that date <LinkCue />
-                </Link>
-              </li>
+            </Link>
+          </li>
             ))}
           </ul>
         </section>
@@ -637,25 +637,25 @@ export function TimeMachineLanding({
                     </span>
                   </div>
                   <div className="flex flex-1 flex-col gap-1.5 p-4">
-                    <Link
+            <Link
                       href={l.historyHref}
                       className="text-[16px] font-bold tracking-tight after:absolute after:inset-0 after:rounded-[inherit]"
-                    >
+            >
                       {l.title}
-                    </Link>
+            </Link>
                     <p className="text-[13px] leading-relaxed text-muted-foreground">
                       {l.blurb}
                     </p>
                     {l.boardHref && l.boardLabel ? (
-                      <Link
+            <Link
                         href={l.boardHref}
                         className="relative z-[1] mt-auto pt-1 text-[12px] font-semibold text-muted-foreground underline-offset-2 hover:text-foreground hover:underline"
-                      >
+            >
                         {l.boardLabel} <LinkCue />
-                      </Link>
+            </Link>
                     ) : null}
                   </div>
-                </li>
+          </li>
               );
             })}
           </ul>
@@ -676,13 +676,13 @@ export function TimeMachineLanding({
             { href: "/awards", label: "Trophy case" },
           ].map((link) => (
             <li key={link.href}>
-              <Link
+            <Link
                 href={link.href}
                 className="inline-flex items-center gap-1 rounded-full bg-card px-3.5 py-2 text-[13px] font-semibold ring-1 ring-inset ring-foreground/[0.08] transition hover:-translate-y-0.5 hover:bg-foreground/[0.05]"
-              >
+            >
                 {link.label} <LinkCue />
-              </Link>
-            </li>
+            </Link>
+          </li>
           ))}
         </ul>
       </section>

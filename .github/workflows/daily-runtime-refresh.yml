@@ -35,13 +35,14 @@ name: Daily player-viz runtime refresh
 
 on:
   schedule:
-    # ~7:15 America/New_York during EST; after most overnight finals settle.
-    # Off the top of the hour, where GitHub drops the most scheduled runs.
-    - cron: "17 12 * * *"
-    # Backups for days GitHub skips the run or no runner picks it up. The
-    # guard job turns them into no-ops once a run has succeeded that UTC day.
+    # Two shots/day is enough when the guard works. Extra crons mostly burned
+    # GitHub minutes and, on success, re-deployed / re-mirrored R2 for free.
+    # Times are UTC; comments are America/New_York during EDT (UTC-4).
+    #
+    # After West Coast finals settle (~6:37am ET).
+    - cron: "37 10 * * *"
+    # Midday backup if the morning run failed (~12:17pm ET).
     - cron: "17 16 * * *"
-    - cron: "17 20 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -53,7 +54,7 @@ on:
         type: boolean
         default: true
       commit_season:
-        description: "Also commit in-season snapshot bakes (game/standings/DRBL/impact/etc.)"
+        description: "Also commit heavy in-season bakes (season-tables/DRBL/impact/etc.). Standings+game-snapshot already commit on tip-window mornings."
         type: boolean
         default: false
 
@@ -70,22 +71,62 @@ jobs:
     outputs:
       skip: ${{ steps.check.outputs.skip }}
     steps:
-      - name: Skip scheduled backups after a successful run today
+      # Only skip when a real refresh job already finished today after the
+      # post-finals cutoff. Guard-only "success" no-ops and early pre-tip syncs
+      # must not block later crons (that left last night's games stale).
+      - name: Skip scheduled backups after a post-finals refresh today
         id: check
         env:
           GH_TOKEN: ${{ github.token }}
+          # 08:00 UTC ≈ 4am ET. West Coast finals are usually in by then.
+          POST_FINALS_UTC_HOUR: "8"
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then
             echo "skip=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+
           today=$(date -u +%F)
-          count=$(gh api "repos/${{ github.repository }}/actions/workflows/daily-runtime-refresh.yml/runs?status=success&created=${today}&per_page=1" --jq '.total_count')
-          echo "successful runs on ${today} (UTC): ${count}"
-          if [ "${count}" -gt 0 ]; then
+          repo="${{ github.repository }}"
+          cutoff_hour="${POST_FINALS_UTC_HOUR}"
+          echo "looking for refresh success on ${today} UTC at/after ${cutoff_hour}:00Z"
+
+          mapfile -t run_ids < <(
+            gh api "repos/${repo}/actions/workflows/daily-runtime-refresh.yml/runs?status=success&created=${today}&per_page=30" \
+              --jq '.workflow_runs[].id'
+          )
+          echo "candidate successful workflow runs: ${#run_ids[@]}"
+
+          found=""
+          for id in "${run_ids[@]}"; do
+            [ -n "$id" ] || continue
+            # Exclude this in-flight run if it somehow appears.
+            if [ "$id" = "${{ github.run_id }}" ]; then
+              continue
+            fi
+            completed=$(
+              gh api "repos/${repo}/actions/runs/${id}/jobs?per_page=20" \
+                --jq '[.jobs[] | select(.name == "refresh" and .conclusion == "success") | .completed_at] | first // empty'
+            )
+            if [ -z "$completed" ]; then
+              echo "run ${id}: no successful refresh job (guard-only or failed refresh)"
+              continue
+            fi
+            hour=$(date -u -d "$completed" +%H 2>/dev/null || date -u -j -f "%Y-%m-%dT%H:%M:%SZ" "$completed" +%H)
+            echo "run ${id}: refresh completed ${completed} (hour=${hour}Z)"
+            if [ "$hour" -ge "$cutoff_hour" ]; then
+              found="$id"
+              break
+            fi
+            echo "run ${id}: before post-finals cutoff — not enough to skip later crons"
+          done
+
+          if [ -n "$found" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "skipping: refresh already succeeded post-finals in run ${found}"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "running: no post-finals refresh success yet today"
           fi
 
   refresh:
@@ -96,6 +137,8 @@ jobs:
     timeout-minutes: 300
     permissions:
       contents: write
+      # Read deploy-site history so we never rebuild main over a newer code ship.
+      actions: read
     env:
       DATA_PROVIDER: nba
       FULL_EDGE_PRODUCT: "1"
@@ -227,14 +270,19 @@ jobs:
             src/data/runtime/on-off-snapshot.json \
             src/data/runtime/team-game-box-snapshot.json \
             public/runtime/on-off
-          # In-season bakes, Mondays and after the Finals by default, so
-          # offseason deploys still ship the finished season. workflow_dispatch
-          # can force a mid-week season commit via commit_season=true.
-          if [ "${{ steps.sync.outputs.commit_season }}" = "true" ] || [ "${{ github.event.inputs.commit_season }}" = "true" ]; then
+          # Lightweight boards every tip-window morning (W-L after last night).
+          # Cloudflare serves bundled standings first — Monday-only commits froze
+          # records all week without any Worker ESPN savings left to reclaim.
+          if [ "${{ steps.sync.outputs.commit_board }}" = "true" ] || [ "${{ steps.sync.outputs.commit_season }}" = "true" ] || [ "${{ github.event.inputs.commit_season }}" = "true" ]; then
             git add -- \
               src/data/runtime/game-snapshot.json \
+              src/data/runtime/standings-snapshot.json
+          fi
+          # Heavy in-season bakes, Mondays and after the Finals by default.
+          # workflow_dispatch can force a mid-week season commit via commit_season=true.
+          if [ "${{ steps.sync.outputs.commit_season }}" = "true" ] || [ "${{ github.event.inputs.commit_season }}" = "true" ]; then
+            git add -- \
               src/data/runtime/season-tables-snapshot.json \
-              src/data/runtime/standings-snapshot.json \
               src/data/runtime/team-board-snapshot.json \
               src/data/runtime/current-roster-snapshot.json \
               src/data/runtime/drbl-overlay-snapshot.json \
@@ -270,9 +318,45 @@ jobs:
             echo "::warning::Could not push the data refresh; the deploy still uses it."
           fi
 
-      # Past seasons' game logs, shot charts and game files are served from R2,
-      # and CI only bakes the current season, so the finished season is copied
-      # there after the Finals (June 25-30) before offseason deploys stop baking it.
+      # Current season is mirrored to R2 every night so a code-only deploy-site
+      # that somehow skips the asset bake still has a store fallback
+      # (player-game-logs-store / player-shots-store read R2 when ASSETS miss).
+      # Current season already ships in Worker ASSETS on deploy. Nightly R2
+      # re-PUT of ~1.5k objects was Class A + rate-limit sleep with no product
+      # gain on a normal day. Keep a weekly safety mirror with season commits
+      # (Mondays / forced commit_season), plus the Finals archive step below.
+      - name: Mirror current-season game logs to R2
+        if: >-
+          steps.sync.outputs.should_deploy == 'true' &&
+          (steps.sync.outputs.commit_season == 'true' || github.event.inputs.commit_season == 'true')
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SEASONS: ${{ steps.sync.outputs.season }}
+        run: node scripts/upload-player-game-logs-r2.mjs
+
+      - name: Mirror current-season shot charts to R2
+        if: >-
+          steps.sync.outputs.should_deploy == 'true' &&
+          (steps.sync.outputs.commit_season == 'true' || github.event.inputs.commit_season == 'true')
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SEASONS: ${{ steps.sync.outputs.season }}
+        run: |
+          # Stay under the account-wide 1,200 writes / 5 min ceiling when the
+          # game-log mirror above just finished a large batch.
+          sleep 320
+          node scripts/upload-player-shots-r2.mjs
+
+      # After the Finals (June 25-30), also archive the closing season's game
+      # files. Logs + shots for that season are already mirrored above; this
+      # step re-uploads them with the game archive before offseason deploys
+      # stop baking the finished year into Worker assets.
       - name: Archive season game logs, shots and games to R2
         if: steps.sync.outputs.archive_season == 'true'
         continue-on-error: true
@@ -309,6 +393,57 @@ jobs:
             src/data/runtime/drbl-published-seasons.json
             src/data/runtime/drbl-overlay-snapshot.json
           if-no-files-found: ignore
+
+      # Code ships via deploy-site.yml (often from a feature branch). This nightly
+      # job checks out main for data sync/commits. Rebuilding OpenNext from main
+      # would wipe that Worker. When the latest successful deploy-site SHA is not
+      # already contained in this checkout, build/deploy from that SHA and overlay
+      # the freshly synced runtime assets so data still updates.
+      - name: Align Worker tree with latest code ship
+        id: worker_tree
+        if: >-
+          steps.sync.outputs.should_deploy == 'true' &&
+          (github.event_name != 'workflow_dispatch' || inputs.deploy)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          SHIP_SHA=$(gh run list --workflow=deploy-site.yml --status success --limit 1 \
+            --json headSha,headBranch,databaseId,createdAt \
+            --jq '.[0].headSha // empty')
+          SHIP_BRANCH=$(gh run list --workflow=deploy-site.yml --status success --limit 1 \
+            --json headBranch --jq '.[0].headBranch // empty')
+          if [ -z "$SHIP_SHA" ]; then
+            echo "mode=checkout" >> "$GITHUB_OUTPUT"
+            echo "No prior deploy-site success; deploying this checkout as-is."
+            exit 0
+          fi
+          if git merge-base --is-ancestor "$SHIP_SHA" HEAD 2>/dev/null; then
+            echo "mode=checkout" >> "$GITHUB_OUTPUT"
+            echo "Latest deploy-site ${SHIP_SHA:0:8} ($SHIP_BRANCH) is contained in HEAD; deploying this checkout."
+            exit 0
+          fi
+          echo "Latest deploy-site ${SHIP_SHA:0:8} ($SHIP_BRANCH) is NOT in this checkout — preserving that Worker code and overlaying nightly assets."
+          mkdir -p /tmp/tm
+          tar -czf /tmp/tm/nightly-runtime-overlay.tgz \
+            --ignore-failed-read \
+            public/runtime \
+            src/data/runtime \
+            src/data/drbl/precomputed \
+            data/sentiment \
+            data/movement-center \
+            data/transactions \
+            data/asset-ledger 2>/dev/null || \
+          tar -czf /tmp/tm/nightly-runtime-overlay.tgz public/runtime
+          git fetch origin "$SHIP_SHA" --depth=1
+          git checkout --force "$SHIP_SHA"
+          tar -xzf /tmp/tm/nightly-runtime-overlay.tgz
+          echo "mode=ship-sha" >> "$GITHUB_OUTPUT"
+          echo "ship_sha=$SHIP_SHA" >> "$GITHUB_OUTPUT"
+          echo "ship_branch=$SHIP_BRANCH" >> "$GITHUB_OUTPUT"
+          echo "### Worker tree" >> "$GITHUB_STEP_SUMMARY"
+          echo "- deploy-site SHA preserved: \`${SHIP_SHA}\` (\`${SHIP_BRANCH}\`)" >> "$GITHUB_STEP_SUMMARY"
+          echo "- nightly runtime assets overlaid onto that tree before OpenNext build" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Share images
         if: >-

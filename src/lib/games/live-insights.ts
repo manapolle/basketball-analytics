@@ -4,13 +4,20 @@
  * its "End of" marker or the game is final; anything else is "so far".
  *
  * Team possessions are nearly equal by design; the asymmetric count is extra
- * chances (OREB + opponent turnovers). Shared possession totals are pace /
- * PPP context, not a side-by-side battle.
+ * chances (OREB + opponent turnovers). Possession totals for pace / PPP come
+ * from completed play-by-play trips (integers), not a fractional estimate.
  */
 
 import type { PlayByPlayEvent } from "@/data/types/play-by-play";
 
 import { elapsedSeconds, periodName, teamSides, type Side } from "./court-events";
+import {
+  countPlayPossessions,
+  type PlayPossessionCounts,
+} from "./play-possessions";
+import { computeShotPace, type ShotPace } from "./shot-pace";
+
+export type { PlayPossessionCounts };
 
 const other = (s: Side): Side => (s === "home" ? "away" : "home");
 
@@ -42,7 +49,14 @@ export interface QuarterStandouts {
 }
 
 export interface SideBattle {
+  /** Player offensive rebounds (box-score style; excludes team OREBs). */
   oreb: number;
+  /**
+   * Offensive rebounds that open a second chance — player + team. Used as the
+   * denominator for pts per offensive rebound so team-board tips don't inflate
+   * the rate past what one trip can score.
+   */
+  orebChances: number;
   dreb: number;
   tov: number;
   stl: number;
@@ -51,7 +65,7 @@ export interface SideBattle {
   fgm: number;
   /** Points this side scored (from play-by-play). */
   points: number;
-  /** Own offensive rebounds plus opponent turnovers. */
+  /** Own player offensive rebounds plus opponent turnovers. */
   extraChances: number;
   secondChancePoints: number;
   pointsOffTurnovers: number;
@@ -90,17 +104,21 @@ export function estimateGamePossessions(battle: PossessionBattle): {
   return { home: avg, away: avg };
 }
 
-/** Shared game possession total (both sides use the same estimate). */
+/** BRef estimate when only a battle tally is available — prefer PBP counts. */
 export function sharedGamePossessions(battle: PossessionBattle): number {
   return estimateGamePossessions(battle).home;
 }
 
 /**
- * Second-chance points per player offensive rebound. Null when there were no
- * counted OREBs (team offensive rebounds can still create second-chance points).
+ * Second-chance points per offensive rebound chance (player + team). Null when
+ * there were no OREB chances. Using only player OREBs in the denominator let a
+ * team board tip plus one player OREB print rates like 4.0.
  */
-export function ptsPerOreb(side: Pick<SideBattle, "secondChancePoints" | "oreb">): number | null {
-  return side.oreb > 0 ? side.secondChancePoints / side.oreb : null;
+export function ptsPerOreb(
+  side: Pick<SideBattle, "secondChancePoints" | "orebChances" | "oreb">
+): number | null {
+  const chances = side.orebChances > 0 ? side.orebChances : side.oreb;
+  return chances > 0 ? side.secondChancePoints / chances : null;
 }
 
 /**
@@ -117,6 +135,10 @@ export function ptsPerForcedTov(
 export interface LiveInsights {
   quarters: QuarterStandouts[];
   battle: PossessionBattle | null;
+  /** Completed possessions from play-by-play (integers). */
+  possessions: PlayPossessionCounts | null;
+  /** Avg game-clock seconds to first FGA; null when battle or samples missing. */
+  shotPace: ShotPace | null;
 }
 
 export interface GameMoment {
@@ -199,6 +221,7 @@ const emptyLine = (playerId: string, name: string): PlayerLine => ({
 
 const emptyBattle = (): SideBattle => ({
   oreb: 0,
+  orebChances: 0,
   dreb: 0,
   tov: 0,
   stl: 0,
@@ -342,8 +365,10 @@ export function buildLiveInsights(
     if (/\brebound\b/i.test(d)) {
       sawStat = true;
       const offensive = /\boffensive\b/i.test(d);
-      if (offensive) secondChance[side] = true;
-      else clear(opp);
+      if (offensive) {
+        secondChance[side] = true;
+        battle[side].orebChances++;
+      } else clear(opp);
       // Team rebounds move the ball but aren't in box score rebound totals.
       if (/\bteam rebound\b/i.test(d)) continue;
       if (offensive) {
@@ -397,9 +422,11 @@ export function buildLiveInsights(
     };
   });
 
-  if (!sawStat) return { quarters, battle: null };
+  if (!sawStat) return { quarters, battle: null, possessions: null, shotPace: null };
   battle.home.extraChances = battle.home.oreb + battle.away.tov;
   battle.away.extraChances = battle.away.oreb + battle.home.tov;
+  const possessions = countPlayPossessions(events, homeLabel, awayLabel);
+  const shotPace = computeShotPace(events, homeLabel, awayLabel);
   return {
     quarters,
     battle: {
@@ -410,5 +437,7 @@ export function buildLiveInsights(
         return { period: p, label: periodName(p), finished: isFinished(p), net: c.home - c.away };
       }),
     },
+    possessions: possessions.shared > 0 ? possessions : null,
+    shotPace: shotPace.samples > 0 ? shotPace : null,
   };
 }

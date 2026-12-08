@@ -42,9 +42,9 @@ function Section({
     <section className="flex flex-col gap-3">
       <div className="flex flex-wrap items-end justify-between gap-2">
         <div className="flex min-w-0 flex-col gap-0.5">
-          <h2 className="tm-heading text-[18px] font-bold tracking-tight sm:text-[20px]">
-            {title}
-          </h2>
+        <h2 className="tm-heading text-[18px] font-bold tracking-tight sm:text-[20px]">
+          {title}
+        </h2>
           {subtitle ? (
             <p
               className={cn(
@@ -147,7 +147,7 @@ export function TimeMachineSnapshot({
               </li>
             ))}
           </ul>
-        </Section>
+      </Section>
       ) : null}
 
       <Section title="Standings">
@@ -226,47 +226,47 @@ export function TimeMachineSnapshot({
           </p>
         ) : (
           <>
-            {leadersWarning ? (
-              <p className="text-sm text-muted-foreground">{leadersWarning}</p>
-            ) : null}
-            <div
-              className={
-                leadersDrbl.length
-                  ? "grid gap-4 md:grid-cols-2 xl:grid-cols-4"
-                  : "grid gap-4 md:grid-cols-3"
-              }
-            >
-              <LeaderColumn
-                title="Scoring"
-                rows={leadersPpg}
-                season={season}
-                unit="PPG"
-                theme={theme}
-              />
-              <LeaderColumn
-                title="Rebounds"
-                rows={leadersRpg}
-                season={season}
-                unit="RPG"
-                theme={theme}
-              />
-              <LeaderColumn
-                title="Assists"
-                rows={leadersApg}
-                season={season}
-                unit="APG"
-                theme={theme}
-              />
-              {leadersDrbl.length ? (
-                <LeaderColumn
-                  title="DRBL/100"
-                  rows={leadersDrbl}
-                  season={season}
-                  unit=""
-                  theme={theme}
-                />
-              ) : null}
-            </div>
+        {leadersWarning ? (
+          <p className="text-sm text-muted-foreground">{leadersWarning}</p>
+        ) : null}
+        <div
+          className={
+            leadersDrbl.length
+              ? "grid gap-4 md:grid-cols-2 xl:grid-cols-4"
+              : "grid gap-4 md:grid-cols-3"
+          }
+        >
+          <LeaderColumn
+            title="Scoring"
+            rows={leadersPpg}
+            season={season}
+            unit="PPG"
+            theme={theme}
+          />
+          <LeaderColumn
+            title="Rebounds"
+            rows={leadersRpg}
+            season={season}
+            unit="RPG"
+            theme={theme}
+          />
+          <LeaderColumn
+            title="Assists"
+            rows={leadersApg}
+            season={season}
+            unit="APG"
+            theme={theme}
+          />
+          {leadersDrbl.length ? (
+            <LeaderColumn
+              title="DRBL/100"
+              rows={leadersDrbl}
+              season={season}
+              unit=""
+              theme={theme}
+            />
+          ) : null}
+        </div>
           </>
         )}
       </Section>
@@ -380,20 +380,20 @@ export function TimeMachineSnapshot({
             },
           ].map((item) => (
             <li key={item.href}>
-              <TransitionLink
+                <TransitionLink
                 href={item.href}
                 className="sports-card flex h-full flex-col gap-1 px-4 py-3 hover:bg-secondary/40"
               >
                 <span className="text-[15px] font-bold tracking-tight">
                   {item.title} <LinkCue />
-                </span>
+                    </span>
                 <span className="text-[13px] text-muted-foreground">
                   {item.blurb}
-                </span>
-              </TransitionLink>
-            </li>
-          ))}
-        </ul>
+                  </span>
+                </TransitionLink>
+              </li>
+            ))}
+          </ul>
       </Section>
 
       <section className="flex flex-col gap-5 border-t border-border/60 pt-8">
@@ -447,44 +447,44 @@ export function TimeMachineSnapshot({
               </div>
             </>
           )}
-        </Section>
+      </Section>
 
-        <Section
-          title="Transactions"
-          action={
-            <TransitionLink
-              href="/offseason"
-              className="text-[14px] text-muted-foreground underline-offset-4 hover:underline"
-            >
-              Event archive
-            </TransitionLink>
-          }
-        >
-          {eventsWarning ? (
-            <p className="text-sm text-muted-foreground">{eventsWarning}</p>
-          ) : null}
-          {events.length === 0 ? (
-            <p className="text-sm text-muted-foreground">
+      <Section
+        title="Transactions"
+        action={
+          <TransitionLink
+            href="/offseason"
+            className="text-[14px] text-muted-foreground underline-offset-4 hover:underline"
+          >
+            Event archive
+          </TransitionLink>
+        }
+      >
+        {eventsWarning ? (
+          <p className="text-sm text-muted-foreground">{eventsWarning}</p>
+        ) : null}
+        {events.length === 0 ? (
+          <p className="text-sm text-muted-foreground">
               No transaction events in this week.
-            </p>
-          ) : (
-            <ul className="flex flex-col gap-2">
-              {events.map((e) => (
-                <li key={e.id} className="sports-card px-3 py-3">
-                  <p className="text-[12px] font-medium text-muted-foreground">
-                    {e.date}
-                    {e.teamAbbr ? ` · ${e.teamAbbr}` : ""}
-                    {e.sourceTextCategory ? ` · ${e.sourceTextCategory}` : ""}
-                  </p>
-                  <p className="mt-1 text-[14px] leading-snug">{e.description}</p>
-                </li>
-              ))}
-            </ul>
-          )}
-          <p className="text-[12px] text-muted-foreground">
-            Factual transaction events only. No trade genealogy.
           </p>
-        </Section>
+        ) : (
+          <ul className="flex flex-col gap-2">
+            {events.map((e) => (
+              <li key={e.id} className="sports-card px-3 py-3">
+                <p className="text-[12px] font-medium text-muted-foreground">
+                  {e.date}
+                  {e.teamAbbr ? ` · ${e.teamAbbr}` : ""}
+                  {e.sourceTextCategory ? ` · ${e.sourceTextCategory}` : ""}
+                </p>
+                <p className="mt-1 text-[14px] leading-snug">{e.description}</p>
+              </li>
+            ))}
+          </ul>
+        )}
+        <p className="text-[12px] text-muted-foreground">
+            Factual transaction events only. No trade genealogy.
+        </p>
+      </Section>
       </section>
 
       <Section title="ASK DRBL about this era">
@@ -529,9 +529,9 @@ export function TimeMachineSnapshot({
             href={askDrblHref(
               `What happened in the NBA the week of ${weekStart}?`,
               {
-                season,
-                date,
-                fromHistory: true,
+              season,
+              date,
+              fromHistory: true,
               }
             )}
             className="sports-pill text-[14px]"

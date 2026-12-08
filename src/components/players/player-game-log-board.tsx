@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import { GlassSurface } from "@/components/brand/glass-surface";
 import { TeamLogo } from "@/components/brand/team-logo";
 import { useQueryNavOptional } from "@/components/continuity/query-nav";
-import { FilterBar } from "@/components/explore/filter-bar";
+import { PlayerTabFilters } from "@/components/players/player-tab-filters";
 import { TeamIdentity } from "@/components/teams/team-identity";
 import { ChoiceChip, ChoiceTrack } from "@/components/ui/choice-chip";
 import { TextLink } from "@/components/ui/text-link";
@@ -97,6 +97,7 @@ function OppCell({
 export function PlayerGameLogBoard({
   games,
   season,
+  seasonOptions = [],
   seasonType,
   seasonTypeLabel,
   accentColor,
@@ -104,6 +105,7 @@ export function PlayerGameLogBoard({
 }: {
   games: PlayerGame[];
   season: string;
+  seasonOptions?: string[];
   seasonType: PlayerSeasonKind;
   seasonTypeLabel: string;
   accentColor?: string | null;
@@ -156,63 +158,65 @@ export function PlayerGameLogBoard({
 
   return (
     <div className="flex flex-col gap-3">
-      <FilterBar label="Game log filters">
-        <div className="flex w-full min-w-0 flex-wrap items-center gap-2">
-          <ChoiceTrack aria-label="Type">
-            {(
-              [
-                ["regular", "Regular"],
-                ["playoffs", "Playoffs"],
-              ] as const
-            ).map(([id, label]) => (
-              <ChoiceChip
-                key={id}
-                active={seasonType === id}
-                onClick={() => setSeasonType(id)}
-              >
-                {label}
-              </ChoiceChip>
-            ))}
-          </ChoiceTrack>
-          <ChoiceTrack aria-label="Category">
-            {CATEGORIES.map((item) => (
-              <ChoiceChip
-                key={item.id}
-                active={item.id === category}
-                onClick={() => setCategory(item.id)}
-              >
-                {item.label}
-              </ChoiceChip>
-            ))}
-          </ChoiceTrack>
-          <ChoiceTrack aria-label="Location">
-            {(
-              [
-                ["all", "All"],
-                ["home", "Home"],
-                ["away", "Away"],
-              ] as const
-            ).map(([id, label]) => (
-              <ChoiceChip key={id} active={place === id} onClick={() => setPlace(id)}>
-                {label}
-              </ChoiceChip>
-            ))}
-          </ChoiceTrack>
-          <ChoiceTrack aria-label="Role">
-            {(
-              [
-                ["all", "All"],
-                ["starter", "Starter"],
-                ["bench", "Bench"],
-              ] as const
-            ).map(([id, label]) => (
-              <ChoiceChip key={id} active={role === id} onClick={() => setRole(id)}>
-                {label}
-              </ChoiceChip>
-            ))}
-          </ChoiceTrack>
-        </div>
-      </FilterBar>
+      <PlayerTabFilters
+        label="Game log filters"
+        seasons={seasonOptions.length ? seasonOptions : [season]}
+        season={season}
+      >
+        <ChoiceTrack aria-label="Type">
+          {(
+            [
+              ["regular", "Regular"],
+              ["playoffs", "Playoffs"],
+            ] as const
+          ).map(([id, label]) => (
+            <ChoiceChip
+              key={id}
+              active={seasonType === id}
+              onClick={() => setSeasonType(id)}
+            >
+              {label}
+            </ChoiceChip>
+          ))}
+        </ChoiceTrack>
+        <ChoiceTrack aria-label="Category">
+          {CATEGORIES.map((item) => (
+            <ChoiceChip
+              key={item.id}
+              active={item.id === category}
+              onClick={() => setCategory(item.id)}
+            >
+              {item.label}
+            </ChoiceChip>
+          ))}
+        </ChoiceTrack>
+        <ChoiceTrack aria-label="Location">
+          {(
+            [
+              ["all", "All"],
+              ["home", "Home"],
+              ["away", "Away"],
+            ] as const
+          ).map(([id, label]) => (
+            <ChoiceChip key={id} active={place === id} onClick={() => setPlace(id)}>
+              {label}
+            </ChoiceChip>
+          ))}
+        </ChoiceTrack>
+        <ChoiceTrack aria-label="Role">
+          {(
+            [
+              ["all", "All"],
+              ["starter", "Starter"],
+              ["bench", "Bench"],
+            ] as const
+          ).map(([id, label]) => (
+            <ChoiceChip key={id} active={role === id} onClick={() => setRole(id)}>
+              {label}
+            </ChoiceChip>
+          ))}
+        </ChoiceTrack>
+      </PlayerTabFilters>
 
       {filtered.length === 0 ? (
         <p className={cn(type.bodySm, "text-muted-foreground")}>

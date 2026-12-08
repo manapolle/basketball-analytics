@@ -109,7 +109,8 @@ export function CompareCareerArc({ a, b }: { a: ArcSide; b: ArcSide }) {
   const onMove = (e: MouseEvent<SVGRectElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
     const raw = xMin + ((e.clientX - rect.left) / rect.width) * (xMax - xMin);
-    setHoverX(Math.max(xMin, Math.min(xMax, Math.round(raw))));
+    const next = Math.max(xMin, Math.min(xMax, Math.round(raw)));
+    setHoverX((prev) => (prev === next ? prev : next));
   };
 
   return (
@@ -154,7 +155,14 @@ export function CompareCareerArc({ a, b }: { a: ArcSide; b: ArcSide }) {
       </p>
       <div ref={boxRef} className="w-full min-w-0" style={{ height }}>
         {width > 0 ? (
-          <svg width={width} height={height} role="img" aria-label={`Career ${ARC_LABEL[active]} arc`}>
+          <svg
+            width={width}
+            height={height}
+            role="img"
+            aria-label={`Career ${ARC_LABEL[active]} arc`}
+            data-hover-svg
+            data-compare-chart
+          >
             {yTicks.map((t) => (
               <g key={`y${t}`}>
                 <line
@@ -181,13 +189,15 @@ export function CompareCareerArc({ a, b }: { a: ArcSide; b: ArcSide }) {
             </text>
             {hoverX != null ? (
               <line
+                data-hover-guide
                 x1={sx(hoverX)}
                 x2={sx(hoverX)}
                 y1={m.top}
                 y2={m.top + ih}
                 stroke="currentColor"
                 className="text-foreground"
-                strokeOpacity={0.25}
+                strokeOpacity={0.35}
+                style={{ opacity: 1 }}
               />
             ) : null}
             {lines.map((l, li) => {
@@ -208,6 +218,9 @@ export function CompareCareerArc({ a, b }: { a: ArcSide; b: ArcSide }) {
                     seg.length > 1 ? (
                       <polyline
                         key={si}
+                        {...(li === 0
+                          ? { "data-motion-line": true, pathLength: 1 }
+                          : {})}
                         fill="none"
                         stroke={l.color}
                         strokeWidth={2.5}
@@ -224,12 +237,14 @@ export function CompareCareerArc({ a, b }: { a: ArcSide; b: ArcSide }) {
                     return (
                       <circle
                         key={p.season}
+                        data-motion-dot
                         cx={sx(p.x)}
                         cy={sy(p.y)}
-                        r={focus ? 6 : hovered ? 5 : 3}
+                        r={focus ? 6 : hovered ? 5.5 : 3}
                         fill={focus ? "var(--background)" : l.color}
                         stroke={l.color}
                         strokeWidth={focus ? 3 : 0}
+                        style={{ ["--i" as string]: p.x - xMin }}
                       />
                     );
                   })}
@@ -244,7 +259,8 @@ export function CompareCareerArc({ a, b }: { a: ArcSide; b: ArcSide }) {
               fill="transparent"
               onMouseMove={onMove}
               onClick={onMove}
-              onMouseLeave={() => setHoverX(null)}
+              onPointerLeave={() => setHoverX(null)}
+              style={{ cursor: "crosshair" }}
             />
           </svg>
         ) : null}

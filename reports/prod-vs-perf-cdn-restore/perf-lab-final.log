@@ -1,0 +1,16 @@
+home 1
+home 2
+home 3
+explore 1
+explore 2
+explore 3
+standings 1
+standings 2
+standings 3
+player 1
+player 2
+player 3
+home	FCP_med=1468	LCP_med=4444	wall_med=6960	runs_fcp=1856,1044,1468	runs_lcp=6984,4024,4444	cache=EDGE,EDGE,EDGE	lcpEl=P/P/P
+explore	FCP_med=244	LCP_med=244	wall_med=5719	runs_fcp=1268,244,236	runs_lcp=1268,244,236	cache=EDGE,EDGE,EDGE	lcpEl=H1/H1/H1
+standings	FCP_med=240	LCP_med=856	wall_med=5732	runs_fcp=244,236,240	runs_lcp=860,840,856	cache=EDGE,EDGE,EDGE	lcpEl=P/P/P
+player	FCP_med=1312	LCP_med=2248	wall_med=6757	runs_fcp=1912,240,1312	runs_lcp=2888,1448,2248	cache=EDGE,EDGE,EDGE	lcpEl=H1/H1/H1

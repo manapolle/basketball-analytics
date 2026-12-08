@@ -803,9 +803,9 @@ export function buildPlayerRaceSeries(
     const weightSum = weights.reduce((a, b) => a + b, 0);
     const normalized = weights.map((w) => w / weightSum);
 
-    let total = 0;
-    let gamesPlayed = 0;
-    const byDate = new Map<string, PlayerRacePoint>();
+  let total = 0;
+  let gamesPlayed = 0;
+  const byDate = new Map<string, PlayerRacePoint>();
     for (let i = 0; i < ordered.length; i++) {
       const game = ordered[i]!;
       total += seasonTotal * (normalized[i] ?? 0);
@@ -1310,11 +1310,11 @@ export function buildPlayerRaceChartRows(
 
   if (!forwardFill) {
     const rateCursors = players.map(() => 0);
-    return dates.map((date) => {
-      const row: PlayerRaceChartRow = {
-        date,
-        label: formatPlayerRaceAxisDate(date),
-      };
+  return dates.map((date) => {
+    const row: PlayerRaceChartRow = {
+      date,
+      label: formatPlayerRaceAxisDate(date),
+    };
       for (let i = 0; i < players.length; i++) {
         const points = players[i]!.points;
         let cursor = rateCursors[i]!;
@@ -1495,7 +1495,7 @@ export function formatPlayerRaceYTick(value: number): string {
     return Math.round(value).toLocaleString();
   }
   if (Math.abs(value) >= 10) {
-    return Number.isInteger(value) ? String(value) : value.toFixed(1);
+  return Number.isInteger(value) ? String(value) : value.toFixed(1);
   }
   return Number.isInteger(value) ? String(value) : value.toFixed(2);
 }

@@ -107,10 +107,120 @@ export function recognizeMoment(line: SlatePlayerLine, ctx: MomentContext): Mome
     });
   }
 
+  // Historic volume lines that StatMuse / recaps lead with — ahead of cute
+  // efficiency nights so the homepage matches what the news covers.
+  const monsterTd =
+    line.points >= 50 && line.rebounds >= 10 && line.assists >= 10;
+  const fiftyFifteen =
+    line.points >= 50 && line.rebounds >= 15 && line.assists >= 15;
+  if (fiftyFifteen || monsterTd) {
+    hits.push({
+      shape: fiftyFifteen ? "50-15-15" : "50-td",
+      priority: fiftyFifteen ? 99 : 97,
+      category: "PLAYER · BIG NIGHT",
+      heroLabel: fiftyFifteen ? "50 / 15 / 15" : "50-point triple-double",
+      heroValue: `${line.points}/${line.rebounds}/${line.assists}`,
+      description:
+        `${line.points} points, ${line.rebounds} rebounds, and ${line.assists} assists.` +
+        also(line, ["reb", "ast"]),
+      moment: {
+        kind: "meters",
+        marks: [
+          mark("PTS", line.points, 50, `${line.points} points. 50 is the line.`),
+          mark("REB", line.rebounds, fiftyFifteen ? 15 : 10, `${line.rebounds} rebounds.`),
+          mark("AST", line.assists, fiftyFifteen ? 15 : 10, `${line.assists} assists.`),
+        ],
+      },
+    });
+  }
+
+  if (
+    line.points >= 45 &&
+    line.rebounds >= 10 &&
+    line.assists >= 10 &&
+    (line.steals >= 5 || line.blocks >= 5)
+  ) {
+    const stock =
+      line.steals >= 5 && line.blocks >= 5
+        ? `${line.steals} steals and ${line.blocks} blocks`
+        : line.steals >= 5
+          ? `${line.steals} steals`
+          : `${line.blocks} blocks`;
+    hits.push({
+      shape: "45-td-stocks",
+      priority: 96,
+      category: "PLAYER · BIG NIGHT",
+      heroLabel: "45+ triple-double + stocks",
+      heroValue: `${line.points}/${line.rebounds}/${line.assists}`,
+      description: `${line.points} points, ${line.rebounds} rebounds, ${line.assists} assists, and ${stock}.`,
+      moment: {
+        kind: "meters",
+        marks: [
+          mark("PTS", line.points, 45, `${line.points} points.`),
+          mark("REB", line.rebounds, 10, `${line.rebounds} rebounds.`),
+          mark("AST", line.assists, 10, `${line.assists} assists.`),
+          ...(line.steals >= 5
+            ? [mark("STL", line.steals, 5, `${line.steals} steals.`)]
+            : []),
+          ...(line.blocks >= 5
+            ? [mark("BLK", line.blocks, 5, `${line.blocks} blocks.`)]
+            : []),
+        ],
+      },
+    });
+  }
+
+  if (line.points >= 50 && (line.steals >= 5 || line.blocks >= 5)) {
+    const stock =
+      line.steals >= line.blocks
+        ? `${line.steals} steals`
+        : `${line.blocks} blocks`;
+    hits.push({
+      shape: "50-stocks",
+      priority: 95,
+      category: "PLAYER · BIG NIGHT",
+      heroLabel: line.steals >= line.blocks ? "Points and steals" : "Points and blocks",
+      heroValue: `${line.points}/${line.steals >= line.blocks ? line.steals : line.blocks}`,
+      description: `${line.points} points with ${stock}.${also(line, line.steals >= line.blocks ? ["stl"] : ["blk"])}`,
+      moment: {
+        kind: "meters",
+        marks: [
+          mark("PTS", line.points, 50, `${line.points} points.`),
+          ...(line.steals >= 5
+            ? [mark("STL", line.steals, 5, `${line.steals} steals.`)]
+            : []),
+          ...(line.blocks >= 5
+            ? [mark("BLK", line.blocks, 5, `${line.blocks} blocks.`)]
+            : []),
+        ],
+      },
+    });
+  }
+
+  if (line.points >= 20 && line.rebounds >= 20 && line.assists >= 10) {
+    hits.push({
+      shape: "20-20-10",
+      priority: 96,
+      category: "PLAYER · BIG NIGHT",
+      heroLabel: "20 / 20 / 10",
+      heroValue: `${line.points}/${line.rebounds}/${line.assists}`,
+      description: `${line.points} points, ${line.rebounds} rebounds, and ${line.assists} assists.${also(line, ["reb", "ast"])}`,
+      moment: {
+        kind: "meters",
+        marks: [
+          mark("PTS", line.points, 20, `${line.points} points.`),
+          mark("REB", line.rebounds, 20, `${line.rebounds} rebounds.`),
+          mark("AST", line.assists, 10, `${line.assists} assists.`),
+        ],
+      },
+    });
+  }
+
   if (line.points >= 50) {
+    const tier = line.points >= 60 ? 94 : line.points >= 55 ? 92 : 90;
     hits.push({
       shape: "50",
-      priority: 90,
+      priority: tier,
       category: "PLAYER · BIG NIGHT",
       heroLabel: "Points",
       heroValue: String(line.points),
@@ -125,7 +235,7 @@ export function recognizeMoment(line: SlatePlayerLine, ctx: MomentContext): Mome
   if (line.points >= 40 && line.assists >= 10) {
     hits.push({
       shape: "40-10",
-      priority: 87,
+      priority: line.points >= 45 ? 89 : 87,
       category: "PLAYER · BIG NIGHT",
       heroLabel: "Points and assists",
       heroValue: `${line.points}/${line.assists}`,
@@ -135,6 +245,26 @@ export function recognizeMoment(line: SlatePlayerLine, ctx: MomentContext): Mome
         marks: [
           mark("PTS", line.points, 40, `${line.points} points. 40 is the line.`),
           mark("AST", line.assists, 10, `${line.assists} assists. 10 is the line.`),
+        ],
+      },
+    });
+  }
+
+  // Playmaking + rim protection (the Sengun-style line recaps dig up).
+  if (line.assists >= 12 && line.blocks >= 5 && line.points >= 25) {
+    hits.push({
+      shape: "dimes-blocks",
+      priority: 91,
+      category: "PLAYER · PLAYMAKING",
+      heroLabel: "Assists and blocks",
+      heroValue: `${line.assists}/${line.blocks}`,
+      description: `${line.points} points, ${line.assists} assists, and ${line.blocks} blocks.${also(line, ["ast", "blk"])}`,
+      moment: {
+        kind: "meters",
+        marks: [
+          mark("PTS", line.points, 25, `${line.points} points.`),
+          mark("AST", line.assists, 12, `${line.assists} assists.`),
+          mark("BLK", line.blocks, 5, `${line.blocks} blocks.`),
         ],
       },
     });
@@ -196,9 +326,11 @@ export function recognizeMoment(line: SlatePlayerLine, ctx: MomentContext): Mome
         : stocks === "stl"
           ? `${line.steals} steals`
           : `${line.blocks} blocks`;
+    const volume =
+      line.points >= 50 ? 93 : line.points >= 40 ? 88 : line.points >= 30 ? 80 : 77;
     hits.push({
       shape: "stocks",
-      priority: 77,
+      priority: volume,
       category: "PLAYER · DEFENSE",
       heroLabel: stocks === "blk" ? "Blocks" : "Steals",
       heroValue: stocks === "both" ? `${line.steals}+${line.blocks}` : stocks === "stl" ? String(line.steals) : String(line.blocks),
@@ -220,6 +352,7 @@ export function recognizeMoment(line: SlatePlayerLine, ctx: MomentContext): Mome
 
   // Field and three together, even when he barely went to the line.
   // StatMuse prints this as the line (8-10 FG, 5-7 3P), not as true shooting.
+  // Priority scales with volume so a 20-point night never outranks a 50-bomb.
   if (
     line.points >= 20 &&
     fg != null &&
@@ -233,9 +366,13 @@ export function recognizeMoment(line: SlatePlayerLine, ctx: MomentContext): Mome
     const lineBits = `${line.fgm} of ${line.fga} from the field and ${line.threePm} of ${line.threePa} from three`;
     const free =
       ft != null && line.fta >= 2 && ft >= 0.8 ? `, and ${line.ftm} of ${line.fta} at the line` : "";
+    // Stay above a plain "5 threes" card (74) when the FG line is the story,
+    // but well below 40/50-point bombs and monster triple-doubles.
+    const heat =
+      line.points >= 40 ? 88 : line.points >= 30 ? 82 : line.points >= 25 ? 78 : 76;
     hits.push({
       shape: "hot-shot",
-      priority: 88,
+      priority: heat,
       category: "PLAYER · SCORING",
       heroLabel: `FG, ${line.threePm}-${line.threePa} 3P`,
       heroValue: `${line.fgm}-${line.fga}`,

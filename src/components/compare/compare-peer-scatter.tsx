@@ -165,7 +165,14 @@ export function ComparePeerScatter({
       />
       <div ref={boxRef} className="w-full min-w-0" style={{ height }}>
         {width > 0 ? (
-          <svg width={width} height={height} role="img" aria-label={`${preset.title} scatter`}>
+          <svg
+            width={width}
+            height={height}
+            role="img"
+            aria-label={`${preset.title} scatter`}
+            data-hover-svg
+            data-compare-chart
+          >
             {yTicks.map((t) => (
               <g key={`y${t}`}>
                 <line
@@ -246,40 +253,53 @@ export function ComparePeerScatter({
               />
             ) : null}
             <g className="text-foreground">
-              {pool.map((p) => (
-                <circle
-                  key={`${p.season}-${p.id}`}
-                  cx={sx(p.x)}
-                  cy={sy(p.y)}
-                  r={2.6}
-                  fill="currentColor"
-                  fillOpacity={0.2}
-                >
-                  <title>
-                    {`${p.name}${multiSeason ? ` (${p.season})` : ""}: ${preset.xLabel} ${fmt(preset.x, p.x)}, ${preset.yLabel} ${fmt(preset.y, p.y)}`}
-                  </title>
-                </circle>
-              ))}
+              {pool.map((p) => {
+                const id = `${p.season}-${p.id}`;
+                return (
+                  <g
+                    key={id}
+                    data-hover-point
+                    data-tip={`${p.name}${multiSeason ? ` (${p.season})` : ""}`}
+                    data-tip-sub={`${preset.xLabel} ${fmt(preset.x, p.x)} · ${preset.yLabel} ${fmt(preset.y, p.y)}`}
+                  >
+                    {/* Invisible hit pad — CSS handles the visual lift, no React re-render. */}
+                    <circle cx={sx(p.x)} cy={sy(p.y)} r={12} fill="transparent" />
+                    <circle
+                      data-motion-dot
+                      data-tip-anchor
+                      cx={sx(p.x)}
+                      cy={sy(p.y)}
+                      r={2.8}
+                      fill="currentColor"
+                      fillOpacity={0.24}
+                    />
+                  </g>
+                );
+              })}
             </g>
             {marks.map((mk, i) => {
               const cx = sx(mk.x);
               const cy = sy(mk.y);
               const right = cx < m.left + iw * 0.7;
               return (
-                <g key={i}>
+                <g
+                  key={`mark-${i}`}
+                  data-hover-point
+                  data-hover-mark
+                  data-tip={mk.name}
+                  data-tip-sub={`${preset.xLabel} ${fmt(preset.x, mk.x)} · ${preset.yLabel} ${fmt(preset.y, mk.y)}`}
+                >
+                  <circle cx={cx} cy={cy} r={16} fill="transparent" />
                   <circle
                     data-motion-dot
+                    data-tip-anchor
                     cx={cx}
                     cy={cy}
                     r={7}
                     fill={mk.color}
                     stroke="var(--background)"
                     strokeWidth={2.5}
-                  >
-                    <title>
-                      {`${mk.name}: ${preset.xLabel} ${fmt(preset.x, mk.x)}, ${preset.yLabel} ${fmt(preset.y, mk.y)}`}
-                    </title>
-                  </circle>
+                  />
                   <text
                     x={cx + (right ? 11 : -11)}
                     y={cy + (i === 0 ? -6 : 14)}
@@ -290,6 +310,7 @@ export function ComparePeerScatter({
                     stroke="var(--background)"
                     strokeWidth={3}
                     paintOrder="stroke"
+                    className="pointer-events-none"
                   >
                     {mk.name}
                   </text>

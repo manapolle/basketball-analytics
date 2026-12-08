@@ -13,8 +13,6 @@ import {
 } from "@/lib/team-overview-types";
 import { cn } from "@/lib/utils";
 
-const WIN = "var(--data-positive)";
-const LOSS = "var(--data-negative)";
 const WIN_SOFT = "var(--accent-positive-soft)";
 const LOSS_SOFT = "var(--accent-negative-soft)";
 
@@ -77,17 +75,18 @@ export function NetLadder({
         {shown.map((r, i) => {
           const own = r.teamId === teamId;
           const h = (Math.abs(r.net) / max) * 50;
-          const on = hover === r.teamId;
           return (
             <button
               key={r.teamId}
               type="button"
-              className="relative flex min-w-0 flex-1 flex-col"
+              className="group/ladder relative flex min-w-0 flex-1 flex-col"
               data-hover-item
               data-tip={r.abbr}
               data-tip-sub={`${r.net > 0 ? "+" : ""}${formatNumber(r.net, 1)} per game`}
               style={{ "--i": Math.round((i / Math.max(1, shown.length - 1)) * 16) } as CSSProperties}
-              onPointerEnter={() => setHover(r.teamId)}
+              onPointerEnter={() =>
+                setHover((prev) => (prev === r.teamId ? prev : r.teamId))
+              }
               onFocus={() => setHover(r.teamId)}
               onClick={() => setHover(r.teamId)}
               aria-label={`${r.abbr} ${r.net > 0 ? "+" : ""}${formatNumber(r.net, 1)}`}
@@ -97,10 +96,10 @@ export function NetLadder({
                 <span
                   data-motion-bar="y"
                   data-tip-anchor
-                  className="absolute inset-x-[12%] rounded-[3px]"
+                  className="absolute inset-x-[12%] rounded-[3px] transition-[filter] duration-75 group-hover/ladder:brightness-110 group-hover/ladder:saturate-125"
                   style={{
                     transformOrigin: r.net >= 0 ? "bottom" : "top",
-                    background: own ? accent : on ? (r.net >= 0 ? WIN : LOSS) : r.net >= 0 ? WIN_SOFT : LOSS_SOFT,
+                    background: own ? accent : r.net >= 0 ? WIN_SOFT : LOSS_SOFT,
                     height: `${Math.max(1.5, h)}%`,
                     ...(r.net >= 0 ? { bottom: "50%" } : { top: "50%" }),
                     boxShadow: own ? `0 0 0 2px var(--background), 0 0 0 3.5px ${accent}` : undefined,
@@ -110,10 +109,14 @@ export function NetLadder({
               <span
                 className={cn(
                   "mt-1 self-center whitespace-nowrap text-center text-[9px] tabular-nums sm:text-[10px]",
-                  own ? "font-bold text-foreground" : "text-muted-foreground"
+                  own
+                    ? "font-bold text-foreground"
+                    : scope === "league"
+                      ? "font-bold text-foreground opacity-0 transition-opacity duration-75 group-hover/ladder:opacity-100"
+                      : "text-muted-foreground"
                 )}
               >
-                {scope === "league" && !own && !on ? "" : r.abbr}
+                {r.abbr}
               </span>
             </button>
           );

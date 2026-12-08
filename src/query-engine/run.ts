@@ -10,6 +10,8 @@ import { buildFollowUpLinks, buildQueryPlan } from "./followups";
 import { applyAskContext, type AskContext } from "./ask-context";
 import type { AskDrblResult, BasketballQueryAst } from "./types";
 import { ASK_DRBL_VERSION } from "./types";
+import { clampAskQuery } from "@/lib/abuse/limits";
+import { noteAbuse } from "@/lib/abuse/metrics";
 
 export type RunAskDrblOptions = {
   /** Continue after ambiguity — force-resolve the player entity. */
@@ -133,7 +135,9 @@ export async function runAskDrbl(
   rawQuery: string,
   options: RunAskDrblOptions = {}
 ): Promise<AskDrblResult> {
-  const trimmed = rawQuery.trim();
+  const clamped = clampAskQuery(rawQuery);
+  if (clamped.truncated) noteAbuse("query_clamped", "/ask");
+  const trimmed = clamped.query;
   if (!trimmed) {
     const ast: BasketballQueryAst = {
       version: 1,

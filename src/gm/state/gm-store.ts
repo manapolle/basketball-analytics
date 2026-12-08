@@ -479,9 +479,9 @@ export const useGmStore = create<GmStore>()(
           if (!replace) {
             await allocateNewSave({ userTeamId });
           }
-          const league = createGeneratedLeague({ userTeamId });
-          set({ league, seedError: null });
-          useMyLeagueStore.getState().bootstrap(league);
+        const league = createGeneratedLeague({ userTeamId });
+        set({ league, seedError: null });
+        useMyLeagueStore.getState().bootstrap(league);
           await get().refreshSaves();
         })();
       },
@@ -833,14 +833,14 @@ export const useGmStore = create<GmStore>()(
           schedule = schedule.map((x) => (x.id === g.id ? result.game : x));
           if (gameCounts(g)) {
             players = recordSimGame(players, result.box, boxScores);
-            standings = applyGameToStandings(
-              standings,
-              state.teams,
-              g.homeTeamId,
-              g.awayTeamId,
-              result.game.homeScore!,
-              result.game.awayScore!
-            );
+          standings = applyGameToStandings(
+            standings,
+            state.teams,
+            g.homeTeamId,
+            g.awayTeamId,
+            result.game.homeScore!,
+            result.game.awayScore!
+          );
           }
           boxScores = [result.box, ...boxScores].slice(0, 400);
           const cupNote = cupChampionNews(state, result.game);
@@ -894,13 +894,13 @@ export const useGmStore = create<GmStore>()(
         const playedTarget = schedule.find((game) => game.id === targetId);
         state = noteTradeDeadline(
           withUpdate({
-            ...state,
+          ...state,
             day: playedTarget?.day ?? state.day,
-            schedule,
-            standings,
-            players,
-            boxScores,
-            news,
+          schedule,
+          standings,
+          players,
+          boxScores,
+          news,
           })
         );
         state = rebalanceForInjuryChanges(state, playersBeforeInjuries);
@@ -937,7 +937,7 @@ export const useGmStore = create<GmStore>()(
         syncMyLeague(next);
         if (isCalendarPaused(next) || next.incomingOffer) get().stopAutoSim();
         if (stepped.seasonOver && !isCalendarPaused(next) && !next.incomingOffer) {
-          get().advanceToPlayoffs();
+            get().advanceToPlayoffs();
         }
       },
 
@@ -1035,7 +1035,7 @@ export const useGmStore = create<GmStore>()(
         if (start.incomingOffer || isCalendarPaused(start)) return;
         const startPlayed = userGamesPlayed(start);
         const deadlineDay = tradeDeadlineDay(start.schedule);
-        set({
+          set({
           simRun: {
             kind,
             startPlayed,
@@ -1816,21 +1816,21 @@ export const useGmStore = create<GmStore>()(
                   championSeen: false,
                 },
                 day: league.day + 1,
-                news: [
-                  {
-                    id: uid("news"),
-                    day: league.day,
-                    season: league.season,
+              news: [
+                {
+                  id: uid("news"),
+                  day: league.day,
+                  season: league.season,
                     headline: champion
                       ? `${(league.teams.find((team) => team.id === champion.teamId)?.abbr ?? "NBA").toUpperCase()} are champions`
                       : "Champions crowned",
                     body: champion
                       ? `Finals MVP is locked. Open home for the splash, then the draft desk.`
                       : "The Finals are over. Open home for the next step.",
-                    tone: "good" as const,
-                  },
-                  ...league.news,
-                ].slice(0, 50),
+                  tone: "good" as const,
+                },
+                ...league.news,
+              ].slice(0, 50),
               }),
               playersBeforeInjuries
             );
@@ -1843,12 +1843,12 @@ export const useGmStore = create<GmStore>()(
 
         const playoffState = rebalanceForInjuryChanges(
           withUpdate({
-            ...league,
-            playoffBracket: bracket,
-            schedule,
-            boxScores,
-            players,
-            day: league.day + 1,
+          ...league,
+          playoffBracket: bracket,
+          schedule,
+          boxScores,
+          players,
+          day: league.day + 1,
           }),
           playersBeforeInjuries
         );
@@ -2439,7 +2439,7 @@ export const useGmStore = create<GmStore>()(
           try {
             await state?.refreshSaves();
           } finally {
-            state?.setHydrated(true);
+        state?.setHydrated(true);
           }
         })();
       },

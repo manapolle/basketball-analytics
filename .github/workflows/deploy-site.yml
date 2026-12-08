@@ -62,6 +62,40 @@ jobs:
             echo "::warning title=Worker bundle size::Upload is ${kib} KiB (soft ceiling 61440 KiB). Still under Cloudflare's 65536 KiB hard limit."
           fi
 
+      # PAGE_CACHE keys include CF_VERSION_METADATA.id, so every ship starts cold.
+      # Warm the routes users hit first; otherwise the whole site feels slow until traffic refills KV.
+      - name: Warm PAGE_CACHE
+        if: success()
+        run: |
+          set -euo pipefail
+          paths=("/" "/scores" "/explore/games" "/explore/players" "/explore/teams" "/ask")
+          if games=$(curl -fsS --max-time 15 \
+            "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard" \
+            | node -e '
+              let s=""; process.stdin.on("data",d=>s+=d); process.stdin.on("end",()=>{
+                try {
+                  const d=JSON.parse(s);
+                  for (const e of d.events||[]) {
+                    const st=e.competitions?.[0]?.status?.type?.state;
+                    if (st==="in"||st==="post") console.log("/games/"+e.id);
+                  }
+                } catch {}
+              });
+            '); then
+            while IFS= read -r g; do
+              [ -n "$g" ] && paths+=("$g")
+            done <<< "$games"
+          fi
+          echo "Warming ${#paths[@]} paths on https://drbl.io"
+          for path in "${paths[@]}"; do
+            code=$(curl -sS -o /dev/null -w "%{http_code} %{time_total}" \
+              --max-time 90 \
+              -H "Accept: text/html" \
+              -H "User-Agent: drbl-deploy-cache-warm" \
+              "https://drbl.io${path}" || echo "ERR 0")
+            echo "  ${path} → ${code}"
+          done
+
       - name: Summary
         if: always()
         run: |
@@ -69,3 +103,4 @@ jobs:
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "- ref: \`${{ github.sha }}\`" >> "$GITHUB_STEP_SUMMARY"
           echo "- no daily sync / data refresh" >> "$GITHUB_STEP_SUMMARY"
+          echo "- PAGE_CACHE warm after deploy" >> "$GITHUB_STEP_SUMMARY"

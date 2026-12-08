@@ -84,11 +84,12 @@ export function TeamRosterWar1Panel({
         <LeagueLadder
           squads={squads}
           pageAbbr={pageSquad.abbreviation}
-          focus={ladderFocus}
           accent={chartTheme.teamColor(pageSquad.abbreviation).color}
           season={season}
           label="League roster sums"
-          onHover={setHoverAbbr}
+          onHover={(abbr) =>
+            setHoverAbbr((prev) => (prev === abbr ? prev : abbr))
+          }
         />
         <p className={cn(type.bodySm, "tabular-nums")}>
           <span className="font-bold">{ladderFocus.abbreviation}</span>{" "}
@@ -296,7 +297,6 @@ function PlayerDetail({
 function LeagueLadder({
   squads,
   pageAbbr,
-  focus,
   accent,
   season,
   label,
@@ -304,7 +304,6 @@ function LeagueLadder({
 }: {
   squads: RosterWarSquad[];
   pageAbbr: string;
-  focus: RosterWarSquad;
   accent: string;
   season: string;
   label: string;
@@ -323,7 +322,6 @@ function LeagueLadder({
       >
         {squads.map((squad, index) => {
           const own = squad.abbreviation === pageAbbr;
-          const hovered = squad.abbreviation === focus.abbreviation && !own;
           const h = (Math.abs(squad.war1) / max) * 50;
           const href =
             !own && squad.espnTeamId
@@ -349,15 +347,17 @@ function LeagueLadder({
               <span
                 className={cn(
                   "mt-1 self-center whitespace-nowrap text-center text-[9px] tabular-nums sm:text-[10px]",
-                  own || hovered ? "font-bold text-foreground" : "text-muted-foreground"
+                  own
+                    ? "font-bold text-foreground"
+                    : "font-bold text-foreground opacity-0 transition-opacity duration-75 group-hover/ladder:opacity-100"
                 )}
               >
-                {own || hovered ? squad.abbreviation : ""}
+                {squad.abbreviation}
               </span>
             </>
           );
           const shared = {
-            className: "relative flex min-w-0 flex-1 flex-col",
+            className: "group/ladder relative flex min-w-0 flex-1 flex-col",
             "data-hover-item": true,
             "data-tip": squad.abbreviation,
             "data-tip-sub": `${formatNumber(displayedRosterWar1(squad.war1), 2)} WAR1 · ${formatNumber(squad.lineWins, 1)} wins per 82`,

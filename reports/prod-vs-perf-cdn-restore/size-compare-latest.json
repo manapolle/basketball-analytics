@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/",
+    "prod": 238087,
+    "perf": 236868,
+    "ratio": 1.005,
+    "cache": "EDGE"
+  },
+  {
+    "path": "/explore/players",
+    "prod": 228818,
+    "perf": 215742,
+    "ratio": 1.061,
+    "cache": "EDGE"
+  },
+  {
+    "path": "/players/4065648",
+    "prod": 563615,
+    "perf": 260510,
+    "ratio": 2.164,
+    "cache": "EDGE"
+  },
+  {
+    "path": "/standings",
+    "prod": 229752,
+    "perf": 222380,
+    "ratio": 1.033,
+    "cache": "EDGE"
+  },
+  {
+    "path": "/scores",
+    "prod": 156844,
+    "perf": 141986,
+    "ratio": 1.105,
+    "cache": "EDGE"
+  },
+  {
+    "path": "/games/401914126",
+    "prod": 572756,
+    "perf": 305543,
+    "ratio": 1.875,
+    "cache": "EDGE"
+  }
+]

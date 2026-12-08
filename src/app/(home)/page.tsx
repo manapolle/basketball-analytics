@@ -32,10 +32,15 @@ import {
   homeShellPhase,
 } from "@/data/queries/home-season-moment";
 import {
+  getBundledAboveNorm,
+  getBundledRecentInsights,
+} from "@/data/runtime/recent-insights-snapshot";
+import {
   homeLayoutForPhase,
   type HomeModuleId,
   type HomeSeasonMoment,
 } from "@/lib/home-season-moment";
+import type { RecentInsight } from "@/lib/recent-insights";
 import { yieldForStreaming } from "@/lib/stream-yield";
 import { JsonLd } from "@/components/seo/json-ld";
 import {
@@ -146,32 +151,59 @@ async function HomeHotCold() {
   );
 }
 
-async function HomeFindings() {
-  const { getLiveRecentInsights } = await import(
-    "@/data/queries/recent-insights-live"
-  );
-  const live = await getLiveRecentInsights();
-  if (live) {
-    return <FindingsSection insights={live.insights} />;
-  }
+/**
+ * Paint baked insights in the first HTML. Live refresh may replace them, but
+ * only if it settles quickly — otherwise the late cards steal LCP.
+ */
+const INSIGHTS_LIVE_BUDGET_MS = 250;
 
-  const { getBundledRecentInsights } = await import(
-    "@/data/runtime/recent-insights-snapshot"
+function HomeFindings() {
+  const bundled = getBundledRecentInsights();
+  return (
+    <Suspense
+      fallback={
+        <FindingsSection insights={bundled} empty={bundled.length === 0} />
+      }
+    >
+      <HomeFindingsLive bundled={bundled} />
+    </Suspense>
   );
-  const insights = getBundledRecentInsights();
+}
+
+async function HomeFindingsLive({ bundled }: { bundled: RecentInsight[] }) {
+  const [{ getLiveRecentInsights }, { withBudget }] = await Promise.all([
+    import("@/data/queries/recent-insights-live"),
+    import("@/data/queries/budget"),
+  ]);
+  const { value: live } = await withBudget(
+    getLiveRecentInsights(),
+    INSIGHTS_LIVE_BUDGET_MS,
+    null
+  );
+  const insights = live?.insights?.length ? live.insights : bundled;
   return <FindingsSection insights={insights} empty={insights.length === 0} />;
 }
 
-async function HomeAboveNorm() {
-  const { getLiveRecentInsights } = await import(
-    "@/data/queries/recent-insights-live"
+function HomeAboveNorm() {
+  const bundled = getBundledAboveNorm();
+  return (
+    <Suspense fallback={<AboveNormPanel nights={bundled} />}>
+      <HomeAboveNormLive bundled={bundled} />
+    </Suspense>
   );
-  const live = await getLiveRecentInsights();
-  if (live) return <AboveNormPanel nights={live.aboveNorm} />;
-  const { getBundledAboveNorm } = await import(
-    "@/data/runtime/recent-insights-snapshot"
+}
+
+async function HomeAboveNormLive({ bundled }: { bundled: RecentInsight[] }) {
+  const [{ getLiveRecentInsights }, { withBudget }] = await Promise.all([
+    import("@/data/queries/recent-insights-live"),
+    import("@/data/queries/budget"),
+  ]);
+  const { value: live } = await withBudget(
+    getLiveRecentInsights(),
+    INSIGHTS_LIVE_BUDGET_MS,
+    null
   );
-  return <AboveNormPanel nights={getBundledAboveNorm()} />;
+  return <AboveNormPanel nights={live?.aboveNorm?.length ? live.aboveNorm : bundled} />;
 }
 
 const SIDEBAR_FEED_BUDGET_MS = 4_500;
@@ -269,17 +301,11 @@ function renderModule(
         </Streamed>
       );
     case "findings":
-      return (
-        <Streamed key={id} id={id}>
-          <HomeFindings />
-        </Streamed>
-      );
+      // Bundled cards in the first HTML (no tall skeleton) so LCP is not a
+      // late-streaming description paragraph.
+      return <HomeFindings key={id} />;
     case "above-norm":
-      return (
-        <Streamed key={id} id={id}>
-          <HomeAboveNorm />
-        </Streamed>
-      );
+      return <HomeAboveNorm key={id} />;
     case "injuries":
       return (
         <Streamed key={id} id={id}>
@@ -362,6 +388,7 @@ export default async function HomePage() {
   return (
     <main
       data-motion-page
+      data-motion-eager
       data-home-stack
       className="site-shell flex flex-col gap-5 py-5 sm:py-7"
       data-season-phase={phase}

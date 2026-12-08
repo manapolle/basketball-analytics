@@ -1,0 +1,424 @@
+{
+  "base": "https://drbl.io",
+  "html": {
+    "cold": [
+      {
+        "path": "/",
+        "status": 200,
+        "elapsed_s": 1.259,
+        "wire_bytes": 34105,
+        "html_bytes": 34105,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=1800",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "308",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f53532ead5e738-EWR",
+          "x-drbl-cached-at": "1792805031567"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/scores",
+        "status": 200,
+        "elapsed_s": 2.412,
+        "wire_bytes": 26630,
+        "html_bytes": 26630,
+        "headers": {
+          "cache-control": "public, max-age=0, s-maxage=120, stale-while-revalidate=600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "x-page-cache": "MISS",
+          "server": "cloudflare",
+          "cf-ray": "a4f5353bbb8f434d-EWR",
+          "x-drbl-locale-vary": "Cookie, Accept-Language"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/explore/players",
+        "status": 200,
+        "elapsed_s": 0.982,
+        "wire_bytes": 50240,
+        "html_bytes": 50240,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "295",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f5354bbed4f9a9-EWR",
+          "x-drbl-cached-at": "1792805048072"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/standings",
+        "status": 200,
+        "elapsed_s": 1.226,
+        "wire_bytes": 36551,
+        "html_bytes": 36551,
+        "headers": {
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "x-page-cache": "MISS",
+          "server": "cloudflare",
+          "cf-ray": "a4f53552dbb1d218-EWR",
+          "x-drbl-locale-vary": "Cookie, Accept-Language"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/players/4065648",
+        "status": 200,
+        "elapsed_s": 7.573,
+        "wire_bytes": 74332,
+        "html_bytes": 74332,
+        "headers": {
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "x-page-cache": "MISS",
+          "server": "cloudflare",
+          "cf-ray": "a4f5355b7ffc7291-EWR",
+          "x-drbl-locale-vary": "Cookie, Accept-Language"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/games/401914126",
+        "status": 200,
+        "elapsed_s": 15.655,
+        "wire_bytes": 93673,
+        "html_bytes": 93673,
+        "headers": {
+          "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "x-page-cache": "MISS",
+          "server": "cloudflare",
+          "cf-ray": "a4f5358bde845e7f-EWR",
+          "x-drbl-locale-vary": "Cookie, Accept-Language"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      }
+    ],
+    "warm": [
+      {
+        "path": "/",
+        "status": 200,
+        "elapsed_s": 1.879,
+        "wire_bytes": 34104,
+        "html_bytes": 34104,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=1800",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "338",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f535eeac12d2b1-EWR",
+          "x-drbl-cached-at": "1792805031567"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/scores",
+        "status": 200,
+        "elapsed_s": 1.199,
+        "wire_bytes": 26623,
+        "html_bytes": 26623,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=120, stale-while-revalidate=600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "30",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f535fb68c84b05-EWR",
+          "x-drbl-cached-at": "1792805341404"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/explore/players",
+        "status": 200,
+        "elapsed_s": 1.836,
+        "wire_bytes": 50273,
+        "html_bytes": 50273,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "325",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f53603de5d41fb-EWR",
+          "x-drbl-cached-at": "1792805048072"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/standings",
+        "status": 200,
+        "elapsed_s": 1.477,
+        "wire_bytes": 36551,
+        "html_bytes": 36551,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "31",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f536104a088068-EWR",
+          "x-drbl-cached-at": "1792805343829"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/players/4065648",
+        "status": 200,
+        "elapsed_s": 2.111,
+        "wire_bytes": 74156,
+        "html_bytes": 74156,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "25",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f5361a7e7a7721-EWR",
+          "x-drbl-cached-at": "1792805352176"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/games/401914126",
+        "status": 200,
+        "elapsed_s": 0.918,
+        "wire_bytes": 93928,
+        "html_bytes": 93928,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "10",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f536289dc39cdd-EWR",
+          "x-drbl-cached-at": "1792805368172"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      }
+    ],
+    "warm2": [
+      {
+        "path": "/",
+        "status": 200,
+        "elapsed_s": 1.425,
+        "wire_bytes": 34104,
+        "html_bytes": 34104,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=1800",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "348",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f5362f5b034370-EWR",
+          "x-drbl-cached-at": "1792805031567"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/scores",
+        "status": 200,
+        "elapsed_s": 0.091,
+        "wire_bytes": 26629,
+        "html_bytes": 26629,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=120, stale-while-revalidate=600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "39",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f536393c91c54a-EWR",
+          "x-drbl-cached-at": "1792805341404"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/explore/players",
+        "status": 200,
+        "elapsed_s": 0.106,
+        "wire_bytes": 50240,
+        "html_bytes": 50240,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "332",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f5363acaae0fa4-EWR",
+          "x-drbl-cached-at": "1792805048072"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/standings",
+        "status": 200,
+        "elapsed_s": 0.105,
+        "wire_bytes": 36562,
+        "html_bytes": 36562,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "37",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f5363c7b60f569-EWR",
+          "x-drbl-cached-at": "1792805343829"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/players/4065648",
+        "status": 200,
+        "elapsed_s": 0.112,
+        "wire_bytes": 74158,
+        "html_bytes": 74158,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "29",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f5363dfeece56c-EWR",
+          "x-drbl-cached-at": "1792805352176"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      },
+      {
+        "path": "/games/401914126",
+        "status": 200,
+        "elapsed_s": 0.204,
+        "wire_bytes": 93933,
+        "html_bytes": 93933,
+        "headers": {
+          "cf-cache-status": "HIT",
+          "cache-control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "age": "13",
+          "x-page-cache": "EDGE",
+          "server": "cloudflare",
+          "cf-ray": "a4f536401e6d5e39-EWR",
+          "x-drbl-cached-at": "1792805368172"
+        },
+        "has_home_api_hint": false,
+        "data_page_cache": null,
+        "title": ""
+      }
+    ]
+  },
+  "apis": [
+    {
+      "path": "/api/home/insights",
+      "status": 200,
+      "elapsed_s": 2.137,
+      "bytes": 6309,
+      "cache_control": "public, max-age=0, s-maxage=120, stale-while-revalidate=1800",
+      "cf_cache": null
+    },
+    {
+      "path": "/api/home/standings",
+      "status": 200,
+      "elapsed_s": 0.828,
+      "bytes": 2916,
+      "cache_control": "public, max-age=0, s-maxage=120, stale-while-revalidate=1800",
+      "cf_cache": null
+    },
+    {
+      "path": "/api/home/performers",
+      "status": 200,
+      "elapsed_s": 4.608,
+      "bytes": 2812,
+      "cache_control": "public, max-age=0, s-maxage=120, stale-while-revalidate=1800",
+      "cf_cache": null
+    },
+    {
+      "path": "/api/home/hot-cold",
+      "status": 200,
+      "elapsed_s": 1.639,
+      "bytes": 58,
+      "cache_control": "public, max-age=0, s-maxage=120, stale-while-revalidate=1800",
+      "cf_cache": null
+    },
+    {
+      "path": "/api/home/week-strip",
+      "status": 200,
+      "elapsed_s": 2.629,
+      "bytes": 13743,
+      "cache_control": "public, max-age=0, s-maxage=30, stale-while-revalidate=120",
+      "cf_cache": null
+    }
+  ],
+  "ts": "2026-10-24T01:29:53Z"
+}

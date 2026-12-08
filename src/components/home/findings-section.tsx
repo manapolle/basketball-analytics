@@ -21,16 +21,15 @@ import {
   teamColor,
 } from "@/components/home/insight-visuals";
 import { InsightCardLink, InsightMorph } from "@/components/home/insight-morph";
+import { FindingsSectionHeader } from "@/components/home/findings-section-header";
 import { AppLink } from "@/components/ui/app-link";
 import { Badge } from "@/components/ui/badge";
-import { SectionLink } from "@/components/ui/section-link";
 import type { RecentInsight, RecentInsightGame } from "@/lib/recent-insights";
 import { findingHref, insightMorphName } from "@/lib/finding-href";
 import { surpriseRule } from "@/lib/recent-insights";
 import { formatGameCalendarDate } from "@/i18n/format-date";
 import { cn } from "@/lib/utils";
 import { useLocale, useTranslations } from "next-intl";
-import { getTranslations } from "next-intl/server";
 
 export { AnalyticsDesk } from "@/components/home/analytics-desk";
 
@@ -119,16 +118,17 @@ function pairByHeight(items: RecentInsight[]): RecentInsight[] {
   return orderByHeight(items, 2);
 }
 
-/** Homepage Recent Insights: cards from the latest completed games. */
-export async function FindingsSection({
+/**
+ * Homepage Recent Insights. Sync so baked cards can sit in the Suspense
+ * fallback and ship in the first HTML (avoids a late description LCP).
+ */
+export function FindingsSection({
   insights,
   empty = false,
 }: {
   insights: RecentInsight[];
   empty?: boolean;
 }) {
-  const t = await getTranslations("Home");
-  const tCommon = await getTranslations("Common");
   const asOf = todayIsoDate();
   const stories = insights.filter((x) => x.focus !== "surprise");
   // Two columns, so an odd last card would leave a hole; drop it instead.
@@ -136,16 +136,8 @@ export async function FindingsSection({
   const cards = pairByHeight(even);
 
   return (
-    <section
-      className="sports-card flex flex-col gap-3 p-4 sm:p-[21px]"
-    >
-      <div className="flex items-center justify-between gap-3">
-        <h2 className="type-heading">{t("recentInsights")}</h2>
-        <SectionLink href="/findings">{tCommon("seeAll")}</SectionLink>
-      </div>
-      {empty ? (
-        <p className="type-caption text-muted-foreground">{t("insightsEmpty")}</p>
-      ) : null}
+    <section className="sports-card flex flex-col gap-3 p-4 sm:p-[21px]">
+      <FindingsSectionHeader empty={empty} />
       {cards.length ? (
         <div data-motion-list className="grid min-w-0 items-stretch gap-4 sm:grid-cols-2">
           {cards.map((insight) => (
@@ -526,7 +518,10 @@ export function InsightCard({ insight, asOf: _asOf }: { insight: RecentInsight; 
           </AppLink>
         ) : null}
 
-        <p className="type-caption line-clamp-2 min-h-7 text-muted-foreground" title={insight.description}>
+        <p
+          className="type-caption line-clamp-2 max-w-[36ch] min-h-7 text-muted-foreground"
+          title={insight.description}
+        >
           {insight.description}
         </p>
         </div>

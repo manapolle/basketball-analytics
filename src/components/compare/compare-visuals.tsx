@@ -65,9 +65,21 @@ export function ScoringMix({
         title="Scoring mix"
         caption={`Points ${basisPhrase} from twos, threes and free throws. Both bars share one scale.`}
       />
-      <ul className="flex flex-col gap-4">
-        {sides.map(({ side, name, color, mix }) => (
-          <li key={side} className="flex flex-col gap-1.5">
+      <ul data-hover-group data-motion-list className="flex flex-col gap-4">
+        {sides.map(({ side, name, color, mix }, i) => (
+          <li
+            key={side}
+            data-hover-item
+            data-motion="row"
+            data-tip={name}
+            data-tip-sub={
+              mix
+                ? `${formatNumber(mix.total, 1)} PTS · 2PT ${formatNumber(mix.twos, 1)} · 3PT ${formatNumber(mix.threes, 1)} · FT ${formatNumber(mix.fts, 1)}`
+                : "Shot types unavailable"
+            }
+            className="flex flex-col gap-1.5"
+            style={{ ["--i" as string]: i }}
+          >
             <div className="flex items-baseline justify-between gap-2">
               <span className={cn(type.caption, "truncate font-bold")}>{name}</span>
               <span className="text-lg font-black tabular-nums leading-none" style={{ color }}>
@@ -81,6 +93,7 @@ export function ScoringMix({
               <div className={cn(BAR_TRACK, "flex h-6 gap-px")}>
                 <div
                   data-motion-bar="x"
+                  data-tip-anchor
                   className="flex origin-left gap-px"
                   style={{ width: `${(mix.total / peak) * 100}%` }}
                 >
@@ -93,7 +106,8 @@ export function ScoringMix({
                         key={part.key}
                         className="relative flex h-full min-w-0 items-center justify-center overflow-hidden first:rounded-l-full last:rounded-r-full"
                         style={{ flexGrow: value, flexBasis: 0 }}
-                        title={`${part.label}: ${formatNumber(value, 1)} points (${formatPct(share, 0)})`}
+                        data-tip={`${part.label}: ${formatNumber(value, 1)} points`}
+                        data-tip-sub={formatPct(share, 0)}
                       >
                         <span
                           aria-hidden
@@ -169,9 +183,17 @@ export function Playmaking({
         title="Playmaking"
         caption={`Assists against turnovers ${basisPhrase}. AST/TO is assists per turnover, so higher is safer.`}
       />
-      <ul className="flex flex-col gap-4">
-        {rows.map(({ side, name, color, ast, tov }) => (
-          <li key={side} className="flex flex-col gap-1.5">
+      <ul data-hover-group data-motion-list className="flex flex-col gap-4">
+        {rows.map(({ side, name, color, ast, tov }, i) => (
+          <li
+            key={side}
+            data-hover-item
+            data-motion="row"
+            data-tip={name}
+            data-tip-sub={`${sideDisplay(dims, "atr", side)} AST/TO · ${ast != null ? formatNumber(ast, 1) : "—"} AST · ${tov != null ? formatNumber(tov, 1) : "—"} TOV`}
+            className="flex flex-col gap-1.5"
+            style={{ ["--i" as string]: i }}
+          >
             <div className="flex items-baseline justify-between gap-2">
               <span className={cn(type.caption, "truncate font-bold")}>{name}</span>
               <span className="text-lg font-black tabular-nums leading-none" style={{ color }}>
@@ -201,6 +223,7 @@ export function Playmaking({
                   {ast != null ? (
                     <div
                       data-motion-bar="x"
+                      data-tip-anchor
                       className="h-full origin-left rounded-full"
                       style={{ width: `${(ast / peak) * 100}%`, background: color }}
                     />
@@ -285,17 +308,22 @@ export function ShootingSplits({
           {bName}
         </span>
       </div>
-      <ul className="flex flex-col gap-2.5">
-        {rows.map((row) => {
+      <ul data-hover-group data-motion-list className="flex flex-col gap-2.5">
+        {rows.map((row, i) => {
           const lo = Math.min(row.a ?? row.b!, row.b ?? row.a!);
           const hi = Math.max(row.a ?? row.b!, row.b ?? row.a!);
           return (
             <li
               key={row.id}
+              data-hover-item
+              data-motion="row"
+              data-tip={row.label}
+              data-tip-sub={`${aName} ${row.a != null ? formatPct(row.a) : "—"} · ${bName} ${row.b != null ? formatPct(row.b) : "—"}`}
               className="grid grid-cols-[3rem_minmax(0,1fr)_6.5rem] items-center gap-2"
+              style={{ ["--i" as string]: i }}
             >
               <span className={cn(type.caption, "font-bold")}>{metricLabel(row.label)}</span>
-              <div className="relative h-5">
+              <div className="relative h-5" data-tip-anchor>
                 <div className="absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 rounded-full bg-foreground/[0.08]" />
                 {[0.25, 0.5, 0.75].map((g) => (
                   <span
@@ -317,7 +345,8 @@ export function ShootingSplits({
                       key={avg.season + color}
                       className="absolute top-0 h-5 w-0.5 -translate-x-1/2 rounded-full"
                       style={{ left: pos(v), background: color, opacity: 0.55 }}
-                      title={`${avg.season} average ${formatPct(v)}`}
+                      data-tip={`${avg.season} average`}
+                      data-tip-sub={formatPct(v)}
                     />
                   ) : null;
                 })}
@@ -325,13 +354,16 @@ export function ShootingSplits({
                   const v = row[side];
                   if (v == null) return null;
                   const color = side === "a" ? aColor : bColor;
+                  const who = side === "a" ? aName : bName;
                   return (
                     <span
                       key={side}
                       data-motion-dot
+                      data-hover-point
+                      data-tip={who}
+                      data-tip-sub={`${row.label} ${formatPct(v)}`}
                       className="absolute top-1/2 size-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full ring-2 ring-background"
                       style={{ left: pos(v), background: color }}
-                      title={`${side === "a" ? aName : bName}: ${formatPct(v)}`}
                     />
                   );
                 })}

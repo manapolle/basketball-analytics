@@ -427,37 +427,35 @@ type PerMinute = {
   tov: number;
 };
 
-/**
- * Shot mix and per-minute counting from the season the player entered with.
- * Prospects and generated players fall back to the attribute sheet.
- */
-function perMinute(player: GmPlayer): PerMinute {
+function entryLinePerMinute(player: GmPlayer): PerMinute | null {
   const line = player.nbaSeason;
   const minutes = line && line.gp > 0 ? line.min : 0;
-  if (line && line.gp >= 5 && minutes >= 40 && line.fga > 0) {
-    const twoA = Math.max(1, line.fga - line.tpa);
-    const twoM = Math.max(0, line.fgm - line.tpm);
-    const orb =
-      line.orb ??
-      line.reb * (player.position === "C" || player.position === "PF" ? 0.32 : 0.16);
-    const drb = line.drb ?? Math.max(0, line.reb - orb);
-    return {
-      mpg: line.min / line.gp,
-      fga: line.fga / minutes,
-      threeShare: clamp((line.tpa / line.fga) * 1.035, 0, 0.9),
-      ftPerFga: clamp(line.fta / line.fga, 0, 1.2),
-      twoPct: clamp(twoM / twoA, 0.3, 0.85),
-      threePct: line.tpa > 0 ? clamp(line.tpm / line.tpa, 0.15, 0.55) : 0,
-      ftPct: line.fta > 0 ? clamp(line.ftm / line.fta, 0.35, 0.98) : 0.75,
-      orb: orb / minutes,
-      drb: drb / minutes,
-      ast: line.ast / minutes,
-      stl: line.stl / minutes,
-      blk: line.blk / minutes,
-      tov: line.tov / minutes,
-    };
-  }
+  if (!line || line.gp < 5 || minutes < 40 || line.fga <= 0) return null;
+  const twoA = Math.max(1, line.fga - line.tpa);
+  const twoM = Math.max(0, line.fgm - line.tpm);
+  const orb =
+    line.orb ??
+    line.reb * (player.position === "C" || player.position === "PF" ? 0.32 : 0.16);
+  const drb = line.drb ?? Math.max(0, line.reb - orb);
+  return {
+    mpg: line.min / line.gp,
+    fga: line.fga / minutes,
+    threeShare: clamp((line.tpa / line.fga) * 1.035, 0, 0.9),
+    ftPerFga: clamp(line.fta / line.fga, 0, 1.2),
+    twoPct: clamp(twoM / twoA, 0.3, 0.85),
+    threePct: line.tpa > 0 ? clamp(line.tpm / line.tpa, 0.15, 0.55) : 0,
+    ftPct: line.fta > 0 ? clamp(line.ftm / line.fta, 0.35, 0.98) : 0.75,
+    orb: orb / minutes,
+    drb: drb / minutes,
+    ast: line.ast / minutes,
+    stl: line.stl / minutes,
+    blk: line.blk / minutes,
+    tov: line.tov / minutes,
+  };
+}
 
+/** Attribute / rating fallback used by prospects and thawed veterans. */
+function sheetPerMinute(player: GmPlayer): PerMinute {
   const sheet = player.sheet;
   const threeShare = sheet
     ? clamp(sheet.tendencies.shootThree / 100, 0, 0.85)
@@ -494,6 +492,41 @@ function perMinute(player: GmPlayer): PerMinute {
     blk: big ? 0.035 + player.ratings.defense / 1800 : 0.012,
     tov: 0.04 + usg * 0.08,
   };
+}
+
+function blendPerMinute(entry: PerMinute, sheet: PerMinute, weight: number): PerMinute {
+  const w = clamp(weight, 0, 1);
+  const mix = (a: number, b: number) => a * w + b * (1 - w);
+  return {
+    mpg: mix(entry.mpg, sheet.mpg),
+    fga: mix(entry.fga, sheet.fga),
+    threeShare: mix(entry.threeShare, sheet.threeShare),
+    ftPerFga: mix(entry.ftPerFga, sheet.ftPerFga),
+    twoPct: mix(entry.twoPct, sheet.twoPct),
+    threePct: mix(entry.threePct, sheet.threePct),
+    ftPct: mix(entry.ftPct, sheet.ftPct),
+    orb: mix(entry.orb, sheet.orb),
+    drb: mix(entry.drb, sheet.drb),
+    ast: mix(entry.ast, sheet.ast),
+    stl: mix(entry.stl, sheet.stl),
+    blk: mix(entry.blk, sheet.blk),
+    tov: mix(entry.tov, sheet.tov),
+  };
+}
+
+/**
+ * Shot mix and per-minute counting from the season the player entered with.
+ * After summer progression, `entryBoxWeight` thaws toward the attribute sheet
+ * so development is not cosmetic. Prospects skip the entry line.
+ */
+function perMinute(player: GmPlayer): PerMinute {
+  const sheet = sheetPerMinute(player);
+  const entry = entryLinePerMinute(player);
+  if (!entry) return sheet;
+  const weight = player.entryBoxWeight ?? 1;
+  if (weight >= 0.999) return entry;
+  if (weight <= 0.001) return sheet;
+  return blendPerMinute(entry, sheet, weight);
 }
 
 /**

@@ -1,6 +1,7 @@
 import { TransitionLink } from "@/components/continuity/query-nav";
 import { MetricHelp } from "@/components/learn/metric-help";
 import { PlayerCareerSeasonTable } from "@/components/players/player-career-season-table";
+import { PlayerTabFilters } from "@/components/players/player-tab-filters";
 import {
   PlayerBarDistribution,
   PlayerCareerArcChart,
@@ -198,6 +199,7 @@ async function PlayerStatDepthIslandInner({
         <EraUnavailable
           title="Game logs"
           season={season}
+          seasonOptions={careerSeasonOptions(career)}
           detail="Full player game logs start in 1996-97. Career season stats remain available."
         />
       );
@@ -221,11 +223,18 @@ async function PlayerStatDepthIslandInner({
         <EraUnavailable
           title="Splits"
           season={season}
+          seasonOptions={careerSeasonOptions(career)}
           detail="Game-derived splits require the 1996-97+ game archive."
         />
       );
     }
-    return <SplitsView playerId={playerId} season={season} />;
+    return (
+      <SplitsView
+        playerId={playerId}
+        season={season}
+        seasonOptions={careerSeasonOptions(career)}
+      />
+    );
   }
 
   if (view === "shooting") {
@@ -247,6 +256,7 @@ async function PlayerStatDepthIslandInner({
         season={season}
         career={career}
         caps={caps}
+        seasonOptions={careerSeasonOptions(career)}
       />
     );
   }
@@ -257,6 +267,7 @@ async function PlayerStatDepthIslandInner({
         <EraUnavailable
           title="Game highs"
           season={season}
+          seasonOptions={careerSeasonOptions(career)}
           detail="Game highs require the 1996-97+ game archive."
         />
       );
@@ -265,6 +276,7 @@ async function PlayerStatDepthIslandInner({
       <HighsView
         playerId={playerId}
         season={season}
+        seasonOptions={careerSeasonOptions(career)}
         scopeLabel={caps.gameHighsScopeLabel}
       />
     );
@@ -569,12 +581,20 @@ async function GamesView({
   );
 }
 
+function careerSeasonOptions(career: PlayerSeason[]): string[] {
+  return [
+    ...new Set(career.map((row) => row.season).filter(Boolean)),
+  ].sort((a, b) => b.localeCompare(a));
+}
+
 async function SplitsView({
   playerId,
   season,
+  seasonOptions,
 }: {
   playerId: string;
   season: string;
+  seasonOptions: string[];
 }) {
   const splits = await computePlayerSeasonSplitsAsync(playerId, season);
   const primaryRates = splits.primary.map(withSplitRates);
@@ -607,6 +627,12 @@ async function SplitsView({
           Under which conditions does this player change? Rates from Σ/Σ.
         </p>
       </div>
+
+      <PlayerTabFilters
+        label="Splits filters"
+        seasons={seasonOptions.length ? seasonOptions : [season]}
+        season={season}
+      />
 
       {splits.seasonBaseline.games === 0 ? (
         <p className={cn(type.bodySm, "text-muted-foreground")}>
@@ -980,11 +1006,13 @@ async function AdvancedView({
   season,
   career,
   caps,
+  seasonOptions,
 }: {
   playerId: string;
   season: string;
   career: PlayerSeason[];
   caps: ReturnType<typeof playerPageCapabilities>;
+  seasonOptions: string[];
 }) {
   const constrained = slimEdgeProductEnabled();
   const { attachDrblToPlayerSeasons } = await import("@/data/queries/players");
@@ -1132,6 +1160,12 @@ async function AdvancedView({
           Impact, efficiency, and role context. Validated metrics only.
         </p>
       </div>
+
+      <PlayerTabFilters
+        label="Advanced filters"
+        seasons={seasonOptions.length ? seasonOptions : [season]}
+        season={season}
+      />
 
       {!caps.advancedDrbl ? (
         <p className={cn(type.bodySm, "text-muted-foreground")}>
@@ -1284,10 +1318,12 @@ async function AdvancedView({
 async function HighsView({
   playerId,
   season,
+  seasonOptions,
   scopeLabel,
 }: {
   playerId: string;
   season: string;
+  seasonOptions: string[];
   scopeLabel: string;
 }) {
   const highs = await computePlayerGameHighsAsync(playerId, season);
@@ -1307,6 +1343,12 @@ async function HighsView({
         <h2 className={type.heading}>Game highs</h2>
         <p className={cn(type.bodySm, "text-muted-foreground")}>{scopeLabel}</p>
       </div>
+
+      <PlayerTabFilters
+        label="Game highs filters"
+        seasons={seasonOptions.length ? seasonOptions : [season]}
+        season={season}
+      />
 
       {highs.length === 0 ? (
         <p className={cn(type.bodySm, "text-muted-foreground")}>
@@ -1542,18 +1584,29 @@ function binValues(values: number[], bins: number): number[] {
 function EraUnavailable({
   title,
   season,
+  seasonOptions,
   detail,
 }: {
   title: string;
   season: string;
+  seasonOptions?: string[];
   detail: string;
 }) {
   return (
-    <section className="scroll-mt-16 flex flex-col gap-2">
-      <h2 className={type.heading}>{title}</h2>
-      <p className="text-[13px] text-muted-foreground">
-        Not available for {season}. {detail}
-      </p>
+    <section className="scroll-mt-16 flex flex-col gap-3">
+      <div>
+        <h2 className={type.heading}>{title}</h2>
+        <p className="mt-1 text-[13px] text-muted-foreground">
+          Not available for {season}. {detail}
+        </p>
+      </div>
+      {seasonOptions?.length ? (
+        <PlayerTabFilters
+          label={`${title} filters`}
+          seasons={seasonOptions}
+          season={season}
+        />
+      ) : null}
     </section>
   );
 }

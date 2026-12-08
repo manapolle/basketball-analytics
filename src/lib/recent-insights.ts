@@ -583,7 +583,9 @@ export function buildRecentInsights(
       playerId: line.profileId,
       teamId: line.teamId,
       gameDate: g.gameDate,
-      priority: hit.priority,
+      // A published rarity note means the night belongs at the top of the slate,
+      // even when the box-score shape alone already matched.
+      priority: note ? Math.max(hit.priority, 96) : hit.priority,
       bucket: "player",
       focus: "moment",
       hero: { value: hit.heroValue, label: hit.heroLabel },
@@ -619,7 +621,8 @@ export function buildRecentInsights(
       playerId: line.profileId,
       teamId: line.teamId,
       gameDate: g.gameDate,
-      priority: line.points >= 50 ? 85 : 70,
+      priority:
+        line.points >= 60 ? 92 : line.points >= 50 ? 88 : line.points >= 45 ? 78 : 70,
       bucket: "player",
       focus: "points",
       line: statLineOf(line),
@@ -630,6 +633,7 @@ export function buildRecentInsights(
   for (const line of lines) {
     if (!isTripleDouble(line)) continue;
     const g = gameById.get(line.gameId)!;
+    const sum = line.points + line.rebounds + line.assists;
     push({
       id: `td-${line.gameId}-${line.profileId}`,
       category: "PLAYER · PLAYMAKING",
@@ -640,7 +644,12 @@ export function buildRecentInsights(
       playerId: line.profileId,
       teamId: line.teamId,
       gameDate: g.gameDate,
-      priority: 78 + Math.min(10, line.points + line.rebounds + line.assists - 30),
+      priority:
+        sum >= 80
+          ? 94
+          : sum >= 65
+            ? 90
+            : 78 + Math.min(8, Math.max(0, sum - 30)),
       bucket: "support",
       focus: "triple_double",
       line: statLineOf(line),
@@ -1386,6 +1395,14 @@ function selectDiverseInsights(
     tagCount.set(tag, (tagCount.get(tag) ?? 0) + 1);
   };
 
+  // Keep every slate-top rarity even when they share a tag. A second 50-point
+  // bomb should not lose its seat to a margin or hot-shot filler.
+  const RARE_FLOOR = 90;
+  for (const c of sorted) {
+    if (c.priority < RARE_FLOOR) break;
+    if (out.length >= limit) break;
+    tryAdd(c, null);
+  }
   for (const c of sorted) tryAdd(c, 1);
   for (const c of sorted) tryAdd(c, 2);
   for (const c of sorted) tryAdd(c, null);

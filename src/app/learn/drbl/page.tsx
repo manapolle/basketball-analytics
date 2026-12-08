@@ -436,7 +436,7 @@ DRBL/100 = c × N / (N + ${sampleK}) × blend`}
                 ))}
               </tbody>
             </table>
-          </div>
+        </div>
           <GuideNote>
             <p>
               Season compare also shows three diagnostics. <strong>DRBL-P</strong> is the possession credit that
@@ -548,23 +548,23 @@ DRBL/100 = c × N / (N + ${sampleK}) × blend`}
               <li>
                 A rating is an estimate. Two players a few tenths apart are close to even, and the small-sample pull can
                 briefly mute a real hot start.
-              </li>
-              <li>
+          </li>
+          <li>
                 It measures what happened in a player&apos;s role and minutes. It doesn&apos;t say how he would do in a
                 different role or on a different team.
-              </li>
-              <li>
+          </li>
+          <li>
                 Seasons without published DRBL stay blank. They never count as zero. See{" "}
                 <Link href="/learn/drbl-limitations" className={linkClass}>
                   limitations
                 </Link>{" "}
                 for the full list.
-              </li>
-            </ul>
+          </li>
+        </ul>
           }
         />
 
-        <section className="flex flex-col gap-3">
+      <section className="flex flex-col gap-3">
           <h2 className="text-[18px] font-bold">Go deeper</h2>
           {DEEPER.map((group) => (
             <div key={group.title} className="flex flex-col gap-2">
@@ -572,35 +572,35 @@ DRBL/100 = c × N / (N + ${sampleK}) × blend`}
               {group.note ? <p className="text-[14px] text-muted-foreground">{group.note}</p> : null}
               <ul className="sports-card divide-y divide-black/5 dark:divide-white/10">
                 {group.links.map((item) => (
-                  <li key={item.href}>
+            <li key={item.href}>
                     <Link href={item.href} className="flex flex-col gap-0.5 px-4 py-3 hover:bg-secondary/50">
                       <span className="text-[15px] font-semibold">{item.label}</span>
                       <span className="text-[14px] text-muted-foreground">{item.blurb}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+              </Link>
+            </li>
+          ))}
+        </ul>
             </div>
           ))}
-        </section>
+      </section>
 
         <section className="sports-card mb-8 px-4 py-4">
           <h2 className="text-[16px] font-semibold">See it on the board</h2>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <Link
-              href="/explore/players?sort=drbl100&dir=desc"
+        <div className="mt-3 flex flex-wrap gap-2">
+          <Link
+            href="/explore/players?sort=drbl100&dir=desc"
               className="rounded-md border border-foreground bg-foreground px-3 py-1.5 text-[14px] font-medium text-background"
-            >
+          >
               Sort by DRBL/100
-            </Link>
-            <Link
-              href="/explore/players?sort=r1WinEquivalents&dir=desc"
+          </Link>
+          <Link
+            href="/explore/players?sort=r1WinEquivalents&dir=desc"
               className="rounded-md border border-border px-3 py-1.5 text-[14px] font-medium hover:bg-secondary"
-            >
+          >
               Sort by WAR1
-            </Link>
-          </div>
-        </section>
+          </Link>
+        </div>
+      </section>
       </div>
     </main>
   );

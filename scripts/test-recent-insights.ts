@@ -431,4 +431,166 @@ function trade(n: number, from: number, to: number, a: Step[2], b: Step[2], pa: 
   assert.match(lead.description, /^HOM led by as many as \d+ with \d+:\d\d left in the (third|fourth) quarter and won by \d+\.$/);
 }
 
+// News-shaped nights beat cute efficiency: Jokic 56/16/15, Luka 45/11/14/5,
+// Kawhi 55/5 STL, Sengun dimes+blocks, Barnes 20/20/10 — and a 20-point
+// hot-shot must not sit at the same priority as those.
+{
+  const jokic = {
+    ...line(
+      "jokic",
+      {
+        playerName: "Nikola Jokic",
+        points: 56,
+        rebounds: 16,
+        assists: 15,
+        fgm: 15,
+        fga: 21,
+        threePm: 4,
+        threePa: 6,
+        ftm: 22,
+        fta: 23,
+      },
+      null
+    ),
+    gameId: "xmas",
+  };
+  const luka = {
+    ...line(
+      "luka",
+      {
+        playerName: "Luka Doncic",
+        points: 45,
+        rebounds: 11,
+        assists: 14,
+        steals: 5,
+        fgm: 14,
+        fga: 25,
+        threePm: 5,
+        threePa: 12,
+        ftm: 12,
+        fta: 14,
+      },
+      null
+    ),
+    gameId: "luka-td",
+  };
+  const kawhi = {
+    ...line(
+      "kawhi",
+      {
+        playerName: "Kawhi Leonard",
+        points: 55,
+        rebounds: 11,
+        steals: 5,
+        blocks: 3,
+        fgm: 18,
+        fga: 28,
+        threePm: 5,
+        threePa: 9,
+        ftm: 14,
+        fta: 15,
+      },
+      null
+    ),
+    gameId: "kawhi-55",
+  };
+  const sengun = {
+    ...line(
+      "sengun",
+      {
+        playerName: "Alperen Sengun",
+        points: 31,
+        rebounds: 8,
+        assists: 14,
+        steals: 2,
+        blocks: 5,
+        fgm: 12,
+        fga: 20,
+        threePm: 1,
+        threePa: 3,
+        ftm: 6,
+        fta: 8,
+      },
+      null
+    ),
+    gameId: "sengun",
+  };
+  const barnes = {
+    ...line(
+      "barnes",
+      {
+        playerName: "Scottie Barnes",
+        points: 23,
+        rebounds: 25,
+        assists: 10,
+        steals: 3,
+        fgm: 9,
+        fga: 18,
+        threePm: 1,
+        threePa: 4,
+        ftm: 4,
+        fta: 5,
+      },
+      null
+    ),
+    gameId: "barnes-202010",
+  };
+  const hotShot = {
+    ...line(
+      "bench",
+      {
+        playerName: "Hot Shot",
+        points: 20,
+        fgm: 7,
+        fga: 9,
+        threePm: 6,
+        threePa: 8,
+        ftm: 0,
+        fta: 0,
+      },
+      null
+    ),
+    gameId: "hot20",
+  };
+  const games: Array<SlateGameInput> = [
+    { ...game, id: "xmas", homeScore: 142, awayScore: 138 },
+    { ...game, id: "luka-td", homeScore: 143, awayScore: 135 },
+    { ...game, id: "kawhi-55", homeScore: 112, awayScore: 99 },
+    { ...game, id: "sengun", homeScore: 125, awayScore: 110 },
+    { ...game, id: "barnes-202010", homeScore: 141, awayScore: 127 },
+    { ...game, id: "hot20", homeScore: 118, awayScore: 110 },
+  ];
+  const out = buildRecentInsights({
+    games,
+    lines: [jokic, luka, kawhi, sengun, barnes, hotShot],
+    limit: 6,
+  });
+  assert.equal(out[0]?.playerId, "jokic", `slate lead should be Jokic, got ${out[0]?.headline}`);
+  assert.match(out[0]!.headline, /56/);
+  assert.ok(
+    (out[0]?.priority ?? 0) >= 97,
+    `Jokic 56/16/15 should clear 97, got ${out[0]?.priority}`
+  );
+  const ids = new Set(out.map((c) => c.playerId));
+  assert.ok(ids.has("luka"), "Luka 45/10/10/5 should make the grid");
+  assert.ok(ids.has("kawhi"), "Kawhi 55 + stocks should make the grid");
+  assert.ok(ids.has("barnes"), "Barnes 20/20/10 should make the grid");
+  assert.ok(ids.has("sengun"), "Sengun dimes + blocks should make the grid");
+  const hotIdx = out.findIndex((c) => c.playerId === "bench");
+  assert.ok(
+    hotIdx < 0 || hotIdx === out.length - 1,
+    "20-point hot-shot may fill the last seat, never displace a rare line"
+  );
+  const alone = buildRecentInsights({
+    games: [{ ...game, id: "hot20", homeScore: 118, awayScore: 110 }],
+    lines: [hotShot],
+  });
+  const hotCard = alone.find((c) => c.playerId === "bench");
+  assert.ok(hotCard, "hot-shot still surfaces on a quiet slate");
+  assert.ok(
+    (hotCard?.priority ?? 0) < 80,
+    `20-point hot-shot priority should stay under 80, got ${hotCard?.priority}`
+  );
+}
+
 console.log("test-recent-insights: PASS");

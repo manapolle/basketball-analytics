@@ -184,6 +184,7 @@ export function PlayerCareerTimeline({
                 strokeWidth={2.5}
                 dot={{ r: 3.5, strokeWidth: 0, fill: "currentColor" }}
                 activeDot={{ r: 5 }}
+                isAnimationActive={false}
               />
             </LineChart>
           </ResponsiveContainer>

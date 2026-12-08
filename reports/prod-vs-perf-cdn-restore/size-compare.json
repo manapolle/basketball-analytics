@@ -1,0 +1,74 @@
+[
+  {
+    "path": "/",
+    "perf_median_html_bytes": 236868,
+    "prod_warm_html_bytes": 238059,
+    "prod_wire_br_bytes": 34104,
+    "ratio_vs_perf": 1.005,
+    "prod_ttfb_s": 0.107,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "cache_control": "public, max-age=0, s-maxage=900, stale-while-revalidate=1800",
+    "wire_encoding": "br"
+  },
+  {
+    "path": "/explore/players",
+    "perf_median_html_bytes": 215742,
+    "prod_warm_html_bytes": 996774,
+    "prod_wire_br_bytes": 50229,
+    "ratio_vs_perf": 4.62,
+    "prod_ttfb_s": 0.152,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "cache_control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+    "wire_encoding": "br"
+  },
+  {
+    "path": "/players/4065648",
+    "perf_median_html_bytes": 260510,
+    "prod_warm_html_bytes": 951652,
+    "prod_wire_br_bytes": 74157,
+    "ratio_vs_perf": 3.653,
+    "prod_ttfb_s": 1.559,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "cache_control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+    "wire_encoding": "br"
+  },
+  {
+    "path": "/standings",
+    "perf_median_html_bytes": 222380,
+    "prod_warm_html_bytes": 362916,
+    "prod_wire_br_bytes": 36562,
+    "ratio_vs_perf": 1.632,
+    "prod_ttfb_s": 2.479,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "cache_control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+    "wire_encoding": "br"
+  },
+  {
+    "path": "/scores",
+    "perf_median_html_bytes": 141986,
+    "prod_warm_html_bytes": 155418,
+    "prod_wire_br_bytes": 26740,
+    "ratio_vs_perf": 1.095,
+    "prod_ttfb_s": 2.179,
+    "x_page_cache": "STALE",
+    "cf_cache_status": "HIT",
+    "cache_control": "public, max-age=0, s-maxage=120, stale-while-revalidate=600",
+    "wire_encoding": "br"
+  },
+  {
+    "path": "/games/401914126",
+    "perf_median_html_bytes": 305543,
+    "prod_warm_html_bytes": 1236212,
+    "prod_wire_br_bytes": 93932,
+    "ratio_vs_perf": 4.046,
+    "prod_ttfb_s": 0.173,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "cache_control": "public, max-age=0, s-maxage=900, stale-while-revalidate=21600",
+    "wire_encoding": "br"
+  }
+]

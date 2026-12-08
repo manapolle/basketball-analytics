@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 
 import { addSuggestion, readSuggestions, suggestionsReadAllowed } from "@/lib/suggestions-store";
+import {
+  MAX_JSON_BODY_BYTES,
+  contentLengthExceeds,
+} from "@/lib/abuse/limits";
 
 export const dynamic = "force-dynamic";
 
@@ -17,6 +21,9 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
+  if (contentLengthExceeds(request, MAX_JSON_BODY_BYTES)) {
+    return json({ error: "Request body too large." }, 413);
+  }
   let body: { text?: unknown; page?: unknown; company?: unknown };
   try {
     body = (await request.json()) as typeof body;

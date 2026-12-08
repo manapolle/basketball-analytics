@@ -114,7 +114,10 @@ export function AheadRace({
         best = line;
       }
     }
-    setHover(best ? { id: best.id, i } : null);
+    const next = best ? { id: best.id, i } : null;
+    setHover((prev) =>
+      prev?.id === next?.id && prev?.i === next?.i ? prev : next
+    );
   };
 
   return (
@@ -151,7 +154,6 @@ export function AheadRace({
         {hover ? <line x1={x(hover.i)} x2={x(hover.i)} y1={m.t} y2={height - m.b} stroke="var(--foreground)" strokeOpacity={0.25} /> : null}
         {drawOrder.map((line) => {
           const total = line.id === totalId;
-          const active = hover?.id === line.id;
           return (
             <path
               key={line.id}
@@ -159,7 +161,7 @@ export function AheadRace({
               fill="none"
               stroke={total ? "var(--foreground)" : toneOf(line.ahead.at(-1) ?? 0)}
               strokeOpacity={total || line.strong ? 0.95 : baseOpacity}
-              strokeWidth={total ? 3 : active ? 2.75 : line.strong ? 2.25 : crowded ? 1 : 1.4}
+              strokeWidth={total ? 3 : line.strong ? 2.25 : crowded ? 1 : 1.4}
               strokeLinejoin="round"
             />
           );

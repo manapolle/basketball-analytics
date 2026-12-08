@@ -18,13 +18,14 @@ import {
   ptsPerForcedTov,
   ptsPerOreb,
   RUN_MIN,
-  sharedGamePossessions,
   type GameMoment,
   type PlayerLine,
+  type PlayPossessionCounts,
   type PossessionBattle,
   type QuarterStandouts,
   type RightNow,
 } from "@/lib/games/live-insights";
+import type { ShotPace } from "@/lib/games/shot-pace";
 import { formatNumber } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
@@ -148,6 +149,8 @@ type BattleRow = {
   /** When true, bar max ignores null-style blanks (displayed as —). */
   blankAway?: boolean;
   blankHome?: boolean;
+  /** When true, the lower value is the edge (e.g. seconds to first shot). */
+  preferLower?: boolean;
 };
 
 function ExtraChancesCard({
@@ -157,6 +160,8 @@ function ExtraChancesCard({
   live,
   teamKeys,
   official,
+  possessions,
+  shotPace,
 }: {
   battle: PossessionBattle;
   labels: Labels;
@@ -164,6 +169,8 @@ function ExtraChancesCard({
   live: boolean;
   teamKeys: { away: string; home: string };
   official: { home: OfficialTeamStats; away: OfficialTeamStats } | null;
+  possessions: PlayPossessionCounts | null;
+  shotPace: ShotPace | null;
 }) {
   const leader: Side | null = battle.net > 0 ? "home" : battle.net < 0 ? "away" : null;
   const both = (pick: (s: OfficialTeamStats) => number | null) => {
@@ -175,9 +182,10 @@ function ExtraChancesCard({
   const offTurnovers = both((s) => s.pointsOffTurnovers);
   const ptsOffTovAway = offTurnovers?.away ?? battle.away.pointsOffTurnovers;
   const ptsOffTovHome = offTurnovers?.home ?? battle.home.pointsOffTurnovers;
-  const poss = sharedGamePossessions(battle);
-  const pppAway = poss > 0 ? battle.away.points / poss : null;
-  const pppHome = poss > 0 ? battle.home.points / poss : null;
+  const pppAway =
+    possessions && possessions.away > 0 ? battle.away.points / possessions.away : null;
+  const pppHome =
+    possessions && possessions.home > 0 ? battle.home.points / possessions.home : null;
   const rateOrebAway = ptsPerOreb(battle.away);
   const rateOrebHome = ptsPerOreb(battle.home);
   const rateTovAway = ptsPerForcedTov(ptsOffTovAway, battle.home.tov);
@@ -226,11 +234,36 @@ function ExtraChancesCard({
     ...(pppAway != null && pppHome != null
       ? [rateRow("ppp", "Points per possession", pppAway, pppHome, 2)]
       : []),
+    ...(shotPace?.away != null && shotPace.home != null
+      ? [
+          {
+            ...rateRow("to-shot", "Sec to first shot", shotPace.away, shotPace.home, 1),
+            preferLower: true,
+          } satisfies BattleRow,
+        ]
+      : []),
   ];
   const officialRows = [offTurnovers ? "points off turnovers" : null].filter(
     (v): v is string => v != null
   );
   const sideLabel = (s: Side) => labels[s];
+  const paceParts: string[] = [];
+  if (possessions && possessions.shared > 0) {
+    paceParts.push(
+      possessions.home === possessions.away
+        ? `${possessions.shared} possessions`
+        : `${possessions.away}–${possessions.home} possessions (${labels.away}–${labels.home})`
+    );
+  }
+  if (shotPace?.away != null && shotPace.home != null) {
+    const awaySec = formatNumber(shotPace.away, 1);
+    const homeSec = formatNumber(shotPace.home, 1);
+    paceParts.push(
+      awaySec === homeSec
+        ? `${awaySec} sec to first shot`
+        : `${awaySec}–${homeSec} sec to first shot (${labels.away}–${labels.home})`
+    );
+  }
 
   return (
     <MatchupWashCard
@@ -265,9 +298,9 @@ function ExtraChancesCard({
         </span>
       </div>
 
-      {poss > 0 ? (
+      {paceParts.length ? (
         <p className={cn(type.caption, "tabular-nums text-muted-foreground")}>
-          Pace · ~{formatNumber(poss, 1)} possessions (shared)
+          Pace · {paceParts.join(" · ")}
         </p>
       ) : null}
 
@@ -278,9 +311,13 @@ function ExtraChancesCard({
           const better: Side | null =
             awayVal == null || homeVal == null || awayVal === homeVal
               ? null
-              : awayVal > homeVal
-                ? "away"
-                : "home";
+              : row.preferLower
+                ? awayVal < homeVal
+                  ? "away"
+                  : "home"
+                : awayVal > homeVal
+                  ? "away"
+                  : "home";
           const emph = (s: Side) => (better == null ? "even" : better === s ? "edge" : "trail");
           const max = Math.max(awayVal ?? 0, homeVal ?? 0, 1e-9);
           return (
@@ -358,12 +395,16 @@ function ExtraChancesCard({
       <MoreInfo>
         <p>
           Extra chances are player offensive rebounds plus the other side&apos;s turnovers. Pts per
-          offensive rebound and pts per turnover forced divide those points by the matching count;
-          blank means zero counted chances of that kind (a team offensive rebound can still create
-          second-chance points). Pace is the Basketball-Reference possession estimate averaged for
-          both teams. PPP is each side&apos;s points on that shared total. Second-chance points come
-          after an offensive rebound; points off turnovers come on the next trip after a turnover.
-          Team rebounds keep possession but aren&apos;t rebound totals.{" "}
+          offensive rebound divides second-chance points by every offensive rebound that opened a
+          trip, player or team; the Offensive rebounds row stays player-only like the box score.
+          Pts per turnover forced divides those points by turnovers forced; blank means zero counted
+          chances of that kind. Possessions are completed trips counted from play-by-play (make,
+          turnover, defensive rebound, or last free throw), not a fractional estimate. Sec to first
+          shot compares each side&apos;s average game-clock time from the start of a possession
+          until its first field-goal attempt; lower is faster, and trips that never shoot are left
+          out. PPP is each
+          side&apos;s points on its own possession count. Second-chance points come after an
+          offensive rebound; points off turnovers come on the next trip after a turnover.{" "}
           {officialRows.length
             ? `The official box score supplies ${listJoin(officialRows)}. Everything else comes from play-by-play and can differ slightly from the official box score.`
             : PBP_NOTE}
@@ -554,6 +595,8 @@ export function GameLiveInsights({
           live={!final}
           teamKeys={teamKeys}
           official={official}
+          possessions={insights.possessions}
+          shotPace={insights.shotPace}
         />
       ) : null}
       {hasQuarters ? (

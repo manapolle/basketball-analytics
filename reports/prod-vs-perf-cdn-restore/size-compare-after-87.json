@@ -1,0 +1,170 @@
+[
+  {
+    "path": "/",
+    "perf_median_html_bytes": 236868,
+    "prod_warm_html_bytes": 238061,
+    "prod_wire_br_bytes": 34020,
+    "ratio_vs_perf": 1.005,
+    "prod_ttfb_s": 2.401,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "wire_encoding": "br",
+    "samples": [
+      {
+        "cache": "MISS",
+        "bytes": 238061,
+        "s": 5.623
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 238061,
+        "s": 2.234
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 238061,
+        "s": 2.401
+      }
+    ]
+  },
+  {
+    "path": "/explore/players",
+    "perf_median_html_bytes": 215742,
+    "prod_warm_html_bytes": 340000,
+    "prod_wire_br_bytes": 34239,
+    "ratio_vs_perf": 1.576,
+    "prod_ttfb_s": 0.127,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "wire_encoding": "br",
+    "samples": [
+      {
+        "cache": "MISS",
+        "bytes": 340000,
+        "s": 2.53
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 340000,
+        "s": 1.179
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 340000,
+        "s": 0.127
+      }
+    ]
+  },
+  {
+    "path": "/players/4065648",
+    "perf_median_html_bytes": 260510,
+    "prod_warm_html_bytes": 563615,
+    "prod_wire_br_bytes": 45655,
+    "ratio_vs_perf": 2.164,
+    "prod_ttfb_s": 1.101,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "wire_encoding": "br",
+    "samples": [
+      {
+        "cache": "MISS",
+        "bytes": 563615,
+        "s": 3.447
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 563615,
+        "s": 1.091
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 563615,
+        "s": 1.101
+      }
+    ]
+  },
+  {
+    "path": "/standings",
+    "perf_median_html_bytes": 222380,
+    "prod_warm_html_bytes": 229752,
+    "prod_wire_br_bytes": 30069,
+    "ratio_vs_perf": 1.033,
+    "prod_ttfb_s": 1.034,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "wire_encoding": "br",
+    "samples": [
+      {
+        "cache": "MISS",
+        "bytes": 229752,
+        "s": 1.567
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 229752,
+        "s": 0.112
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 229752,
+        "s": 1.034
+      }
+    ]
+  },
+  {
+    "path": "/scores",
+    "perf_median_html_bytes": 141986,
+    "prod_warm_html_bytes": 154944,
+    "prod_wire_br_bytes": 26603,
+    "ratio_vs_perf": 1.091,
+    "prod_ttfb_s": 1.772,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "wire_encoding": "br",
+    "samples": [
+      {
+        "cache": "MISS",
+        "bytes": 154944,
+        "s": 2.552
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 154944,
+        "s": 1.186
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 154944,
+        "s": 1.772
+      }
+    ]
+  },
+  {
+    "path": "/games/401914126",
+    "perf_median_html_bytes": 305543,
+    "prod_warm_html_bytes": 572756,
+    "prod_wire_br_bytes": 56417,
+    "ratio_vs_perf": 1.875,
+    "prod_ttfb_s": 1.223,
+    "x_page_cache": "EDGE",
+    "cf_cache_status": "HIT",
+    "wire_encoding": "br",
+    "samples": [
+      {
+        "cache": "MISS",
+        "bytes": 572756,
+        "s": 13.207
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 572756,
+        "s": 0.146
+      },
+      {
+        "cache": "EDGE",
+        "bytes": 572756,
+        "s": 1.223
+      }
+    ]
+  }
+]

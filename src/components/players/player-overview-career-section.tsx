@@ -8,8 +8,8 @@ import { cn } from "@/lib/utils";
 import type { ThemeMode } from "@/themes/era-theme";
 
 /**
- * Overview Career stats: same board as the Career tab (game dots, category
- * table, Regular / Playoffs / chart filters), plus a link to analysis.
+ * Overview Career stats: season averages + category table (same board as the
+ * Career tab, without game-dot mode). Games chart lives on the Career tab.
  */
 export async function PlayerOverviewCareerSection({
   playerId,
@@ -46,7 +46,7 @@ export async function PlayerOverviewCareerSection({
         teamKey={teamKey}
         fromHistory={fromHistory}
         themeMode={themeMode}
-        chart="games"
+        chart="seasons"
       />
       <TextLink
         href={careerHref}
