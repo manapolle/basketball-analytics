@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-07",
-    "retrievedAt": "2026-12-07T11:51:02.313Z",
+    "snapshotDate": "2026-12-08",
+    "retrievedAt": "2026-12-08T11:45:49.637Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "4c6f64a9611eba6df18e1571ded967b11ce4979c812c762f64ad5a1adc889f35",
+    "sourceHash": "4aa880f247c89afc2f3240119d105dc33f23e6ec0d63fb4d2c8c5093764e4248",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -306,29 +306,6 @@
           "href": "/players/1642875"
         },
         {
-          "playerId": "203486",
-          "playerName": "Mason Plumlee",
-          "age": null,
-          "contractId": "cy-203486-2026",
-          "contractType": "UNKNOWN",
-          "years": [
-            {
-              "contractId": "cy-203486-2026",
-              "playerId": "203486",
-              "franchiseId": "23",
-              "season": "2026-27",
-              "salary": 2139724,
-              "capHit": 2139724,
-              "guaranteedAmount": null,
-              "guaranteeStatus": "UNKNOWN",
-              "optionType": "UNKNOWN",
-              "source": "salary-index"
-            }
-          ],
-          "guaranteedTotal": null,
-          "href": "/players/203486"
-        },
-        {
           "playerId": "1629216",
           "playerName": "Gabe Vincent",
           "age": null,
@@ -470,12 +447,12 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 195964721,
-          "playersUnderContract": 16
+          "totalSalaryDollars": 193824997,
+          "playersUnderContract": 15
         }
       ],
-      "playerSalaryCommitments": 195964721,
-      "playersWithSalary": 16,
+      "playerSalaryCommitments": 193824997,
+      "playersWithSalary": 15,
       "playersWithoutSalary": 2
     },
     "draftAssets": {

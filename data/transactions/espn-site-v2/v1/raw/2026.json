@@ -2,9 +2,20 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-07T11:41:39.718Z",
-  "apiCount": 453,
+  "fetchedAt": "2026-12-08T11:37:01.698Z",
+  "apiCount": 454,
   "rows": [
+    {
+      "date": "2026-12-07T08:00Z",
+      "description": "Waived F Mason Plumlee.",
+      "team": {
+        "id": "23",
+        "abbreviation": "SAC",
+        "displayName": "Sacramento Kings",
+        "location": "Sacramento",
+        "name": "Kings"
+      }
+    },
     {
       "date": "2026-12-03T08:00Z",
       "description": "Fired head coach Doug Christie.",
