@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-08",
-    "retrievedAt": "2026-12-08T11:45:49.637Z",
+    "snapshotDate": "2026-12-09",
+    "retrievedAt": "2026-12-09T12:24:55.210Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "4aa880f247c89afc2f3240119d105dc33f23e6ec0d63fb4d2c8c5093764e4248",
+    "sourceHash": "e166bfc9b427676886215d73c8fe60c81ec8fdb7bcb3f92d133b181f2f05cc3e",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -329,29 +329,6 @@
           "href": "/players/1642878"
         },
         {
-          "playerId": "1642434",
-          "playerName": "Riley Minix",
-          "age": null,
-          "contractId": "cy-1642434-2026",
-          "contractType": "UNKNOWN",
-          "years": [
-            {
-              "contractId": "cy-1642434-2026",
-              "playerId": "1642434",
-              "franchiseId": "5",
-              "season": "2026-27",
-              "salary": 1366314,
-              "capHit": 1366314,
-              "guaranteedAmount": null,
-              "guaranteeStatus": "UNKNOWN",
-              "optionType": "UNKNOWN",
-              "source": "salary-index-carry-forward"
-            }
-          ],
-          "guaranteedTotal": null,
-          "href": "/players/1642434"
-        },
-        {
           "playerId": "1631215",
           "playerName": "Khalifa Diop",
           "age": null,
@@ -470,12 +447,12 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 208092160,
-          "playersUnderContract": 15
+          "totalSalaryDollars": 206725846,
+          "playersUnderContract": 14
         }
       ],
-      "playerSalaryCommitments": 208092160,
-      "playersWithSalary": 15,
+      "playerSalaryCommitments": 206725846,
+      "playersWithSalary": 14,
       "playersWithoutSalary": 3
     },
     "draftAssets": {

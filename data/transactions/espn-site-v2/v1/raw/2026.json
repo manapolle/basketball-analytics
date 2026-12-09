@@ -2,9 +2,20 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-08T11:37:01.698Z",
-  "apiCount": 454,
+  "fetchedAt": "2026-12-09T12:14:17.231Z",
+  "apiCount": 455,
   "rows": [
+    {
+      "date": "2026-12-08T08:00Z",
+      "description": "Signed F John Ukomadu to a two-way contract. Waived G Reece Beekman.",
+      "team": {
+        "id": "27",
+        "abbreviation": "WSH",
+        "displayName": "Washington Wizards",
+        "location": "Washington",
+        "name": "Wizards"
+      }
+    },
     {
       "date": "2026-12-07T08:00Z",
       "description": "Waived F Mason Plumlee.",
