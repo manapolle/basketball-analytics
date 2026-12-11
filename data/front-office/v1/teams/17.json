@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-10",
-    "retrievedAt": "2026-12-10T12:24:15.457Z",
+    "snapshotDate": "2026-12-11",
+    "retrievedAt": "2026-12-11T12:12:24.101Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -53,19 +53,19 @@
       "season": "2026-27",
       "contractRows": [
         {
-          "playerId": "1629008",
-          "playerName": "Michael Porter Jr.",
+          "playerId": "1629673",
+          "playerName": "Jordan Poole",
           "age": null,
-          "contractId": "cy-1629008-2026",
+          "contractId": "cy-1629673-2026",
           "contractType": "UNKNOWN",
           "years": [
             {
-              "contractId": "cy-1629008-2026",
-              "playerId": "1629008",
+              "contractId": "cy-1629673-2026",
+              "playerId": "1629673",
               "franchiseId": "17",
               "season": "2026-27",
-              "salary": 40806150,
-              "capHit": 40806150,
+              "salary": 34044642,
+              "capHit": 34044642,
               "guaranteedAmount": null,
               "guaranteeStatus": "UNKNOWN",
               "optionType": "UNKNOWN",
@@ -73,7 +73,7 @@
             }
           ],
           "guaranteedTotal": null,
-          "href": "/players/1629008"
+          "href": "/players/1629673"
         },
         {
           "playerId": "203944",
@@ -99,19 +99,19 @@
           "href": "/players/203944"
         },
         {
-          "playerId": "1629611",
-          "playerName": "Terance Mann",
+          "playerId": "1630530",
+          "playerName": "Trey Murphy III",
           "age": null,
-          "contractId": "cy-1629611-2026",
+          "contractId": "cy-1630530-2026",
           "contractType": "UNKNOWN",
           "years": [
             {
-              "contractId": "cy-1629611-2026",
-              "playerId": "1629611",
+              "contractId": "cy-1630530-2026",
+              "playerId": "1630530",
               "franchiseId": "17",
               "season": "2026-27",
-              "salary": 15500000,
-              "capHit": 15500000,
+              "salary": 27000000,
+              "capHit": 27000000,
               "guaranteedAmount": null,
               "guaranteeStatus": "UNKNOWN",
               "optionType": "UNKNOWN",
@@ -119,7 +119,7 @@
             }
           ],
           "guaranteedTotal": null,
-          "href": "/players/1629611"
+          "href": "/players/1630530"
         },
         {
           "playerId": "1630549",
@@ -470,11 +470,11 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 160105139,
+          "totalSalaryDollars": 164843631,
           "playersUnderContract": 15
         }
       ],
-      "playerSalaryCommitments": 160105139,
+      "playerSalaryCommitments": 164843631,
       "playersWithSalary": 15,
       "playersWithoutSalary": 3
     },
