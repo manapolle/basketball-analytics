@@ -2,9 +2,20 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-11T12:02:56.403Z",
-  "apiCount": 455,
+  "fetchedAt": "2026-12-12T11:46:17.893Z",
+  "apiCount": 456,
   "rows": [
+    {
+      "date": "2026-12-11T08:00Z",
+      "description": "Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole.",
+      "team": {
+        "id": "3",
+        "abbreviation": "NO",
+        "displayName": "New Orleans Pelicans",
+        "location": "New Orleans",
+        "name": "Pelicans"
+      }
+    },
     {
       "date": "2026-12-08T08:00Z",
       "description": "Signed F John Ukomadu to a two-way contract. Waived G Reece Beekman.",

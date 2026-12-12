@@ -2,12 +2,12 @@
   "source": "nba-player-movement",
   "datasetVersion": "1.0",
   "sourceUrl": "https://www.nba.com/players/transactions",
-  "builtAt": "2026-12-11T12:02:56.936Z",
-  "sourceRowCount": 10163,
-  "eventCount": 9364,
-  "alreadyCoveredCount": 4752,
-  "transactionCount": 4612,
+  "builtAt": "2026-12-12T11:46:18.426Z",
+  "sourceRowCount": 10168,
+  "eventCount": 9366,
+  "alreadyCoveredCount": 4753,
+  "transactionCount": 4613,
   "earliestDate": "2015-07-01",
-  "latestDate": "2026-11-25",
+  "latestDate": "2026-12-11",
   "note": "NBA.com moves (July 2015 on) that no ESPN or curated row covers. Covered means a row for the same team names one of the players within 7 days (10 for trades), or within 30 days with the same kind of verb."
 }

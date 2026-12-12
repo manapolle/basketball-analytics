@@ -3,13 +3,13 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-11",
+    "snapshotDate": "2026-12-12",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-11T12:03:56.830Z",
+    "builtAt": "2026-12-12T11:47:27.144Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 23965,
-    "latestHeadlineAt": "2026-12-11T12:02:01.000Z",
-    "latestTransactionDate": "2026-12-08",
+    "headlinesScanned": 24325,
+    "latestHeadlineAt": "2026-12-12T11:29:00.000Z",
+    "latestTransactionDate": "2026-12-11",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
       "Basketball News",
@@ -44,7 +44,7 @@
     },
     "outlet:cbs-sports": {
       "label": "CBS Sports",
-      "credibility": 16
+      "credibility": 12
     },
     "outlet:larry-brown-sports": {
       "label": "Larry Brown Sports",
@@ -172,7 +172,7 @@
     },
     "outlet:essentiallysports": {
       "label": "EssentiallySports",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:brian-windhorst": {
       "label": "Brian Windhorst (ESPN)",
@@ -656,7 +656,7 @@
     },
     {
       "id": "mv-contract-6583-20260929",
-      "headline": "Anthony Davis: extension talks",
+      "headline": "Anthony Davis: free agency",
       "primaryClaimId": "mv-fe22382571817f01",
       "claimIds": [
         "mv-fe22382571817f01",
@@ -668,12 +668,14 @@
         "mv-211f1f450e69dbd1",
         "mv-3beb243d0337e226",
         "mv-4afdf9d566ff4dca",
-        "mv-8f508944e0eadebf"
+        "mv-8f508944e0eadebf",
+        "mv-c379da990d9a585a",
+        "mv-9ef717a076417a2c"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-09-29T16:09:17.000Z",
-      "lastMeaningfulAt": "2026-12-10T12:15:19.000Z",
+      "lastMeaningfulAt": "2026-12-12T01:42:16.000Z",
       "linkedPlayerIds": [
         "6583"
       ],
@@ -1178,6 +1180,7 @@
         "mv-0ade9d1b9c3c52d1",
         "mv-cc501ac566eed455",
         "mv-7545574cffb1c0c9",
+        "mv-1ab018db54128be9",
         "mv-espn-tx-34855363e48984d2"
       ],
       "evidenceClass": "reported",
@@ -1451,7 +1454,7 @@
         "mv-5002105306d818fc"
       ],
       "evidenceClass": "rumored",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-12T12:59:31.000Z",
       "lastMeaningfulAt": "2026-10-12T12:59:31.000Z",
       "linkedPlayerIds": [
@@ -1519,12 +1522,25 @@
         "mv-4577b49487e77b6d",
         "mv-a3f1ae7026a766fe",
         "mv-97393f0decfc51d5",
-        "mv-fb9b5001b8984b30"
+        "mv-fb9b5001b8984b30",
+        "mv-a007ed1a8b46836c",
+        "mv-72108b71aec39736",
+        "mv-291831d1963e1900",
+        "mv-3bc40565febff08e",
+        "mv-dfbb1ae20342c112",
+        "mv-fbd1863578fc09b2",
+        "mv-1f5a31b2162ac49f",
+        "mv-b5019246eaa45f2e",
+        "mv-7ff7063b3e3380f1",
+        "mv-e6a96851548f4470",
+        "mv-00570b7f589ecea2",
+        "mv-espn-tx-bed823e9aca54276",
+        "mv-nba-tx-0fe19ce661df6537"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-10-13T01:41:37.000Z",
-      "lastMeaningfulAt": "2026-12-11T05:22:05.000Z",
+      "lastMeaningfulAt": "2026-12-11T12:00:00.000Z",
       "linkedPlayerIds": [
         "4432816",
         "3064514",
@@ -1537,7 +1553,8 @@
         "6450",
         "3155942",
         "4277956",
-        "4278104"
+        "4278104",
+        "4395628"
       ],
       "linkedTeamIds": [
         "16",
@@ -1558,7 +1575,50 @@
         "2",
         "3",
         "17"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-11",
+        "sides": [
+          {
+            "teamId": "3",
+            "teamName": "Pelicans",
+            "receives": [
+              {
+                "label": "Michael Porter Jr.",
+                "playerId": "4278104",
+                "fromTeamId": "17"
+              },
+              {
+                "label": "Terance Mann",
+                "playerId": "3907823",
+                "fromTeamId": "17"
+              },
+              {
+                "label": "draft consideration",
+                "nonPlayer": true,
+                "fromTeamId": "17"
+              }
+            ]
+          },
+          {
+            "teamId": "17",
+            "teamName": "Nets",
+            "receives": [
+              {
+                "label": "Trey Murphy III",
+                "playerId": "4397688",
+                "fromTeamId": "3"
+              },
+              {
+                "label": "Jordan Poole",
+                "playerId": "4277956",
+                "fromTeamId": "3"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Pelicans. Reports had named the Timberwolves, the Lakers, the Hornets, the Warriors, the Cavaliers, the Magic, the Trail Blazers, the Hawks, the Wizards, the Raptors, the Spurs, the Pistons, the Knicks, the Kings, the Heat or the Celtics."
     },
     {
       "id": "mv-contract-3032977-20261013",
@@ -2255,12 +2315,14 @@
         "mv-29749a5bd57ed7cb",
         "mv-e2e9babe6a8e24a1",
         "mv-abd9331f5d00b9c3",
-        "mv-443719735e58f236"
+        "mv-443719735e58f236",
+        "mv-espn-tx-bed823e9aca54276~mv-trade-4397688-20261030",
+        "mv-nba-tx-0fe19ce661df6537~mv-trade-4397688-20261030"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-10-30T18:05:58.000Z",
-      "lastMeaningfulAt": "2026-12-06T22:22:54.000Z",
+      "lastMeaningfulAt": "2026-12-11T12:00:00.000Z",
       "linkedPlayerIds": [
         "4397688",
         "3078576",
@@ -2278,12 +2340,55 @@
         "18",
         "13",
         "17"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-11",
+        "sides": [
+          {
+            "teamId": "3",
+            "teamName": "Pelicans",
+            "receives": [
+              {
+                "label": "Michael Porter Jr.",
+                "playerId": "4278104",
+                "fromTeamId": "17"
+              },
+              {
+                "label": "Terance Mann",
+                "playerId": "3907823",
+                "fromTeamId": "17"
+              },
+              {
+                "label": "draft consideration",
+                "nonPlayer": true,
+                "fromTeamId": "17"
+              }
+            ]
+          },
+          {
+            "teamId": "17",
+            "teamName": "Nets",
+            "receives": [
+              {
+                "label": "Trey Murphy III",
+                "playerId": "4397688",
+                "fromTeamId": "3"
+              },
+              {
+                "label": "Jordan Poole",
+                "playerId": "4277956",
+                "fromTeamId": "3"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Nets. Reports had named the Thunder, the Kings, the Pistons, the Suns, the Celtics, the Warriors, the Heat, the Knicks or the Lakers."
     },
     {
       "id": "mv-trade-2595516-20261101",
       "headline": "Norman Powell, Lauri Markkanen and others: trade talk",
-      "primaryClaimId": "mv-53c734b5259d58ad",
+      "primaryClaimId": "mv-54387b15990a4db5",
       "claimIds": [
         "mv-53c734b5259d58ad",
         "mv-17c1f682c46b7cf5",
@@ -2305,12 +2410,14 @@
         "mv-bb342e323d93ae79",
         "mv-2e10dd3c6f332c82",
         "mv-2e5ec3549d2b8f49",
-        "mv-96c25bd1f5797dac"
+        "mv-96c25bd1f5797dac",
+        "mv-07c4ac337f06c932",
+        "mv-54387b15990a4db5"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-01T13:58:47.000Z",
-      "lastMeaningfulAt": "2026-11-12T21:26:20.000Z",
+      "lastMeaningfulAt": "2026-12-11T19:13:29.000Z",
       "linkedPlayerIds": [
         "2595516",
         "4066336",
@@ -2555,19 +2662,65 @@
       "headline": "Jordan Poole: trade talk",
       "primaryClaimId": "mv-12c814d23d4c0601",
       "claimIds": [
-        "mv-12c814d23d4c0601"
+        "mv-12c814d23d4c0601",
+        "mv-espn-tx-bed823e9aca54276~mv-trade-4277956-20261110",
+        "mv-nba-tx-0fe19ce661df6537~mv-trade-4277956-20261110"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-11-10T17:59:44.000Z",
-      "lastMeaningfulAt": "2026-11-10T17:59:44.000Z",
+      "lastMeaningfulAt": "2026-12-11T12:00:00.000Z",
       "linkedPlayerIds": [
         "4277956"
       ],
       "linkedTeamIds": [
         "9",
-        "17"
-      ]
+        "17",
+        "3"
+      ],
+      "deal": {
+        "date": "2026-12-11",
+        "sides": [
+          {
+            "teamId": "3",
+            "teamName": "Pelicans",
+            "receives": [
+              {
+                "label": "Michael Porter Jr.",
+                "playerId": "4278104",
+                "fromTeamId": "17"
+              },
+              {
+                "label": "Terance Mann",
+                "playerId": "3907823",
+                "fromTeamId": "17"
+              },
+              {
+                "label": "draft consideration",
+                "nonPlayer": true,
+                "fromTeamId": "17"
+              }
+            ]
+          },
+          {
+            "teamId": "17",
+            "teamName": "Nets",
+            "receives": [
+              {
+                "label": "Trey Murphy III",
+                "playerId": "4397688",
+                "fromTeamId": "3"
+              },
+              {
+                "label": "Jordan Poole",
+                "playerId": "4277956",
+                "fromTeamId": "3"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Nets. Reports had named the Warriors."
     },
     {
       "id": "mv-contract-3917376-20261110",
@@ -2685,6 +2838,13 @@
         "mv-1f240f66da445e0a",
         "mv-b70208e13a09aa5b",
         "mv-78bdff0914827765",
+        "mv-6e3c99df3db4367d",
+        "mv-6b31575f29481266",
+        "mv-303a77eac1b4b1f1",
+        "mv-f6075c924c8153dd",
+        "mv-4a66e5672399c895",
+        "mv-c9fa5d0e2856b6f6",
+        "mv-c5760d1cf4edbbcf",
         "mv-espn-tx-7d353f4b645bcff3~mv-trade-3907497-20261113",
         "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3907497-20261113"
       ],
@@ -2699,7 +2859,9 @@
         "4397688",
         "6442",
         "3136193",
-        "3155526"
+        "3155526",
+        "6583",
+        "4432158"
       ],
       "linkedTeamIds": [
         "3",
@@ -2711,7 +2873,9 @@
         "2",
         "18",
         "17",
-        "6"
+        "6",
+        "27",
+        "5"
       ],
       "deal": {
         "date": "2026-12-03",
@@ -2750,7 +2914,7 @@
           }
         ]
       },
-      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics or the Knicks."
+      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks or the Nets."
     },
     {
       "id": "mv-trade-4251-20261114",
@@ -2797,12 +2961,13 @@
         "mv-6007c17813efce3f",
         "mv-cebab99b13d29c81",
         "mv-a4ab395f6679d7ce",
-        "mv-9a97e9b99dd95878"
+        "mv-9a97e9b99dd95878",
+        "mv-b2203cd10d0859e0"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T14:18:45.000Z",
-      "lastMeaningfulAt": "2026-11-21T06:59:14.000Z",
+      "lastMeaningfulAt": "2026-12-11T19:28:00.000Z",
       "linkedPlayerIds": [
         "4396993"
       ],
@@ -2848,12 +3013,13 @@
       "headline": "James Harden: trade talk",
       "primaryClaimId": "mv-c4e51c7df50083f4",
       "claimIds": [
-        "mv-c4e51c7df50083f4"
+        "mv-c4e51c7df50083f4",
+        "mv-1f28f8ff07dec6e2"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-18T12:24:45.000Z",
-      "lastMeaningfulAt": "2026-11-18T12:24:45.000Z",
+      "lastMeaningfulAt": "2026-12-12T02:35:05.000Z",
       "linkedPlayerIds": [
         "3992"
       ],
@@ -2964,12 +3130,14 @@
         "mv-f1a263262b157100",
         "mv-599f2df2ca022f86",
         "mv-e272a11bcf1c7c3f",
-        "mv-b55a66fba810641d"
+        "mv-b55a66fba810641d",
+        "mv-espn-tx-bed823e9aca54276~mv-trade-4278104-20261121",
+        "mv-nba-tx-0fe19ce661df6537~mv-trade-4278104-20261121"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-11-21T02:02:14.000Z",
-      "lastMeaningfulAt": "2026-12-11T02:15:55.000Z",
+      "lastMeaningfulAt": "2026-12-11T12:00:00.000Z",
       "linkedPlayerIds": [
         "4278104"
       ],
@@ -2977,7 +3145,50 @@
         "17",
         "9",
         "3"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-11",
+        "sides": [
+          {
+            "teamId": "3",
+            "teamName": "Pelicans",
+            "receives": [
+              {
+                "label": "Michael Porter Jr.",
+                "playerId": "4278104",
+                "fromTeamId": "17"
+              },
+              {
+                "label": "Terance Mann",
+                "playerId": "3907823",
+                "fromTeamId": "17"
+              },
+              {
+                "label": "draft consideration",
+                "nonPlayer": true,
+                "fromTeamId": "17"
+              }
+            ]
+          },
+          {
+            "teamId": "17",
+            "teamName": "Nets",
+            "receives": [
+              {
+                "label": "Trey Murphy III",
+                "playerId": "4397688",
+                "fromTeamId": "3"
+              },
+              {
+                "label": "Jordan Poole",
+                "playerId": "4277956",
+                "fromTeamId": "3"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Pelicans. Reports had named the Warriors."
     },
     {
       "id": "mv-trade-5175737-20261121",
@@ -3367,6 +3578,43 @@
         "26",
         "15",
         "17"
+      ]
+    },
+    {
+      "id": "mv-trade-4278049-20261211",
+      "headline": "Daniel Gafford: trade talk",
+      "primaryClaimId": "mv-abd090083f3dfb36",
+      "claimIds": [
+        "mv-abd090083f3dfb36"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-11T13:11:01.000Z",
+      "lastMeaningfulAt": "2026-12-11T13:11:01.000Z",
+      "linkedPlayerIds": [
+        "4278049"
+      ],
+      "linkedTeamIds": [
+        "13",
+        "6"
+      ]
+    },
+    {
+      "id": "mv-contract-4395725-20261211",
+      "headline": "Tyler Herro: free agency",
+      "primaryClaimId": "mv-8ddfea81702b8386",
+      "claimIds": [
+        "mv-8ddfea81702b8386"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-11T19:15:27.000Z",
+      "lastMeaningfulAt": "2026-12-11T19:15:27.000Z",
+      "linkedPlayerIds": [
+        "4395725"
+      ],
+      "linkedTeamIds": [
+        "15"
       ]
     },
     {
@@ -19634,6 +19882,550 @@
       "isOriginal": false
     },
     {
+      "id": "mv-a007ed1a8b46836c",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Kings reportedly open to Domantas Sabonis trade for these two big men",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T10:37:13.000Z",
+      "sourceId": "reporter:sam-amick",
+      "sourceLabel": "NBC Sports Bay Area, citing Sam Amick (The Athletic)",
+      "reporterLabel": "Sam Amick, Michael Scotto",
+      "sourceUrl": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/domantas-sabonis-trade-speculation/1987346/",
+      "playerIds": [
+        "3155942"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-abd090083f3dfb36",
+      "clusterId": "mv-trade-4278049-20261211",
+      "summary": "Lakers Get Good Trade News on Daniel Gafford After Major Report From Top Insider",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T13:11:01.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-good-daniel-gafford-trade-news/",
+      "playerIds": [
+        "4278049"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-1ab018db54128be9",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Knicks’ Karl-Anthony Towns ‘Negotiating’ New Contract With Performance",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-11T14:08:07.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/new-york-knicks/karl-anthony-towns-negotiating-new-contract-with-performance/",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-07c4ac337f06c932",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Norman Powell's Trade Value Pegged At 'Bunch Of Second-Round Picks'",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-11T14:29:59.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288697/Norman-Powells-Trade-Value-Pegged-At-Bunch-Of-Second-Round-Picks",
+      "playerIds": [
+        "2595516"
+      ],
+      "teamIds": [],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-6e3c99df3db4367d",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Why Pelicans aren’t trading Zion Williamson",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T14:32:27.000Z",
+      "sourceId": "reporter:tim-macmahon",
+      "sourceLabel": "TalkBasket, citing Tim MacMahon (ESPN)",
+      "reporterLabel": "Tim MacMahon, Brian Windhorst",
+      "sourceUrl": "https://www.talkbasket.net/233510-why-the-pelicans-arent-trading-zion-williamson",
+      "playerIds": [
+        "4395628"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-72108b71aec39736",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Nets May View Domantas Sabonis Expiring 27-28 Contract As Asset In Potential Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T14:43:38.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288698/Nets-May-View-Domantas-Sabonis-Expiring-27-28-Contract-As-Asset-In-Potential-Trade",
+      "playerIds": [
+        "3155942"
+      ],
+      "teamIds": [
+        "17"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-291831d1963e1900",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Hawks Predicted to Miss Out on Anthony Davis Trade — NBA Insider Reveals Why",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T15:30:12.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Heavy, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://heavy.com/sports/nba/atlanta-hawks/hawks-anthony-davis-trade-prediction/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "1"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-3bc40565febff08e",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Mystery Team 'Lurking' In Anthony Davis Trade Market",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T16:07:26.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "RealGM, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288701/Mystery-Team-Lurking-In-Anthony-Davis-Trade-Market",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-6b31575f29481266",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Insider Reveals Major Roadblock to a Zion Williamson Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T16:18:40.000Z",
+      "sourceId": "reporter:tim-macmahon",
+      "sourceLabel": "Heavy, citing Tim MacMahon (ESPN)",
+      "reporterLabel": "Tim MacMahon",
+      "sourceUrl": "https://heavy.com/sports/nba/new-orleans-pelicans/roadblock-to-zion-williamson-trade/",
+      "playerIds": [
+        "4395628"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-303a77eac1b4b1f1",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Pelicans Not Expected To Trade Zion Williamson Unless He Pushes For Move",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T16:20:57.000Z",
+      "sourceId": "reporter:tim-macmahon",
+      "sourceLabel": "RealGM, citing Tim MacMahon (ESPN)",
+      "reporterLabel": "Tim MacMahon, Brian Windhorst",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288702/Pelicans-Not-Expected-To-Trade-Zion-Williamson-Unless-He-Pushes-For-Move",
+      "playerIds": [
+        "4395628"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-f6075c924c8153dd",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "NBA rumors: Latest on Anthony Davis, Zion Williamson, Evan Mobley, more as trade talks heat up",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T16:39:25.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/",
+      "playerIds": [
+        "6583",
+        "4395628",
+        "4432158"
+      ],
+      "teamIds": [],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-4a66e5672399c895",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Warriors Could Make Anthony Davis Trade Sooner Than Expected: Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T16:44:18.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/anthony-davis-trade-sooner-expected-report/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c9fa5d0e2856b6f6",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "“They’re Afraid”: Insider Reveals Absurd Reason Why Pelicans Will Not Trade Zion Williamson",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T18:32:25.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Basketball News, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-theyre-afraid-insider-tim-macmahon-brian-windhorst-reveals-absurd-reason-why-new-orleans-pelicans-will-not-trade-zion-williamson/",
+      "playerIds": [
+        "4395628"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c5760d1cf4edbbcf",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Warriors Still Have Path To Trey Murphy Trade After Nets Move: Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T19:11:34.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/path-trey-murphy-trade-nets-move-report/",
+      "playerIds": [
+        "4397688"
+      ],
+      "teamIds": [
+        "9",
+        "17"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-54387b15990a4db5",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Warriors’ Kristaps Porzingis Has ‘Leverage’ in Trade Talks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-11T19:13:29.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/kristaps-porzingis-has-leverage-in-trade-talks/",
+      "playerIds": [
+        "3102531"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-8ddfea81702b8386",
+      "clusterId": "mv-contract-4395725-20261211",
+      "summary": "Tyler Herro Viewed By Rival Execs As Sixth Man Ahead Of Free Agency",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T19:15:27.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288780/Tyler-Herro-Viewed-By-Rival-Execs-As-Sixth-Man-Ahead-Of-Free-Agency",
+      "playerIds": [
+        "4395725"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-dfbb1ae20342c112",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Julius Randle Buzz Grows As Kings Weigh Domantas Sabonis Swap",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T19:27:18.000Z",
+      "sourceId": "reporter:tim-macmahon",
+      "sourceLabel": "RealGM, citing Tim MacMahon (ESPN)",
+      "reporterLabel": "Tim MacMahon",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288782/Julius-Randle-Buzz-Grows-As-Kings-Weigh-Domantas-Sabonis-Swap",
+      "playerIds": [
+        "3064514",
+        "3155942"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-b2203cd10d0859e0",
+      "clusterId": "mv-trade-4396993-20261117",
+      "summary": "Pacers rumors: Indiana seeking backcourt help for Tyrese Haliburton in latest trade buzz",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T19:28:00.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/indiana-pacers/pacers-rumors-indiana-backcourt-help-tyrese-haliburton-latest-trade-buzz",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [
+        "11"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-fbd1863578fc09b2",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Domantas Sabonis Trade Market Limited As Role With Kings Shrinks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T19:39:38.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288783/Domantas-Sabonis-Trade-Market-Limited-As-Role-With-Kings-Shrinks",
+      "playerIds": [
+        "3155942"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-1f5a31b2162ac49f",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Lakers Naz Reid Trade Rumor Gets Reality Check",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T19:48:06.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-lakers/naz-reid-trade-rumor-gets-reality-check/",
+      "playerIds": [
+        "4396971"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-b5019246eaa45f2e",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Pelicans rumors: New Orleans’ Zion Williamson trade stance made clear after Trey Murphy blockbuster",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T20:59:13.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/new-orleans-pelicans/pelicans-rumors-new-orleans-zion-williamson-trade-stance-clear-trey-murphy-blockbuster",
+      "playerIds": [
+        "4395628",
+        "4397688"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-7ff7063b3e3380f1",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Report reveals why Pelicans are reluctant to trade Zion Williamson",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-11T21:18:32.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Larry Brown Sports, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://larrybrownsports.com/basketball/report-reveals-why-pelicans-are-reluctant-to-trade-zion-williamson/781952",
+      "playerIds": [
+        "4395628"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e6a96851548f4470",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA Trade Rumors: Trey Murphy Trade Fallout, Cavaliers Crisis & More",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T22:28:00.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/portland-trail-blazers/nba-trade-rumors-trey-murphy-trade-fallout-cavaliers-crisis-more/",
+      "playerIds": [
+        "4397688"
+      ],
+      "teamIds": [
+        "5"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-00570b7f589ecea2",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA trade rumors 2026-27: Anthony Davis headlines a flood of trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-11T22:53:10.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-225310945.html",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c379da990d9a585a",
+      "clusterId": "mv-contract-6583-20260929",
+      "summary": "Wizards rumors: Anthony Davis not discussing extension with Washington amid trade rumors",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-12T00:52:33.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "ClutchPoints, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://clutchpoints.com/nba/washington-wizards/wizards-rumors-anthony-davis-not-discussing-extension-washington-trade-rumors",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-9ef717a076417a2c",
+      "clusterId": "mv-contract-6583-20260929",
+      "summary": "Rich Paul Reportedly Signaling Anthony Davis Could Enter Free Agency In 2028",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-12T01:42:16.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/washington-wizards/rich-paul-reportedly-signaling-anthony-davis-could-enter-free-agency-in-2028",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-1f28f8ff07dec6e2",
+      "clusterId": "mv-trade-3992-20261118",
+      "summary": "Shams Drops Bombshell on Cavaliers’ Future as James Harden Trade Rumors Begin to Surface",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-12T02:35:05.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-shams-drops-bombshell-on-cleveland-cavaliers-future-as-james-harden-trade-rumors-begin-to-surface/",
+      "playerIds": [
+        "3992"
+      ],
+      "teamIds": [
+        "5"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -19902,6 +20694,52 @@
       "isOriginal": true
     },
     {
+      "id": "mv-espn-tx-bed823e9aca54276",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907823",
+        "4277956",
+        "4278104",
+        "4397688"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-0fe19ce661df6537",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Acquired forward Trey Murphy III and guard Jordan Poole from New Orleans Pelicans in exchange for guard Terance Mann, forward Michael Porter Jr. and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907823",
+        "4277956",
+        "4278104",
+        "4397688"
+      ],
+      "teamIds": [
+        "17"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-espn-tx-15301a7a448fe1bb",
       "clusterId": "mv-contract-4066354-20261013",
       "summary": "Re-signed G Payton Pritchard to a veteran extension.",
@@ -20087,6 +20925,52 @@
       "isOriginal": true
     },
     {
+      "id": "mv-espn-tx-bed823e9aca54276~mv-trade-4397688-20261030",
+      "clusterId": "mv-trade-4397688-20261030",
+      "summary": "Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907823",
+        "4277956",
+        "4278104",
+        "4397688"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-0fe19ce661df6537~mv-trade-4397688-20261030",
+      "clusterId": "mv-trade-4397688-20261030",
+      "summary": "Acquired forward Trey Murphy III and guard Jordan Poole from New Orleans Pelicans in exchange for guard Terance Mann, forward Michael Porter Jr. and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907823",
+        "4277956",
+        "4278104",
+        "4397688"
+      ],
+      "teamIds": [
+        "17"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-espn-tx-a5a81ef7213dce23",
       "clusterId": "mv-trade-4702384-20261108",
       "summary": "Traded G Nique Clifford to the Oklahoma City Thunder.",
@@ -20143,6 +21027,52 @@
       ],
       "teamIds": [
         "19"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-bed823e9aca54276~mv-trade-4277956-20261110",
+      "clusterId": "mv-trade-4277956-20261110",
+      "summary": "Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907823",
+        "4277956",
+        "4278104",
+        "4397688"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-0fe19ce661df6537~mv-trade-4277956-20261110",
+      "clusterId": "mv-trade-4277956-20261110",
+      "summary": "Acquired forward Trey Murphy III and guard Jordan Poole from New Orleans Pelicans in exchange for guard Terance Mann, forward Michael Porter Jr. and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907823",
+        "4277956",
+        "4278104",
+        "4397688"
+      ],
+      "teamIds": [
+        "17"
       ],
       "isOriginal": true
     },
@@ -20225,6 +21155,52 @@
       ],
       "teamIds": [
         "5"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-bed823e9aca54276~mv-trade-4278104-20261121",
+      "clusterId": "mv-trade-4278104-20261121",
+      "summary": "Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907823",
+        "4277956",
+        "4278104",
+        "4397688"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-0fe19ce661df6537~mv-trade-4278104-20261121",
+      "clusterId": "mv-trade-4278104-20261121",
+      "summary": "Acquired forward Trey Murphy III and guard Jordan Poole from New Orleans Pelicans in exchange for guard Terance Mann, forward Michael Porter Jr. and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907823",
+        "4277956",
+        "4278104",
+        "4397688"
+      ],
+      "teamIds": [
+        "17"
       ],
       "isOriginal": true
     },
@@ -21200,7 +22176,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -21238,7 +22214,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -21247,7 +22223,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -21265,7 +22241,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -21283,7 +22259,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -21291,7 +22267,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -21311,7 +22287,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -21319,7 +22295,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -21341,7 +22317,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -21349,7 +22325,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -21358,7 +22334,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -21368,7 +22344,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -21387,7 +22363,38 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-11T12:03:56.830Z"
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
+    },
+    {
+      "clusterId": "mv-trade-4683692-20261012",
+      "playerIds": [
+        "4683692"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-12T11:47:27.144Z"
+    },
+    {
+      "clusterId": "mv-trade-4432816-20261013",
+      "playerIds": [
+        "4432816",
+        "3064514",
+        "4396971",
+        "3975",
+        "4277847",
+        "4433287",
+        "6583",
+        "4397688",
+        "6450",
+        "3155942",
+        "4277956",
+        "4278104",
+        "4395628"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-11T12:00:00.000Z",
+      "transactionRef": "nba-tx-0fe19ce661df6537",
+      "note": "Traded to the Pelicans. Reports had named the Timberwolves, the Lakers, the Hornets, the Warriors, the Cavaliers, the Magic, the Trail Blazers, the Hawks, the Wizards, the Raptors, the Spurs, the Pistons, the Knicks, the Kings, the Heat or the Celtics.",
+      "suppressTradeSpeculation": true
     },
     {
       "clusterId": "mv-contract-4066354-20261013",
@@ -21468,6 +22475,19 @@
       "suppressTradeSpeculation": true
     },
     {
+      "clusterId": "mv-trade-4397688-20261030",
+      "playerIds": [
+        "4397688",
+        "3078576",
+        "4431823"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-11T12:00:00.000Z",
+      "transactionRef": "nba-tx-0fe19ce661df6537",
+      "note": "Traded to the Nets. Reports had named the Thunder, the Kings, the Pistons, the Suns, the Celtics, the Warriors, the Heat, the Knicks or the Lakers.",
+      "suppressTradeSpeculation": true
+    },
+    {
       "clusterId": "mv-trade-4702384-20261108",
       "playerIds": [
         "4702384",
@@ -21489,6 +22509,17 @@
       "suppressTradeSpeculation": false
     },
     {
+      "clusterId": "mv-trade-4277956-20261110",
+      "playerIds": [
+        "4277956"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-11T12:00:00.000Z",
+      "transactionRef": "nba-tx-0fe19ce661df6537",
+      "note": "Traded to the Nets. Reports had named the Warriors.",
+      "suppressTradeSpeculation": true
+    },
+    {
       "clusterId": "mv-contract-3137259-20261112",
       "playerIds": [
         "3137259"
@@ -21507,12 +22538,14 @@
         "4397688",
         "6442",
         "3136193",
-        "3155526"
+        "3155526",
+        "6583",
+        "4432158"
       ],
       "outcome": "partially_materialized",
       "resolvedAt": "2026-12-03T12:00:00.000Z",
       "transactionRef": "espn-tx-c58fdf2e1fc1c354",
-      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics or the Knicks.",
+      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks or the Nets.",
       "suppressTradeSpeculation": true
     },
     {
@@ -21524,6 +22557,17 @@
       "resolvedAt": "2026-11-15T12:00:00.000Z",
       "transactionRef": "espn-tx-d719e183bfe07da6",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-trade-4278104-20261121",
+      "playerIds": [
+        "4278104"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-11T12:00:00.000Z",
+      "transactionRef": "nba-tx-0fe19ce661df6537",
+      "note": "Traded to the Pelicans. Reports had named the Warriors.",
+      "suppressTradeSpeculation": true
     },
     {
       "clusterId": "mv-contract-4596528-20261127",
