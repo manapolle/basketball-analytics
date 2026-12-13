@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-12",
+    "snapshotDate": "2026-12-13",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-12T11:47:27.144Z",
+    "builtAt": "2026-12-13T11:54:37.584Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 24325,
-    "latestHeadlineAt": "2026-12-12T11:29:00.000Z",
+    "headlinesScanned": 24629,
+    "latestHeadlineAt": "2026-12-13T11:47:47.000Z",
     "latestTransactionDate": "2026-12-11",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -1534,6 +1534,8 @@
         "mv-7ff7063b3e3380f1",
         "mv-e6a96851548f4470",
         "mv-00570b7f589ecea2",
+        "mv-e0bb9d6a3cda1904",
+        "mv-52446fbe13b1f688",
         "mv-espn-tx-bed823e9aca54276",
         "mv-nba-tx-0fe19ce661df6537"
       ],
@@ -3319,12 +3321,13 @@
         "mv-878a0f2be913f640",
         "mv-c6e3a8dfb679464f",
         "mv-106ff98b033d351b",
-        "mv-29390c7d5553e3fb"
+        "mv-29390c7d5553e3fb",
+        "mv-8ae5c7efb2802a10"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-25T03:25:26.000Z",
-      "lastMeaningfulAt": "2026-12-10T22:12:39.000Z",
+      "lastMeaningfulAt": "2026-12-13T11:47:47.000Z",
       "linkedPlayerIds": [
         "3936099",
         "4576087",
@@ -3585,12 +3588,13 @@
       "headline": "Daniel Gafford: trade talk",
       "primaryClaimId": "mv-abd090083f3dfb36",
       "claimIds": [
-        "mv-abd090083f3dfb36"
+        "mv-abd090083f3dfb36",
+        "mv-08e1b603348cf089"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-11T13:11:01.000Z",
-      "lastMeaningfulAt": "2026-12-11T13:11:01.000Z",
+      "lastMeaningfulAt": "2026-12-12T17:59:44.000Z",
       "linkedPlayerIds": [
         "4278049"
       ],
@@ -3615,6 +3619,24 @@
       ],
       "linkedTeamIds": [
         "15"
+      ]
+    },
+    {
+      "id": "mv-trade-4432194-20261212",
+      "headline": "Day'Ron Sharpe: trade talk",
+      "primaryClaimId": "mv-c171901c74846393",
+      "claimIds": [
+        "mv-c171901c74846393"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-12T22:24:28.000Z",
+      "lastMeaningfulAt": "2026-12-12T22:24:28.000Z",
+      "linkedPlayerIds": [
+        "4432194"
+      ],
+      "linkedTeamIds": [
+        "17"
       ]
     },
     {
@@ -20426,6 +20448,108 @@
       "isOriginal": false
     },
     {
+      "id": "mv-08e1b603348cf089",
+      "clusterId": "mv-trade-4278049-20261211",
+      "summary": "Lakers Dealt Unfortunate News On Daniel Gafford Trade As Rumors Grow",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-12T17:59:44.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-lakers/unfortunate-news-daniel-gafford-trade-rumors-grow/",
+      "playerIds": [
+        "4278049"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e0bb9d6a3cda1904",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Celtics Handed Favorable Anthony Davis Trade News After Major Report From ESPN Insider",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-12T18:19:53.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-favorable-anthony-davis-trade-update/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c171901c74846393",
+      "clusterId": "mv-trade-4432194-20261212",
+      "summary": "Day'Ron Sharpe Drawing Trade Interest For Nets",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-12T22:24:28.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288796/DayRon-Sharpe-Drawing-Trade-Interest-For-Nets",
+      "playerIds": [
+        "4432194"
+      ],
+      "teamIds": [
+        "17"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-52446fbe13b1f688",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA Rumors: Sacramento Kings Among Teams Interested in Veteran Center as Domantas Sabonis Replacement",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-12T23:28:53.000Z",
+      "sourceId": "outlet:sportsnaut",
+      "sourceLabel": "Sportsnaut",
+      "sourceUrl": "https://sportsnaut.com/nba/sacramento-kings-rumors-naz-reid-trade-interest",
+      "playerIds": [
+        "3155942"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-8ae5c7efb2802a10",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Cavs Make Harsh Peyton Watson Decision Amid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-13T11:47:47.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/cleveland-cavaliers/cavs-make-harsh-peyton-watson-decision-trade-rumors/",
+      "playerIds": [
+        "4576087"
+      ],
+      "teamIds": [
+        "5"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -22176,7 +22300,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -22214,7 +22338,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -22223,7 +22347,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -22241,7 +22365,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -22259,7 +22383,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -22267,7 +22391,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -22287,7 +22411,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -22295,7 +22419,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -22317,7 +22441,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -22325,7 +22449,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -22334,7 +22458,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -22344,7 +22468,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -22363,7 +22487,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -22371,7 +22495,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-12T11:47:27.144Z"
+      "resolvedAt": "2026-12-13T11:54:37.584Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
