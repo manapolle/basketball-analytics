@@ -32,6 +32,7 @@ import {
   slimExplorePlayerBoardRow,
   toExplorePlayerBoardRow,
 } from "@/data/queries/explore-players-board-pure";
+import { clampExplorePage } from "@/lib/abuse/limits";
 
 export type { ExplorePlayerBoardRow } from "@/data/queries/explore-players-board-pure";
 export {
@@ -79,7 +80,8 @@ export function parseExplorePlayersPage(
   const raw = Array.isArray(value) ? value[0] : value;
   const n = raw ? Number.parseInt(raw, 10) : 1;
   if (!Number.isFinite(n) || n < 1) return 1;
-  return Math.floor(n);
+  // Cap deep offsets — infinite scroll should not walk unbounded pages.
+  return clampExplorePage(Math.floor(n));
 }
 
 function attachRelativeTrueShooting(
