@@ -464,6 +464,27 @@ body:has([data-os-play]) .app-safe-bottom {
   }
 }
 
+/* Light/dark/surface switch (theme-provider runThemeChange). The page
+   cross-fades as one image. Browsers without View Transitions get
+   `theme-fade` on <html>: every element eases its colors for a moment. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 320ms;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html.theme-fade *,
+html.theme-fade *::before,
+html.theme-fade *::after {
+  transition:
+    background-color 300ms ease,
+    border-color 300ms ease,
+    color 300ms ease,
+    fill 300ms ease,
+    stroke 300ms ease,
+    box-shadow 300ms ease !important;
+}
+
 /* Settings → Motion → Reduced. System still follows the media query above. */
 html[data-reduce-motion="on"] *,
 html[data-reduce-motion="on"] *::before,
@@ -1347,6 +1368,44 @@ html:not([data-surface="glass"]) .color-scheme-switch {
   );
   opacity: 0.8;
   animation: atmosphere-drift-c 29s ease-in-out infinite alternate;
+}
+
+/* Frame budget. A backdrop-filter has to re-blur whenever what is behind it
+   changes. Behind every in-flow card is the page wash, and the wash moves
+   (the drift above) and slides under the cards on every scroll tick. With a
+   page of 24px-blur cards that is a full-screen blur per frame, which is
+   what made animations and scrolling drop frames. Two changes, same look:
+   1. The drift only runs while the page sits at the top. Once it is
+      scrolled (ScrollHoverGuard sets data-scrolled) the wash holds still.
+   2. In-flow cards drop their blur. Their backdrop is only that smooth wash,
+      so a blur there changes almost nothing. Anything sticky or fixed keeps
+      its frost because content really scrolls behind it.
+   3. The sticky header skips its blur at the very top, where only the wash
+      is behind it, and frosts once content can slide under it. */
+html[data-scrolled] .page-atmosphere::before,
+html[data-scrolled] .page-atmosphere::after,
+html[data-scrolled] .page-atmosphere__orb {
+  animation-play-state: paused;
+}
+
+/* Prefixed line first: the CSS build keeps only the last-written one of the
+   pair, and Chrome ignores the prefixed one as an override. */
+html[data-surface="glass"]:not([data-scrolled]) header.site-chrome {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+html[data-surface="glass"]
+  :is(.sports-card, .glass-card, .glass-surface, .bg-card):not(
+    .sticky,
+    .fixed,
+    [class*="sticky"],
+    [class*="fixed"],
+    .site-chrome,
+    .app-tab-bar
+  ) {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
 }
 
 /* Dark: deep tones so large fields stay quiet, but saturated enough that red
