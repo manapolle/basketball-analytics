@@ -1,7 +1,7 @@
 {
   "version": 1,
   "minGames": 50,
-  "generatedAt": "2026-12-07T11:40:41.213Z",
+  "generatedAt": "2026-12-14T12:21:03.333Z",
   "note": "Runtime-published DRBL seasons from precomputed artifacts (nightly bake).",
   "seasons": {
     "2018-19": {
@@ -37,8 +37,8 @@
       "players": 575
     },
     "2026-27": {
-      "gamesProcessed": 336,
-      "players": 464
+      "gamesProcessed": 369,
+      "players": 469
     }
   }
 }

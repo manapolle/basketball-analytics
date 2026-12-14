@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-13",
-    "retrievedAt": "2026-12-13T12:02:25.942Z",
+    "snapshotDate": "2026-12-14",
+    "retrievedAt": "2026-12-14T12:31:33.755Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "e166bfc9b427676886215d73c8fe60c81ec8fdb7bcb3f92d133b181f2f05cc3e",
+    "sourceHash": "4aa880f247c89afc2f3240119d105dc33f23e6ec0d63fb4d2c8c5093764e4248",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -398,6 +398,29 @@
           "href": "/players/1631159"
         },
         {
+          "playerId": "1641809",
+          "playerName": "Drew Peterson",
+          "age": null,
+          "contractId": "cy-1641809-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-1641809-2026",
+              "playerId": "1641809",
+              "franchiseId": "4",
+              "season": "2026-27",
+              "salary": 1366314,
+              "capHit": 1366314,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index-carry-forward"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/1641809"
+        },
+        {
           "playerId": "1631115",
           "playerName": "Orlando Robinson",
           "age": null,
@@ -470,12 +493,12 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 172702505,
-          "playersUnderContract": 16
+          "totalSalaryDollars": 174068819,
+          "playersUnderContract": 17
         }
       ],
-      "playerSalaryCommitments": 172702505,
-      "playersWithSalary": 16,
+      "playerSalaryCommitments": 174068819,
+      "playersWithSalary": 17,
       "playersWithoutSalary": 2
     },
     "draftAssets": {
