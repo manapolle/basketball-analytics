@@ -23,6 +23,8 @@ import {
 import { OnOffSeasonTable, type OnOffSeasonTableRow } from "@/components/on-off/on-off-season-table";
 import { OnOffTrendChart } from "@/components/on-off/on-off-trend";
 import { MetricHelp } from "@/components/learn/metric-help";
+import { PlayerTabFilters } from "@/components/players/player-tab-filters";
+import { CollapsibleNote } from "@/components/ui/collapsible-note";
 import { SegmentedControl } from "@/components/ui/segmented-control";
 import type { PlayerOnOffDetail, SideDetail } from "@/lib/on-off/derive";
 import type { FourFactors, OnOffView } from "@/lib/on-off/metrics";
@@ -196,7 +198,7 @@ function Summary({
           </div>
         ))}
       </div>
-      <p className={cn(type.bodySm, "max-w-prose text-muted-foreground")}>
+      <CollapsibleNote label="Read the take">
         {cmp.netDiff != null
           ? `The team was ${Math.abs(cmp.netDiff).toFixed(1)} points per 100 possessions ${
               cmp.netDiff < 0 ? "worse" : "better"
@@ -221,7 +223,7 @@ function Summary({
             while he sat, so higher numbers mean his minutes came against stronger groups.
           </>
         )}
-      </p>
+      </CollapsibleNote>
     </div>
   );
 }
@@ -607,12 +609,15 @@ export function PlayerOnOffPanel({
   playerId,
   playerName,
   season,
+  seasonOptions,
   phases,
   history,
 }: {
   playerId: string;
   playerName: string;
   season: string;
+  /** Seasons with built on/off for this player (or league), newest first. */
+  seasonOptions: string[];
   phases: { regular: PlayerOnOffStint[]; playoffs?: PlayerOnOffStint[] };
   history: OnOffSeasonTableRow[];
 }) {
@@ -633,29 +638,34 @@ export function PlayerOnOffPanel({
 
   return (
     <section id="onoff" className="scroll-mt-16 flex flex-col gap-5 sm:gap-6" aria-label="On/off">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div className="min-w-0">
-          <h2 className={type.heading}>
-            <MetricHelp conceptId="on_off">On/off</MetricHelp>
-          </h2>
-          <p className={cn(type.bodySm, "mt-1 max-w-prose text-muted-foreground")}>
-            How {stint.teamAbbr} played per 100 possessions with {playerName} on the floor and
-            off it. {season} {phaseLabel(activePhase)}, {d.row.gp} games played.
-          </p>
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          {hasPlayoffs ? <OnOffPhaseToggle value={activePhase} onChange={choosePhase} /> : null}
-          {stints.length > 1 ? (
-            <SegmentedControl
-              size="sm"
-              value={stintIndex}
-              options={stints.map((s, i) => ({ id: String(i), label: s.teamAbbr }))}
-              onChange={setStintIndex}
-            />
-          ) : null}
-          <OnOffViewToggle value={view} onChange={setView} />
-        </div>
+      <div className="min-w-0">
+        <h2 className={type.heading}>
+          <MetricHelp conceptId="on_off">On/off</MetricHelp>
+        </h2>
+        <p className={cn(type.bodySm, "mt-1 max-w-prose text-muted-foreground")}>
+          How {stint.teamAbbr} played per 100 possessions with {playerName} on the floor and
+          off it. {season} {phaseLabel(activePhase)}, {d.row.gp} games played.
+        </p>
       </div>
+
+      <PlayerTabFilters
+        label="On/off filters"
+        seasons={seasonOptions}
+        season={season}
+      >
+        {hasPlayoffs ? (
+          <OnOffPhaseToggle value={activePhase} onChange={choosePhase} />
+        ) : null}
+        {stints.length > 1 ? (
+          <SegmentedControl
+            size="sm"
+            value={stintIndex}
+            options={stints.map((s, i) => ({ id: String(i), label: s.teamAbbr }))}
+            onChange={setStintIndex}
+          />
+        ) : null}
+        <OnOffViewToggle value={view} onChange={setView} />
+      </PlayerTabFilters>
 
       {usingFallback ? (
         <p className={cn(type.bodySm, "text-muted-foreground")}>
@@ -720,10 +730,10 @@ export function PlayerOnOffPanel({
           <FactorTable title={`${stint.teamAbbr} offense`} side={d.offense} defense={false} />
           <FactorTable title="Opponent offense" side={d.defense} defense />
         </div>
-        <p className={cn(type.caption, "text-muted-foreground")}>
+        <CollapsibleNote label="How to read this">
           Diff is in percentage points. For opponent offense, green means opponents did worse with
           him on the floor.
-        </p>
+        </CollapsibleNote>
       </div>
 
       <div className="flex flex-col gap-3">
@@ -734,21 +744,21 @@ export function PlayerOnOffPanel({
           <ShotTable title={`${stint.teamAbbr} shots`} side={d.offense} />
           <ShotTable title="Opponent shots" side={d.defense} />
         </div>
-        <p className={cn(type.caption, "text-muted-foreground")}>
+        <CollapsibleNote label="How to read this">
           Every team shot while he was on the floor, not only his own. Rim is under 4 feet, short
           mid is 4 to 14 feet.
-        </p>
+        </CollapsibleNote>
       </div>
 
       <div className="flex flex-col gap-3">
         <h3 className={cn(type.heading, "border-l-[3px] border-[var(--data-positive)] pl-2.5")}>
           With and without teammates
         </h3>
-        <p className={cn(type.bodySm, "max-w-prose text-muted-foreground")}>
+        <CollapsibleNote label="How to read this">
           Team net rating in each combination of the two on or off the floor. Green is better, red is
           worse, and a dashed cell has under {THIN_PAIR_POSS} possessions. The teammates he shared the most
           time with come first.
-        </p>
+        </CollapsibleNote>
         <Teammates d={d} playerName={playerName} season={season} pairMin={PAIR_MIN_POSS[activePhase]} />
       </div>
 
@@ -756,10 +766,10 @@ export function PlayerOnOffPanel({
         <h3 className={cn(type.heading, "border-l-[3px] border-[var(--chart-1)] pl-2.5")}>
           Who takes his minutes
         </h3>
-        <p className={cn(type.bodySm, "max-w-prose text-muted-foreground")}>
+        <CollapsibleNote label="How to read this">
           Teammates who play a bigger share of the floor when {shortName(playerName)} sits. Their
           play shapes his off number, so a strong backup shrinks his swing.
-        </p>
+        </CollapsibleNote>
         <Replacements d={d} playerName={playerName} season={season} />
       </div>
 

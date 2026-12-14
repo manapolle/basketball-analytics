@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 
+import { CollapsibleNote } from "@/components/ui/collapsible-note";
 import { SegmentedControl } from "@/components/ui/segmented-control";
 import type { OnOffView } from "@/lib/on-off/metrics";
 import { Z95 } from "@/lib/on-off/derive";
@@ -163,7 +164,11 @@ export function SmallSampleTag() {
 
 export function OnOffMethodNote({ className }: { className?: string }) {
   return (
-    <div className={cn(type.caption, "flex flex-col gap-1.5 text-muted-foreground", className)}>
+    <CollapsibleNote
+      label="How on/off is built"
+      className={className}
+      bodyClassName="flex flex-col gap-1.5"
+    >
       <p>
         Ratings are points per 100 possessions, built from play-by-play with every possession
         tagged by the ten players on the floor. Filtered leaves out garbage time and possessions
@@ -190,6 +195,6 @@ export function OnOffMethodNote({ className }: { className?: string }) {
         all move it, so read it as context for a player&apos;s value. It does not measure that
         value by itself.
       </p>
-    </div>
+    </CollapsibleNote>
   );
 }

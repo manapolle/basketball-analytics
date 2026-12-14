@@ -18,6 +18,7 @@ import {
 } from "@/components/on-off/on-off-parts";
 import { MetricHelp } from "@/components/learn/metric-help";
 import { PlayerIdentity } from "@/components/players/player-identity";
+import { CollapsibleNote } from "@/components/ui/collapsible-note";
 import { SortableTableHead } from "@/components/ui/sortable-table-head";
 import { Z95, type LineupRow, type OnOffPlayerRow, type WowyStates } from "@/lib/on-off/derive";
 import type { OnOffView, Ratings } from "@/lib/on-off/metrics";
@@ -397,7 +398,7 @@ export function TeamOnOffPanel({
           <OnOffSwingChart key={`${activePhase}-${view}`} rows={data.rows} season={season} />
         </div>
         <PlayerTable rows={data.rows} season={season} teamAbbr={teamAbbr} />
-        <p className={cn(type.caption, "text-muted-foreground")}>
+        <CollapsibleNote label="How to read this">
           Off counts only games from his first to last game with {teamAbbr}, so a traded or
           midseason signing isn&apos;t measured against games before he arrived or after he left.
           Swing is on net minus off net. The ± figure is the 95% range from sampling noise, so a
@@ -405,15 +406,15 @@ export function TeamOnOffPanel({
           on or off, which covers every clutch split
           {activePhase === "playoffs" ? " and most playoff ones" : ""}. Teammates and opponents
           are average regular-season DRBL/100 ratings of the players on the floor with him.
-        </p>
+        </CollapsibleNote>
       </div>
 
       <div className="flex flex-col gap-3">
         <h3 className={type.heading}>With and without</h3>
-        <p className={cn(type.bodySm, "max-w-prose text-muted-foreground")}>
+        <CollapsibleNote label="How to read this">
           Pick two regulars to split the games they were both with the team into the four ways
           they shared the floor.
-        </p>
+        </CollapsibleNote>
         <WowyExplorer key={activePhase} players={pairPlayers} pairs={data.pairs} />
       </div>
 
@@ -423,11 +424,11 @@ export function TeamOnOffPanel({
           <LineupQuadrant key={`${activePhase}-${view}`} lineups={data.lineups} />
         </div>
         <LineupTable lineups={data.lineups} view={view} />
-        <p className={cn(type.caption, "text-muted-foreground")}>
+        <CollapsibleNote label="How to read this">
           {view === "clutch"
             ? "Groups with at least 20 clutch possessions. Samples this small are mostly noise, so treat them as a record of what happened."
             : "Most-used groups with at least 40 possessions. Lineup net ratings swing a lot in a few hundred possessions, so lean on the four factors as much as the net figure."}
-        </p>
+        </CollapsibleNote>
       </div>
 
       <OnOffMethodNote />

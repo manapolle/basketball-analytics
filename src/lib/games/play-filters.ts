@@ -1,7 +1,8 @@
 /**
  * Scoring-context filters for live game pages (shot chart + play-by-play).
  *
- * Zones use located spots. Fast break uses ESPN's "running" transition wording.
+ * Zones use located spots. Fast break is transition finishes in the play log
+ * (running layup/dunk/tip, or "fast break") — not "running jumper" / pull-up.
  * Second chance / off turnovers follow the same possession flags as live insights.
  */
 
@@ -42,8 +43,15 @@ const ZONE_FOR_FILTER: Partial<Record<PlayFilterId, ReadonlySet<ShotZone>>> = {
   three: new Set(["corner3", "arc3"]),
 };
 
-function isRunningTransition(description: string): boolean {
-  return /\brunning\b/i.test(description);
+/**
+ * True transition finishes. ESPN tags many on-the-move jumpers as "running";
+ * those are not fast breaks for the chart chip.
+ */
+function isFastBreakLook(description: string): boolean {
+  if (/\bfast\s*break\b/i.test(description)) return true;
+  return /\brunning\s+(?:lay-?up|dunk|tip(?:\s*in)?|finger\s*roll|alley-?oop)\b/i.test(
+    description
+  );
 }
 
 function zoneFromLoc(
@@ -105,7 +113,7 @@ export function tagPlayContexts(
         if (zone === "rim" || zone === "paint") add(e.id, "paint");
         if (zone === "mid") add(e.id, "mid");
         if (zone === "corner3" || zone === "arc3" || three) add(e.id, "three");
-        if (isRunningTransition(d)) add(e.id, "fastBreak");
+        if (isFastBreakLook(d)) add(e.id, "fastBreak");
         if (e.clockSeconds <= LAST_SECOND_CLOCK) add(e.id, "lastSecond");
       }
       continue;
@@ -133,7 +141,7 @@ export function tagPlayContexts(
       if (zone === "rim" || zone === "paint") add(e.id, "paint");
       if (zone === "mid") add(e.id, "mid");
       if (zone === "corner3" || zone === "arc3" || three) add(e.id, "three");
-      if (isRunningTransition(d)) add(e.id, "fastBreak");
+      if (isFastBreakLook(d)) add(e.id, "fastBreak");
       if (secondChance[side]) add(e.id, "secondChance");
       if (offTurnover[side]) add(e.id, "offTurnover");
       if (e.clockSeconds <= LAST_SECOND_CLOCK) add(e.id, "lastSecond");

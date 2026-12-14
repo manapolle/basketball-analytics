@@ -1,8 +1,20 @@
 import { NextResponse } from "next/server";
 import { BallDontLieError } from "@/data/providers/balldontlie/client";
 
-export function jsonOk<T>(data: T, init?: { status?: number }) {
-  return NextResponse.json(data, { status: init?.status ?? 200 });
+type JsonOkInit = {
+  status?: number;
+  /** Public anonymous stats only — never for personalized or mutable boards. */
+  cacheControl?: string;
+};
+
+export function jsonOk<T>(data: T, init?: JsonOkInit) {
+  const headers = init?.cacheControl
+    ? { "cache-control": init.cacheControl }
+    : undefined;
+  return NextResponse.json(data, {
+    status: init?.status ?? 200,
+    headers,
+  });
 }
 
 export function jsonError(error: unknown, fallbackStatus = 500) {
