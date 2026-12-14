@@ -55,7 +55,7 @@ export function ChartHoverTip() {
       tip.setAttribute("data-open", "");
     };
 
-    const hide = (delay = 90) => {
+    const hide = (delay = 40) => {
       window.clearTimeout(hideTimer);
       hideTimer = window.setTimeout(() => {
         current = null;

@@ -183,13 +183,14 @@ export function PlayerCompFuturesChart({
     return { min: Math.min(...values), max: Math.max(...values) };
   }, [data.table]);
 
+  // Keep the chart series stable while the table hover changes. Only the
+  // highlight Line below remounts with its own data.
   const rows = useMemo(() => {
     return data.points.map((point, index) => {
       const comps: Record<string, number | null> = {};
       data.fan.forEach((line, lineIndex) => {
         comps[`c${lineIndex}`] = line.values[index] ?? null;
       });
-      const hi = highlighted?.values[index];
       return {
         age: point.age,
         focal: point.focal,
@@ -198,11 +199,21 @@ export function PlayerCompFuturesChart({
         p50: point.p50,
         outer: point.p90 != null && point.p10 != null ? point.p90 - point.p10 : null,
         inner: point.p75 != null && point.p25 != null ? point.p75 - point.p25 : null,
-        hi: hi != null && Number.isFinite(hi) ? hi : null,
         ...comps,
       };
     });
-  }, [data, highlighted]);
+  }, [data]);
+
+  const highlightSeries = useMemo(() => {
+    if (!highlighted) return null;
+    return data.points.map((point, index) => {
+      const v = highlighted.values[index];
+      return {
+        age: point.age,
+        hi: v != null && Number.isFinite(v) ? v : null,
+      };
+    });
+  }, [data.points, highlighted]);
 
   const pointByAge = useMemo(() => {
     const map = new Map<number, CompFuturesPoint>();
@@ -386,8 +397,9 @@ export function PlayerCompFuturesChart({
                 connectNulls
                 isAnimationActive={false}
               />
-              {highlighted ? (
+              {highlightSeries ? (
                 <Line
+                  data={highlightSeries}
                   type="monotone"
                   dataKey="hi"
                   stroke={HIGHLIGHT}
@@ -395,6 +407,8 @@ export function PlayerCompFuturesChart({
                   dot={false}
                   connectNulls={false}
                   isAnimationActive={false}
+                  legendType="none"
+                  tooltipType="none"
                 />
               ) : null}
             </ComposedChart>
@@ -491,7 +505,9 @@ export function PlayerCompFuturesChart({
                 pinned={pinnedId === row.playerId}
                 sparkMin={sparkScale.min}
                 sparkMax={sparkScale.max}
-                onHover={setHoverId}
+                onHover={(id) =>
+                  setHoverId((prev) => (prev === id ? prev : id))
+                }
                 onToggle={() => togglePin(row.playerId)}
               />
             ))}

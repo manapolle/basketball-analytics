@@ -183,7 +183,14 @@ export function SeasonFlowChart({
           role="img"
           aria-label={`${season} game-by-game ${mode === "margin" ? "margins" : "games over .500"}`}
           className={cn("block touch-pan-y", active != null && "cursor-pointer")}
-          onPointerMove={(e) => setHover(indexFromEvent(e.clientX, e.currentTarget.getBoundingClientRect()))}
+          data-hover-svg
+          onPointerMove={(e) => {
+            const i = indexFromEvent(
+              e.clientX,
+              e.currentTarget.getBoundingClientRect()
+            );
+            setHover((prev) => (prev === i ? prev : i));
+          }}
           onPointerLeave={() => setHover(null)}
           onClick={(e) => {
             const i = indexFromEvent(e.clientX, e.currentTarget.getBoundingClientRect());

@@ -634,8 +634,10 @@ export function GameShotChart({
   const renderEvent = (c: CourtEvent) => {
     const { cx, cy } = toCourt(c);
     const color = colorOf(c.side);
-    const isFocus = focus?.id === c.id;
-    const grow = isFocus ? 1.5 : 1;
+    // Pinned only: transient hover scales via CSS so moving across hundreds of
+    // marks does not rewrite every radius in React.
+    const isPinnedMark = pinned?.id === c.id;
+    const grow = isPinnedMark ? 1.5 : 1;
     const bg = "var(--background)";
     const own = mode === "game" ? new Set(layersOf(c).filter((l) => layers.has(l))) : null;
     // Draw at the origin inside a translate group so CSS scale animations
@@ -682,7 +684,7 @@ export function GameShotChart({
             fill="none"
             stroke={color}
             strokeWidth={0.26}
-            strokeOpacity={isFocus ? 1 : strong ? 0.6 : 0.3}
+            strokeOpacity={isPinnedMark ? 1 : strong ? 0.6 : 0.3}
           />
           {rebound ? (
             <circle cx={0} cy={0} r={(own?.has("rebounds") ? 0.38 : 0.3) * grow} fill={colorOf(rebound.side)} />
@@ -711,19 +713,27 @@ export function GameShotChart({
         />
       );
     }
+    const tip = tickerNote(c) || c.description;
     return (
       <g
         key={c.id}
         transform={`translate(${cx} ${cy})`}
         className="cursor-pointer"
-        onPointerEnter={() => setHover(c)}
+        data-hover-point
+        data-tip={tip}
+        data-tip-sub={`${periodName(c.period)} ${c.clock}`}
+        onPointerEnter={() =>
+          setHover((prev) => (prev?.id === c.id ? prev : c))
+        }
         onClick={(e) => {
           e.stopPropagation();
           setPinned((p) => (p?.id === c.id ? null : c));
         }}
       >
-        {body}
-        <circle cx={0} cy={0} r={1.8} fill="transparent" />
+        <g data-motion-dot data-tip-anchor>
+          {body}
+        </g>
+        <circle cx={0} cy={0} r={2.4} fill="transparent" />
       </g>
     );
   };
@@ -948,6 +958,7 @@ export function GameShotChart({
           className="block h-auto w-full select-none"
           role="img"
           aria-label={`${mode === "shots" ? "Shot chart" : "Game chart"}. ${awayLabel} attacks the left basket, ${homeLabel} the right.`}
+          data-hover-svg
           onPointerLeave={() => setHover(null)}
           onClick={() => setPinned(null)}
         >

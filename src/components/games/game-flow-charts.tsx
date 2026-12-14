@@ -185,7 +185,8 @@ export function GameMarginFlowChart({
         lo = m + 1;
       } else hi = m - 1;
     }
-    setHover(idx >= 0 ? idx : null);
+    const next = idx >= 0 ? idx : null;
+    setHover((prev) => (prev === next ? prev : next));
   };
 
   const peak = (p: ScoreTimelinePoint | null, side: "home" | "away") => {
@@ -538,27 +539,7 @@ export function GameWinProbabilityChart({
             <path d={areaHome} fill={homeColor} fillOpacity={0.85} />
             <path d={areaAway} fill={awayColor} fillOpacity={0.85} />
           </g>
-          {series.map((p, i) => {
-            if (i === 0 && p.eventIndex < 0) return null;
-            const x = (p.elapsedGameTime / maxT) * w;
-            const y = mid - (p.homeWp - 0.5) * 2 * (mid - padY);
-            const isHome =
-              p.scoringTeamId === homeTeamKey ||
-              (p.scoringTeamId !== awayTeamKey && p.homeWp >= 0.5);
-            return (
-              <circle
-                key={i}
-                cx={x}
-                cy={y}
-                r={hover === i ? 4 : 0}
-                fill={isHome ? homeColor : awayColor}
-                className="cursor-pointer"
-                onMouseEnter={() => setHover(i)}
-                onMouseLeave={() => setHover(null)}
-              />
-            );
-          })}
-          {/* Invisible hit targets */}
+          {/* Invisible hit targets — one active marker below, not N radii. */}
           {series.map((p, i) => {
             const x = (p.elapsedGameTime / maxT) * w;
             return (
@@ -570,11 +551,30 @@ export function GameWinProbabilityChart({
                 height={h}
                 fill="transparent"
                 className="cursor-crosshair"
-                onMouseEnter={() => setHover(i)}
+                onMouseEnter={() =>
+                  setHover((prev) => (prev === i ? prev : i))
+                }
                 onMouseLeave={() => setHover(null)}
               />
             );
           })}
+          {active ? (() => {
+            const x = (active.elapsedGameTime / maxT) * w;
+            const y = mid - (active.homeWp - 0.5) * 2 * (mid - padY);
+            const isHome =
+              active.scoringTeamId === homeTeamKey ||
+              (active.scoringTeamId !== awayTeamKey && active.homeWp >= 0.5);
+            return (
+              <circle
+                pointerEvents="none"
+                data-motion-dot
+                cx={x}
+                cy={y}
+                r={4}
+                fill={isHome ? homeColor : awayColor}
+              />
+            );
+          })() : null}
         </svg>
         {active ? (
           <p className={cn(type.caption, "mt-1 tabular-nums text-muted-foreground")}>

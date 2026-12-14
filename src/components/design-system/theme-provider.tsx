@@ -6,10 +6,12 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
   useSyncExternalStore,
   type ReactNode,
 } from "react";
+import { flushSync } from "react-dom";
 
 import {
   applyOwnerTheme,
@@ -77,6 +79,40 @@ function subscribeDarkClass(onChange: () => void) {
   };
 }
 
+/**
+ * Light/dark/surface flips used to snap: some elements had their own color
+ * transitions, most had none, and charts re-colored a frame later from JS. So
+ * parts of the page faded while the rest popped. Cross-fade the whole page
+ * instead. The View Transitions API snapshots the old page, lets us flip
+ * everything (React included) while it holds still, then fades to the new
+ * one. Browsers without it get a short color transition on every element.
+ */
+function runThemeChange(update: () => void) {
+  const root = document.documentElement;
+  const reduced =
+    root.hasAttribute("data-reduce-motion") ||
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced) {
+    update();
+    return;
+  }
+  const doc = document as Document & {
+    startViewTransition?: (callback: () => Promise<void>) => unknown;
+  };
+  if (typeof doc.startViewTransition === "function") {
+    doc.startViewTransition(async () => {
+      update();
+      // Let useSyncExternalStore consumers (charts) re-render off the new
+      // <html class> before the new snapshot is taken.
+      await new Promise<void>((resolve) => setTimeout(resolve, 0));
+    });
+    return;
+  }
+  root.classList.add("theme-fade");
+  update();
+  window.setTimeout(() => root.classList.remove("theme-fade"), 360);
+}
+
 const readDarkClass = () => document.documentElement.classList.contains("dark");
 /** Server HTML is always light; the boot script may add `dark` before hydration. */
 const serverDarkClass = () => false;
@@ -110,15 +146,44 @@ export function OwnerThemeProvider({ children }: { children: ReactNode }) {
     return () => media.removeEventListener("change", sync);
   }, [hydrated, scheme, surface, motion]);
 
-  const setScheme = useCallback((next: ColorScheme) => {
-    localStorage.setItem(COLOR_SCHEME_KEY, next);
-    setSchemeState(next);
-  }, []);
+  const latest = useRef({ scheme, surface, motion });
+  latest.current = { scheme, surface, motion };
 
-  const setSurface = useCallback((next: SurfaceStyle) => {
-    localStorage.setItem(SURFACE_KEY, next);
-    setSurfaceState(next);
-  }, []);
+  const change = useCallback(
+    (patch: Partial<{ scheme: ColorScheme; surface: SurfaceStyle }>) => {
+      runThemeChange(() => {
+        const nextScheme = patch.scheme ?? latest.current.scheme;
+        const nextSurface = patch.surface ?? latest.current.surface;
+        applyOwnerTheme({
+          scheme: nextScheme,
+          surface: nextSurface,
+          motion: latest.current.motion,
+          prefersDark: window.matchMedia("(prefers-color-scheme: dark)").matches,
+        });
+        flushSync(() => {
+          if (patch.scheme) setSchemeState(patch.scheme);
+          if (patch.surface) setSurfaceState(patch.surface);
+        });
+      });
+    },
+    []
+  );
+
+  const setScheme = useCallback(
+    (next: ColorScheme) => {
+      localStorage.setItem(COLOR_SCHEME_KEY, next);
+      change({ scheme: next });
+    },
+    [change]
+  );
+
+  const setSurface = useCallback(
+    (next: SurfaceStyle) => {
+      localStorage.setItem(SURFACE_KEY, next);
+      change({ surface: next });
+    },
+    [change]
+  );
 
   const setMotion = useCallback((next: MotionPref) => {
     if (next === "reduce") localStorage.setItem(REDUCE_MOTION_KEY, "reduce");

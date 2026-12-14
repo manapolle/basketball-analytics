@@ -75,7 +75,46 @@ type Edge = "a" | "b" | "even";
 const MATCHUP_ROW_GRID =
   "grid grid-cols-[minmax(0,1fr)_4.75rem_minmax(0,1fr)] items-center gap-x-2 sm:gap-x-3";
 
-const KEY_NUMBER_IDS = ["pts", "trb", "ast", "atr", "ts", "drbl100"] as const;
+/**
+ * Snapshot cards for Overview: role + efficiency + creation + glass + stocks
+ * + value. Counting box-score triples alone don't say who the player is.
+ */
+const KEY_NUMBER_IDS = [
+  "pts",
+  "usg",
+  "ts",
+  "astPct",
+  "trbPct",
+  "stl",
+  "blk",
+  "war1",
+  "drbl100",
+  "bpm",
+] as const;
+
+/** Full matchup rows under the overview charts — same story, more detail. */
+const OVERVIEW_ROW_IDS = [
+  "mp",
+  "pts",
+  "usg",
+  "ts",
+  "efg",
+  "fg3Pct",
+  "astPct",
+  "atr",
+  "tovPct",
+  "trbPct",
+  "stl",
+  "blk",
+  "drtg",
+  "drblO",
+  "drblD",
+  "drbl100",
+  "war1",
+  "darko",
+  "bpm",
+  "vorp",
+] as const;
 
 /** Percentile points inside which two players read as even. */
 const EVEN_PCT_POINTS = 3;
@@ -224,7 +263,7 @@ function EdgeLabel({
       </span>
     );
   }
-  return (
+    return (
     <span
       className={cn(
         type.micro,
@@ -232,9 +271,9 @@ function EdgeLabel({
       )}
     >
       {edge === "a" ? `${aName} ↑` : `${bName} ↑`}
-    </span>
-  );
-}
+      </span>
+    );
+  }
 
 function PctileTag({ value }: { value?: number }) {
   if (value == null || !Number.isFinite(value)) return null;
@@ -272,8 +311,24 @@ function MatchupBarRow({
   const aOpacity = edge === "b" && !style ? 0.72 : 1;
   const bOpacity = edge === "a" && !style ? 0.72 : 1;
 
+  const tipSub = `${aName} ${dimension.aDisplay}${
+    dimension.aPercentile != null
+      ? ` (${formatPctile(dimension.aPercentile)} pct)`
+      : ""
+  } · ${bName} ${dimension.bDisplay}${
+    dimension.bPercentile != null
+      ? ` (${formatPctile(dimension.bPercentile)} pct)`
+      : ""
+  }`;
+
   return (
-    <div className="border-b border-border/60 py-2.5 last:border-0">
+    <div
+      data-motion="row"
+      data-hover-item
+      data-tip={dimension.label}
+      data-tip-sub={tipSub}
+      className="border-b border-border/60 py-2.5 last:border-0"
+    >
       <div className={MATCHUP_ROW_GRID}>
         <div className="min-w-0" style={{ opacity: aOpacity }}>
           <div className="flex w-full flex-col items-end gap-1">
@@ -282,14 +337,15 @@ function MatchupBarRow({
                 type.bodySm,
                 "flex w-full items-baseline justify-end gap-2 truncate text-right font-semibold tabular-nums"
               )}
-              title={aName}
             >
               <PctileTag value={dimension.aPercentile} />
               {dimension.aDisplay}
             </span>
             <div className={cn(BAR_TRACK, "h-2 w-full")}>
               <div
-                className="ml-auto h-full rounded-full"
+                data-motion-bar="x"
+                data-tip-anchor
+                className="ml-auto h-full origin-right rounded-full"
                 style={{ width: `${aTrack ?? 0}%`, background: aFill }}
               />
             </div>
@@ -317,14 +373,14 @@ function MatchupBarRow({
                 type.bodySm,
                 "flex w-full items-baseline gap-2 truncate text-left font-semibold tabular-nums"
               )}
-              title={bName}
             >
               {dimension.bDisplay}
               <PctileTag value={dimension.bPercentile} />
             </span>
             <div className={cn(BAR_TRACK, "h-2 w-full")}>
               <div
-                className="h-full rounded-full"
+                data-motion-bar="x"
+                className="h-full origin-left rounded-full"
                 style={{ width: `${bTrack ?? 0}%`, background: bFill }}
               />
             </div>
@@ -378,8 +434,9 @@ function SplitBar({
     >
       {a ? (
         <div
-          className="rounded-full"
-          style={{ flexGrow: a, background: aColor }}
+          data-motion-bar="x"
+          className="origin-left rounded-full"
+          style={{ flexGrow: a, background: aColor, ["--i" as string]: 0 }}
         />
       ) : null}
       {even ? (
@@ -390,8 +447,9 @@ function SplitBar({
       ) : null}
       {b ? (
         <div
-          className="rounded-full"
-          style={{ flexGrow: b, background: bColor }}
+          data-motion-bar="x"
+          className="origin-left rounded-full"
+          style={{ flexGrow: b, background: bColor, ["--i" as string]: 1 }}
         />
       ) : null}
     </div>
@@ -416,6 +474,7 @@ function EdgeTally({
   if (!t.total) return null;
   return (
     <section
+      data-motion="card"
       className="border-b border-border/60 px-3 py-4 sm:px-5"
       aria-label="Metric edges"
     >
@@ -473,10 +532,14 @@ function EdgeTally({
 
 function KeyNumbers({
   dimensions,
+  aName,
+  bName,
   aColor,
   bColor,
 }: {
   dimensions: ComparisonDimension[];
+  aName: string;
+  bName: string;
   aColor: string;
   bColor: string;
 }) {
@@ -488,55 +551,93 @@ function KeyNumbers({
   if (!cards.length) return null;
   return (
     <section
-      className="grid grid-cols-2 gap-2 border-b border-border/60 p-3 min-[480px]:grid-cols-3 lg:grid-cols-6 sm:px-5"
-      aria-label="Key numbers"
+      className="border-b border-border/60 px-3 py-4 sm:px-5"
+      aria-label="Player snapshot"
     >
-      {cards.map((d) => {
-        const edge = edgeOf(d);
-        const aTrack = compareScore(d, "a") ?? 0;
-        const bTrack = compareScore(d, "b") ?? 0;
-        return (
-          <div key={d.id} className={cn(FROST_TILE, "px-3 py-3")}>
-            <p className={cn(SECTION_LABEL, "text-center")}>
-              {metricLabel(d.label)}
-            </p>
-            <div className="mt-1.5 flex items-baseline justify-between gap-2 tabular-nums">
-              <span
-                className={cn(
-                  "text-lg font-black tracking-tight",
-                  edge === "b" && "text-muted-foreground"
-                )}
-                style={edge === "a" ? { color: aColor } : undefined}
-              >
-                {d.aDisplay}
-              </span>
-              <span
-                className={cn(
-                  "text-lg font-black tracking-tight",
-                  edge === "a" && "text-muted-foreground"
-                )}
-                style={edge === "b" ? { color: bColor } : undefined}
-              >
-                {d.bDisplay}
-              </span>
-            </div>
-            <div className="mt-1.5 flex items-center gap-0.5" aria-hidden>
-              <div className={cn(BAR_TRACK, "flex h-1.5 flex-1 justify-end")}>
-                <div
-                  className="h-full rounded-full"
-                  style={{ width: `${aTrack}%`, background: aColor }}
-                />
+      <div className="mb-3">
+        <p className={SECTION_LABEL}>Player snapshot</p>
+        <p className={cn(type.caption, "mt-0.5 text-muted-foreground")}>
+          {`How ${aName} and ${bName} score, create, rebound, and add value. Grey numbers are league percentiles when the season has a peer pool.`}
+        </p>
+      </div>
+      <div
+        data-hover-group
+        data-motion-list
+        className="grid grid-cols-2 gap-2 min-[480px]:grid-cols-3 lg:grid-cols-5"
+      >
+        {cards.map((d, i) => {
+          const edge = edgeOf(d);
+          const aTrack = compareScore(d, "a") ?? 0;
+          const bTrack = compareScore(d, "b") ?? 0;
+          const tipSub = `${aName} ${d.aDisplay}${
+            d.aPercentile != null
+              ? ` (${formatPctile(d.aPercentile)} pct)`
+              : ""
+          } · ${bName} ${d.bDisplay}${
+            d.bPercentile != null
+              ? ` (${formatPctile(d.bPercentile)} pct)`
+              : ""
+          }`;
+          return (
+            <div
+              key={d.id}
+              data-motion="card"
+              data-hover-item
+              data-tip={d.label}
+              data-tip-sub={tipSub}
+              className={cn(FROST_TILE, "px-3 py-3")}
+              style={{ ["--i" as string]: i }}
+            >
+              <p className={cn(SECTION_LABEL, "text-center")}>
+                {metricLabel(d.label)}
+              </p>
+              <div className="mt-1.5 flex items-baseline justify-between gap-2 tabular-nums">
+                <span
+                  className={cn(
+                    "text-lg font-black tracking-tight",
+                    edge === "b" && "text-muted-foreground"
+                  )}
+                  style={edge === "a" ? { color: aColor } : undefined}
+                >
+                  {d.aDisplay}
+                </span>
+                <span
+                  className={cn(
+                    "text-lg font-black tracking-tight",
+                    edge === "a" && "text-muted-foreground"
+                  )}
+                  style={edge === "b" ? { color: bColor } : undefined}
+                >
+                  {d.bDisplay}
+                </span>
               </div>
-              <div className={cn(BAR_TRACK, "flex h-1.5 flex-1")}>
-                <div
-                  className="h-full rounded-full"
-                  style={{ width: `${bTrack}%`, background: bColor }}
-                />
+              {(d.aPercentile != null || d.bPercentile != null) ? (
+                <div className="mt-0.5 flex items-center justify-between gap-2 tabular-nums">
+                  <PctileTag value={d.aPercentile} />
+                  <PctileTag value={d.bPercentile} />
+                </div>
+              ) : null}
+              <div className="mt-1.5 flex items-center gap-0.5" aria-hidden>
+                <div className={cn(BAR_TRACK, "flex h-1.5 flex-1 justify-end")}>
+                  <div
+                    data-motion-bar="x"
+                    data-tip-anchor
+                    className="h-full origin-right rounded-full"
+                    style={{ width: `${aTrack}%`, background: aColor }}
+                  />
+                </div>
+                <div className={cn(BAR_TRACK, "flex h-1.5 flex-1")}>
+                  <div
+                    data-motion-bar="x"
+                    className="h-full origin-left rounded-full"
+                    style={{ width: `${bTrack}%`, background: bColor }}
+                  />
+                </div>
               </div>
             </div>
-          </div>
-        );
-      })}
+          );
+        })}
+      </div>
     </section>
   );
 }
@@ -567,14 +668,21 @@ function CategoryEdges({
           Metrics won in each group. Grey is even.
         </p>
       </div>
-      <ul className="flex flex-col gap-3 pt-1">
-        {rows.map((r) => {
+      <ul data-hover-group data-motion-list className="flex flex-col gap-3 pt-1">
+        {rows.map((r, i) => {
           const winner =
             r.a === r.b ? "Even" : r.a > r.b ? aName : bName;
           const winnerColor =
             r.a === r.b ? undefined : r.a > r.b ? aColor : bColor;
           return (
-            <li key={r.group}>
+            <li
+              key={r.group}
+              data-motion="row"
+              data-hover-item
+              data-tip={r.label}
+              data-tip-sub={`${aName} ${r.a} · even ${r.even} · ${bName} ${r.b}`}
+              style={{ ["--i" as string]: i }}
+            >
               <div className="flex items-baseline justify-between gap-2">
                 <span className={cn(type.caption, "font-bold")}>
                   {r.label}
@@ -623,8 +731,8 @@ function CategoryEdges({
 
 function BiggestGaps({
   dimensions,
-  aName,
-  bName,
+    aName,
+    bName,
   aColor,
   bColor,
   fallbackNote,
@@ -646,7 +754,7 @@ function BiggestGaps({
         x.gap != null && Number.isFinite(x.gap) && edgeOf(x.d) !== "even"
     )
     .sort((x, y) => Math.abs(y.gap) - Math.abs(x.gap))
-    .slice(0, 6);
+    .slice(0, 10);
 
   return (
     <section
@@ -671,17 +779,23 @@ function BiggestGaps({
             <span />
             <span className="truncate">{bName} <LinkCue /></span>
           </div>
-          <ul className="mt-1 flex flex-col gap-2">
-            {gaps.map(({ d, gap }) => {
+          <ul data-hover-group data-motion-list className="mt-1 flex flex-col gap-2">
+            {gaps.map(({ d, gap }, i) => {
               const width = Math.min(100, Math.abs(gap));
               const aLeads = gap > 0;
               const gapLabel = `+${Math.round(Math.abs(gap))}${
                 d.aPercentile != null && d.bPercentile != null ? "" : "%"
               }`;
+              const leader = aLeads ? aName : bName;
               return (
                 <li
                   key={d.id}
+                  data-motion="row"
+                  data-hover-item
+                  data-tip={d.label}
+                  data-tip-sub={`${leader} ${gapLabel} · ${d.aDisplay} vs ${d.bDisplay}`}
                   className="grid grid-cols-[minmax(0,1fr)_6.5rem_minmax(0,1fr)] items-center"
+                  style={{ ["--i" as string]: i }}
                 >
                   <div className="flex h-6 items-center gap-1.5">
                     <span
@@ -695,7 +809,9 @@ function BiggestGaps({
                     <div className={cn(BAR_TRACK, "flex h-2 flex-1 justify-end")}>
                       {aLeads ? (
                         <div
-                          className="h-full rounded-full"
+                          data-motion-bar="x"
+                          data-tip-anchor
+                          className="h-full origin-right rounded-full"
                           style={{ width: `${width}%`, background: aColor }}
                         />
                       ) : null}
@@ -723,7 +839,9 @@ function BiggestGaps({
                     <div className={cn(BAR_TRACK, "flex h-2 flex-1")}>
                       {!aLeads ? (
                         <div
-                          className="h-full rounded-full"
+                          data-motion-bar="x"
+                          data-tip-anchor
+                          className="h-full origin-left rounded-full"
                           style={{ width: `${width}%`, background: bColor }}
                         />
                       ) : null}
@@ -889,7 +1007,7 @@ function FaceSide({
           {line}
         </p>
       ) : null}
-    </div>
+      </div>
   );
 }
 
@@ -1011,7 +1129,7 @@ function MetricPicker({
               >
                 All
               </button>
-            </div>
+      </div>
           </div>
           <div className="max-h-72 overflow-y-auto p-2">
             {CATEGORY_ORDER.map((group) => {
@@ -1019,8 +1137,8 @@ function MetricPicker({
               if (!rows.length) return null;
               return (
                 <div key={group} className="mb-2 last:mb-0">
-                  <p
-                    className={cn(
+        <p
+          className={cn(
                       type.micro,
                       "px-2 py-1 font-bold uppercase tracking-wide text-muted-foreground"
                     )}
@@ -1057,7 +1175,7 @@ function MetricPicker({
                       );
                     })}
                   </ul>
-                </div>
+      </div>
               );
             })}
           </div>
@@ -1097,7 +1215,11 @@ function TopicPanel({
         </div>
       ) : null}
       {rows.length ? (
-        <section className="px-3 py-1 sm:px-5">
+        <section
+          data-hover-group
+          data-motion-list
+          className="px-3 py-1 sm:px-5"
+        >
           {rows.map((d) => (
             <MatchupBarRow
               key={d.id}
@@ -1293,6 +1415,7 @@ export function PlayerCompareView({
   const scatterTile = (preset: ScatterPreset, wide = true) =>
     scatterSides.some(Boolean) ? (
       <ComparePeerScatter
+        data-motion="card"
         className={cn(FROST_TILE, "p-4", wide && "md:col-span-2")}
         preset={preset}
         sides={scatterSides}
@@ -1362,8 +1485,8 @@ export function PlayerCompareView({
             </span>
           </div>
           <FaceSide
-            playerId={result.bId}
-            name={result.bName}
+          playerId={result.bId}
+          name={result.bName}
             season={result.seasonB}
             linkSeason={
               careerMode ? undefined : (result.seasonB ?? result.season)
@@ -1374,7 +1497,7 @@ export function PlayerCompareView({
             align="right"
             bio={context.b.bio}
           />
-        </header>
+      </header>
         </div>
 
         <div
@@ -1433,12 +1556,6 @@ export function PlayerCompareView({
           </div>
         ) : null}
 
-        <KeyNumbers
-          dimensions={result.dimensions}
-          aColor={aFill}
-          bColor={bFill}
-        />
-
         <div
           className="border-b border-border/60 px-3 py-3 sm:px-5"
           data-capture-exclude=""
@@ -1455,6 +1572,14 @@ export function PlayerCompareView({
 
         {tab === "overview" ? (
           <>
+            <KeyNumbers
+              dimensions={result.dimensions}
+              aName={aShort}
+              bName={bShort}
+              aColor={aFill}
+              bColor={bFill}
+            />
+
             <EdgeTally
               dimensions={edgeDimensions}
               aName={aShort}
@@ -1470,7 +1595,10 @@ export function PlayerCompareView({
               )}
             >
               {showRadar ? (
-                <div className={cn(FROST_TILE, "min-w-0 p-4")}>
+                <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
                   <PlayerCompareRadarLazy
                     axes={radarAxes}
                     dimensions={visibleDimensions}
@@ -1481,7 +1609,10 @@ export function PlayerCompareView({
                   />
                 </div>
               ) : null}
-              <div className={cn(FROST_TILE, "min-w-0 p-4")}>
+              <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
                 <CategoryEdges
                   dimensions={edgeDimensions}
                   aName={aShort}
@@ -1492,6 +1623,51 @@ export function PlayerCompareView({
               </div>
             </div>
 
+            <div className="grid min-w-0 gap-3 border-b border-border/60 p-3 sm:px-5 sm:py-4 md:grid-cols-2">
+              <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
+                <ScoringMix
+                  dims={dimsById}
+                  aName={aShort}
+                  bName={bShort}
+                  aColor={aFill}
+                  bColor={bFill}
+                  basisPhrase={BASIS_PHRASE[basis]}
+                />
+              </div>
+              <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
+                <Playmaking
+                  dims={dimsById}
+                  aName={aShort}
+                  bName={bShort}
+                  aColor={aFill}
+                  bColor={bFill}
+                  basisPhrase={BASIS_PHRASE[basis]}
+                />
+              </div>
+              <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
+                <ShootingSplits
+                  dims={dimsById}
+                  aName={aShort}
+                  bName={bShort}
+                  aColor={aFill}
+                  bColor={bFill}
+                  leagueA={eraActive ? null : context.a.shooting}
+                  leagueB={eraActive ? null : context.b.shooting}
+                />
+              </div>
+              {scatterTile(SCATTER_PRESETS.usage, false)}
+              {scatterTile(SCATTER_PRESETS.drbl, false)}
+            </div>
+
             <BiggestGaps
               dimensions={edgeDimensions}
               aName={aShort}
@@ -1500,6 +1676,53 @@ export function PlayerCompareView({
               bColor={bFill}
               fallbackNote={closeNote}
             />
+
+            <section
+              className="border-t border-border/60 px-3 pt-4 sm:px-5"
+              aria-label="Overview stats"
+            >
+              <p className={SECTION_LABEL}>Overview stats</p>
+              <p className={cn(type.caption, "mt-0.5 mb-1 text-muted-foreground")}>
+                Minutes, scoring, creation, boards, stocks, and impact side by
+                side. Open the topic tabs for the full sheet in each area.
+              </p>
+            </section>
+            <TopicPanel
+              ids={[...OVERVIEW_ROW_IDS]}
+              dims={dimsById}
+              aName={aShort}
+              bName={bShort}
+              aFill={aFill}
+              bFill={bFill}
+            />
+
+            {context.a.arc.length || context.b.arc.length ? (
+              <div className="border-t border-border/60 p-3 sm:px-5 sm:py-4">
+                <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
+                  <CompareCareerArc
+                    a={{
+                      name: aShort,
+                      color: aFill,
+                      points: context.a.arc,
+                      focusSeason: careerMode
+                        ? undefined
+                        : result.seasonA,
+                    }}
+                    b={{
+                      name: bShort,
+                      color: bFill,
+                      points: context.b.arc,
+                      focusSeason: careerMode
+                        ? undefined
+                        : result.seasonB,
+                    }}
+                  />
+                </div>
+              </div>
+            ) : null}
           </>
         ) : null}
 
@@ -1512,7 +1735,10 @@ export function PlayerCompareView({
             aFill={aFill}
             bFill={bFill}
           >
-            <div className={cn(FROST_TILE, "min-w-0 p-4")}>
+            <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
               <ScoringMix
                 dims={dimsById}
                 aName={aShort}
@@ -1522,7 +1748,10 @@ export function PlayerCompareView({
                 basisPhrase={BASIS_PHRASE[basis]}
               />
             </div>
-            <div className={cn(FROST_TILE, "min-w-0 p-4")}>
+            <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
               <ShootingSplits
                 dims={dimsById}
                 aName={aShort}
@@ -1546,7 +1775,10 @@ export function PlayerCompareView({
             aFill={aFill}
             bFill={bFill}
           >
-            <div className={cn(FROST_TILE, "min-w-0 p-4")}>
+            <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
               <Playmaking
                 dims={dimsById}
                 aName={aShort}
@@ -1588,7 +1820,10 @@ export function PlayerCompareView({
 
         {tab === "career" ? (
           <div className="border-b border-border/60 p-3 sm:px-5 sm:py-4">
-            <div className={cn(FROST_TILE, "min-w-0 p-4")}>
+            <div
+                data-motion="card"
+                className={cn(FROST_TILE, "min-w-0 p-4")}
+              >
               {context.a.arc.length || context.b.arc.length ? (
                 <CompareCareerArc
                   a={{
@@ -1611,7 +1846,7 @@ export function PlayerCompareView({
               )}
             </div>
           </div>
-        ) : null}
+      ) : null}
 
         {tab === "all" ? (
           <section className="px-3 py-1 sm:px-5">
@@ -1624,8 +1859,8 @@ export function PlayerCompareView({
             </p>
             {CATEGORY_ORDER.map((group) => {
               const rows = visibleDimensions.filter((d) => d.group === group);
-              if (!rows.length) return null;
-              return (
+          if (!rows.length) return null;
+          return (
                 <div key={group} className="mb-1 last:mb-0">
                   <h3
                     className={cn(
@@ -1634,21 +1869,21 @@ export function PlayerCompareView({
                     )}
                   >
                     {GROUP_TITLE[group] ?? group}
-                  </h3>
-                  {rows.map((d) => (
+              </h3>
+              {rows.map((d) => (
                     <MatchupBarRow
-                      key={d.id}
-                      dimension={d}
+                  key={d.id}
+                  dimension={d}
                       aName={aShort}
                       bName={bShort}
                       aFill={aFill}
                       bFill={bFill}
-                    />
-                  ))}
-                </div>
-              );
-            })}
-          </section>
+                />
+              ))}
+            </div>
+          );
+        })}
+      </section>
         ) : null}
 
         <footer className="frost-surface-muted flex items-center justify-between gap-3 border-t border-border/60 px-4 py-2.5 sm:px-5">

@@ -92,7 +92,7 @@ export function PlayerShotDiet({
                       strokeWidth={2}
                       style={{
                         filter: focus === slice.key ? "brightness(1.08) saturate(1.25)" : "none",
-                        transition: "filter 180ms ease, stroke-opacity 180ms ease",
+                        transition: "filter 70ms ease, stroke-opacity 70ms ease",
                       }}
                     />
                   ))}

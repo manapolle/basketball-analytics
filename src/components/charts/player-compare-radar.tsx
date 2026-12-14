@@ -167,6 +167,12 @@ export function PlayerCompareRadar({
               axisLine={false}
             />
             <Tooltip
+              cursor={{
+                stroke: "var(--foreground)",
+                strokeOpacity: 0.2,
+                strokeWidth: 1,
+              }}
+              isAnimationActive={false}
               content={({ active, payload }) => {
                 if (!active || !payload?.length) return null;
                 const row = payload[0]?.payload as
@@ -200,7 +206,8 @@ export function PlayerCompareRadar({
               fill={aColor}
               fillOpacity={0.14}
               strokeWidth={2.5}
-              dot={{ r: 3, fill: aColor, strokeWidth: 0 }}
+              dot={{ r: 4, fill: aColor, strokeWidth: 0 }}
+              activeDot={{ r: 6, strokeWidth: 0 }}
               isAnimationActive={false}
             />
             <Radar
@@ -211,7 +218,8 @@ export function PlayerCompareRadar({
               fillOpacity={0.1}
               strokeWidth={2.5}
               strokeDasharray="6 4"
-              dot={{ r: 3, fill: bColor, strokeWidth: 0 }}
+              dot={{ r: 4, fill: bColor, strokeWidth: 0 }}
+              activeDot={{ r: 6, strokeWidth: 0 }}
               isAnimationActive={false}
             />
           </RadarChart>

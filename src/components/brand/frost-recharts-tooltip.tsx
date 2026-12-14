@@ -27,8 +27,8 @@ export const rechartsFrostWrapperStyle = {
   filter: "none",
 } as const;
 
-/** Follow time constant: ~95% of the way to the cursor in 3τ. */
-const FOLLOW_TAU_MS = 45;
+/** Follow time constant: ~95% of the way to the cursor in 3τ. Lower = snappier. */
+const FOLLOW_TAU_MS = 22;
 
 /**
  * Recharts positions tooltips with CSS transform, which cancels
