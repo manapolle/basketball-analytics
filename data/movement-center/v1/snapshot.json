@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-14",
+    "snapshotDate": "2026-12-15",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-14T12:23:06.749Z",
+    "builtAt": "2026-12-15T12:51:02.350Z",
     "rosterPlayerCount": 511,
-    "headlinesScanned": 24947,
-    "latestHeadlineAt": "2026-12-14T12:13:01.000Z",
+    "headlinesScanned": 25356,
+    "latestHeadlineAt": "2026-12-15T12:31:56.000Z",
     "latestTransactionDate": "2026-12-13",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -84,7 +84,7 @@
     },
     "outlet:yahoo-sports": {
       "label": "Yahoo Sports",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:espn": {
       "label": "ESPN",
@@ -104,7 +104,7 @@
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -116,7 +116,7 @@
     },
     "outlet:heavy": {
       "label": "Heavy",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:malika-andrews": {
       "label": "Malika Andrews (ESPN)",
@@ -821,12 +821,23 @@
         "mv-ddb14307367734e4",
         "mv-3faace5f434d15a5",
         "mv-59dfbde5effe7298",
-        "mv-159616bc2e4f91b0"
+        "mv-159616bc2e4f91b0",
+        "mv-fabdb4d3a5807cf3",
+        "mv-b798b68b93e31dff",
+        "mv-dcb737d451454aa7",
+        "mv-56782cb02bcc43f3",
+        "mv-3fbf4c3c0793f60a",
+        "mv-abb915f187d8aace",
+        "mv-808f2395b90db377",
+        "mv-f468ae5046e25051",
+        "mv-6c6a335157c7de5c",
+        "mv-ea2238a5b3c1ba75",
+        "mv-51a2793c5bed452d"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-10T22:35:33.000Z",
+      "lastMeaningfulAt": "2026-12-15T12:06:04.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1127,7 +1138,7 @@
     },
     {
       "id": "mv-contract-4683692-20261006",
-      "headline": "Cason Wallace, Karl-Anthony Towns and others: contract talks with the Knicks",
+      "headline": "Cason Wallace, Karl-Anthony Towns and others: free agency",
       "primaryClaimId": "mv-abb18f46843d904e",
       "claimIds": [
         "mv-d46db2f4a349df07",
@@ -1181,6 +1192,8 @@
         "mv-cc501ac566eed455",
         "mv-7545574cffb1c0c9",
         "mv-1ab018db54128be9",
+        "mv-bb175844e8a2deff",
+        "mv-59391c31d785ecd8",
         "mv-espn-tx-34855363e48984d2"
       ],
       "evidenceClass": "reported",
@@ -1469,7 +1482,7 @@
     {
       "id": "mv-trade-4432816-20261013",
       "headline": "LaMelo Ball, Julius Randle and others: trade talk",
-      "primaryClaimId": "mv-3aa8c38619fabdfc",
+      "primaryClaimId": "mv-3d0a624bb357bfab",
       "claimIds": [
         "mv-9d063012845160d0",
         "mv-bed5ef87d7e300f5",
@@ -1546,6 +1559,13 @@
         "mv-3b17260cad367238",
         "mv-3aa8c38619fabdfc",
         "mv-e800ee2efdf75b43",
+        "mv-5687e193404da65c",
+        "mv-1a86f4bc30203183",
+        "mv-34b40b141eeda6e8",
+        "mv-4f938540c00a5fff",
+        "mv-3d0a624bb357bfab",
+        "mv-4968c350c3b51478",
+        "mv-234fe1f2d50bba7f",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -1707,7 +1727,7 @@
         "mv-dc80a248b46d1d4a"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-16T07:25:03.000Z",
       "lastMeaningfulAt": "2026-10-16T07:25:03.000Z",
       "linkedPlayerIds": [
@@ -1729,7 +1749,7 @@
         "mv-b66a7dc6c9a8b9da"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-16T07:30:48.000Z",
       "lastMeaningfulAt": "2026-10-16T07:30:48.000Z",
       "linkedPlayerIds": [
@@ -2540,19 +2560,21 @@
     },
     {
       "id": "mv-trade-3032977-20261106",
-      "headline": "Giannis Antetokounmpo: trade talk",
+      "headline": "Giannis Antetokounmpo and Bam Adebayo: trade talk",
       "primaryClaimId": "mv-9d5b8e846981209d",
       "claimIds": [
         "mv-87a92f3e085efd81",
         "mv-ab1174c1ced27883",
-        "mv-9d5b8e846981209d"
+        "mv-9d5b8e846981209d",
+        "mv-a830824491db8f78"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-06T16:00:33.000Z",
-      "lastMeaningfulAt": "2026-12-02T00:03:53.000Z",
+      "lastMeaningfulAt": "2026-12-15T06:06:12.000Z",
       "linkedPlayerIds": [
-        "3032977"
+        "3032977",
+        "4066261"
       ],
       "linkedTeamIds": [
         "15",
@@ -2856,6 +2878,9 @@
         "mv-4a66e5672399c895",
         "mv-c9fa5d0e2856b6f6",
         "mv-c5760d1cf4edbbcf",
+        "mv-5cae999e03998d3d",
+        "mv-05fb40e820fd8b22",
+        "mv-db17f8c19e0a3e2e",
         "mv-espn-tx-7d353f4b645bcff3~mv-trade-3907497-20261113",
         "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3907497-20261113"
       ],
@@ -2884,9 +2909,9 @@
         "2",
         "18",
         "17",
+        "5",
         "6",
-        "27",
-        "5"
+        "27"
       ],
       "deal": {
         "date": "2026-12-03",
@@ -2925,7 +2950,7 @@
           }
         ]
       },
-      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks or the Nets."
+      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks, the Nets or the Cavaliers."
     },
     {
       "id": "mv-trade-4251-20261114",
@@ -3026,12 +3051,14 @@
       "claimIds": [
         "mv-c4e51c7df50083f4",
         "mv-1f28f8ff07dec6e2",
-        "mv-0aac53904575ef45"
+        "mv-0aac53904575ef45",
+        "mv-4c810ce4f47834bd",
+        "mv-710d81d193d43141"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-18T12:24:45.000Z",
-      "lastMeaningfulAt": "2026-12-14T10:30:00.000Z",
+      "lastMeaningfulAt": "2026-12-15T02:56:59.000Z",
       "linkedPlayerIds": [
         "3992",
         "3908809"
@@ -3723,6 +3750,44 @@
       ],
       "linkedTeamIds": [
         "28"
+      ]
+    },
+    {
+      "id": "mv-trade-3064290-20261215",
+      "headline": "Aaron Gordon: trade talk",
+      "primaryClaimId": "mv-c295c8cfddd010ff",
+      "claimIds": [
+        "mv-c295c8cfddd010ff"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-15T06:28:19.000Z",
+      "lastMeaningfulAt": "2026-12-15T06:28:19.000Z",
+      "linkedPlayerIds": [
+        "3064290"
+      ],
+      "linkedTeamIds": [
+        "7",
+        "23"
+      ]
+    },
+    {
+      "id": "mv-trade-4433076-20261215",
+      "headline": "Ben Sheppard and Jarace Walker: trade talk",
+      "primaryClaimId": "mv-f6e8f5a4855bbea3",
+      "claimIds": [
+        "mv-f6e8f5a4855bbea3"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-15T06:39:37.000Z",
+      "lastMeaningfulAt": "2026-12-15T06:39:37.000Z",
+      "linkedPlayerIds": [
+        "4433076",
+        "5106060"
+      ],
+      "linkedTeamIds": [
+        "11"
       ]
     },
     {
@@ -21013,6 +21078,594 @@
       "isOriginal": true
     },
     {
+      "id": "mv-5687e193404da65c",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Celtics Land Anthony Davis Trade News After Major New Report From Top Insider",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-14T13:16:12.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-anthony-davis-trade-news-insider/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-bb175844e8a2deff",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Knicks' Miles McBride Out With Sports Hernia, Trade Appears More Likely Than Extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-14T13:51:05.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288829/Knicks-Miles-McBride-Out-With-Sports-Hernia-Trade-Appears-More-Likely-Than-Extension",
+      "playerIds": [
+        "4431823"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-1a86f4bc30203183",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Jordan Poole trade rumors: Warriors face major salary hurdle",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-14T14:44:14.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/234027-jordan-poole-trade-rumors-warriors-face-major-salary-hurdle",
+      "playerIds": [
+        "4277956"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-34b40b141eeda6e8",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Wizards Floated to Land Celtics’ 9-Time All-Star in Anthony Davis Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-14T15:21:42.000Z",
+      "sourceId": "reporter:josh-robbins",
+      "sourceLabel": "Heavy, citing Josh Robbins (The Athletic)",
+      "reporterLabel": "Josh Robbins",
+      "sourceUrl": "https://heavy.com/sports/nba/washington-wizards/wizards-anthony-davis-trade-paul-george-celtics-picks/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2",
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-59391c31d785ecd8",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns Expected To Top Four-Year, $200M Knicks Offer In Free Agency",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-14T16:07:43.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288833/Karl-Anthony-Towns-Expected-To-Top-Four-Year-$200M-Knicks-Offer-In-Free-Agency",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-4c810ce4f47834bd",
+      "clusterId": "mv-trade-3992-20261118",
+      "summary": "2 Words About James Harden’s Demeanor Will Spice Up Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-14T16:20:40.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/cleveland-cavaliers/2-words-james-harden-demeanor-spice-up-trade-rumors/",
+      "playerIds": [
+        "3992"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-fabdb4d3a5807cf3",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Knicks rumors: Why NY insider isn’t ruling out Karl-Anthony Towns trade bombshell this season",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-14T18:38:04.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/new-york-knicks/knicks-rumors-why-ny-insider-isnt-ruling-out-karl-anthony-towns-trade-this-season",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-4f938540c00a5fff",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Hornets rumors: Charlotte insider insists Naz Reid likes where he is as trade vultures circle",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-14T18:42:47.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/charlotte-hornets/hornets-rumors-charlotte-insider-insists-naz-reid-likes-where-he-is-as-trade-vultures-circle",
+      "playerIds": [
+        "4396971"
+      ],
+      "teamIds": [
+        "30"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-5cae999e03998d3d",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Cavaliers draw trade interest in Mobley, Allen and Mitchell",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-14T19:23:54.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/234069-cavaliers-draw-trade-interest-in-mobley-allen-and-mitchell",
+      "playerIds": [
+        "4432158"
+      ],
+      "teamIds": [
+        "5"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-05fb40e820fd8b22",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Celtics Interested In Anthony Davis?",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-14T19:46:41.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Hoops Rumors, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania, Sam Amick, Josh Robbins",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/celtics-interested-in-anthony-davis.html",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-db17f8c19e0a3e2e",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Celtics Among Teams Interested In Anthony Davis Ahead Of Trade Deadline",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-14T20:04:01.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288837/Celtics-Among-Teams-Interested-In-Anthony-Davis-Ahead-Of-Trade-Deadline",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-b798b68b93e31dff",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "76ers’ Jaylen Brown targeting return from hamstring injury for Mavericks game",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-14T20:53:47.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "ClutchPoints, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-jaylen-brown-targeting-return-from-hamstring-injury-vs-mavericks",
+      "playerIds": [
+        "3917376"
+      ],
+      "teamIds": [
+        "6",
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-dcb737d451454aa7",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Sixers’ Jaylen Brown Reportedly Targeting Thursday Return",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-14T20:56:54.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Hoops Rumors, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/sixers-jaylen-brown-reportedly-targeting-thursday-return.html",
+      "playerIds": [
+        "3917376"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-3d0a624bb357bfab",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Michael Porter Jr. knew of trade talks, jokes (?) about ‘sabotaging’ Nets",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-15T00:48:23.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/michael-porter-jr-knew-trade-004823588.html",
+      "playerIds": [
+        "4278104"
+      ],
+      "teamIds": [
+        "17"
+      ],
+      "isOriginal": true,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-710d81d193d43141",
+      "clusterId": "mv-trade-3992-20261118",
+      "summary": "Rival Teams Showing Interest In Donovan Mitchell Cavs Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-15T02:56:59.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/cleveland-cavaliers/rival-teams-interest-donovan-mitchell-trade/",
+      "playerIds": [
+        "3908809"
+      ],
+      "teamIds": [
+        "5"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-56782cb02bcc43f3",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Knicks Reportedly Make Major Trade Decision Amid Karl-Anthony Towns’ Uncertain Future",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T03:49:56.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-new-york-knicks-reportedly-make-major-trade-decision-amid-karl-anthony-towns-uncertain-future/",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-4968c350c3b51478",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Warriors Get Encouraging Jordan Poole Update as Insider Reveals Nets’ Trade Plan",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T05:07:00.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Basketball News, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-get-encouraging-jordan-poole-update-as-insider-brian-windhorst-reveals-brooklyn-nets-trade-plan/",
+      "playerIds": [
+        "4277956"
+      ],
+      "teamIds": [
+        "9",
+        "17"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-3fbf4c3c0793f60a",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Time Running Out for Warriors to Trade Kristaps Porzingis as Bulls Duo Emerge as Targets",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T05:44:40.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Basketball News, citing Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-time-running-out-for-golden-state-warriors-to-trade-kristaps-porzingis-as-chicago-bulls-duo-emerge-as-targets-norman-powell-jalen-smith/",
+      "playerIds": [
+        "3102531"
+      ],
+      "teamIds": [
+        "4",
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-a830824491db8f78",
+      "clusterId": "mv-trade-3032977-20261106",
+      "summary": "Miami Heat Get Scarier as $215 Million Star Joins Giannis Antetokounmpo, Bam Adebayo in Proposed Trade Idea",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T06:06:12.000Z",
+      "sourceId": "reporter:jake-fischer",
+      "sourceLabel": "Basketball News, citing Jake Fischer (The Stein Line)",
+      "reporterLabel": "Jake Fischer",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-miami-heat-get-scarier-as-two-hundred-and-fifteen-million-star-joins-giannis-antetokounmpo-bam-adebayo-in-proposed-trade-idea-zach-lavine/",
+      "playerIds": [
+        "3032977",
+        "4066261"
+      ],
+      "teamIds": [
+        "14"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-abb915f187d8aace",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Sixers Emerge As Team To Watch For Anthony Davis Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T06:08:51.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "RealGM, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288840/Sixers-Emerge-As-Team-To-Watch-For-Anthony-Davis-Trade",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-808f2395b90db377",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Wizards Set Price For Massive Anthony Davis – Joel Embiid Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T06:08:56.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "Heavy, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://heavy.com/sports/nba/washington-wizards/wizards-anthony-davis-joel-embiid-trade/",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-234fe1f2d50bba7f",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Trey Murphy III Expected To Continue To Draw Trade Interest",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T06:22:46.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "RealGM, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288841/Trey-Murphy-III-Expected-To-Continue-To-Draw-Trade-Interest",
+      "playerIds": [
+        "4397688"
+      ],
+      "teamIds": [],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-c295c8cfddd010ff",
+      "clusterId": "mv-trade-3064290-20261215",
+      "summary": "Nuggets Expected To Be Activate Ahead Of Trade Deadline; Kings Interested In Aaron Gordon",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T06:28:19.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "RealGM, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288842/Nuggets-Expected-To-Be-Activate-Ahead-Of-Trade-Deadline;-Kings-Interested-In-Aaron-Gordon",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "7",
+        "23"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-f6e8f5a4855bbea3",
+      "clusterId": "mv-trade-4433076-20261215",
+      "summary": "Pacers Make Jarace Walker, Ben Sheppard Available In Trade Talks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T06:39:37.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "RealGM, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288843/Pacers-Make-Jarace-Walker-Ben-Sheppard-Available-In-Trade-Talks",
+      "playerIds": [
+        "4433076",
+        "5106060"
+      ],
+      "teamIds": [
+        "11"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-f468ae5046e25051",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "“We’re Lacking”: LeBron James Sounds Alarm on 76ers’ as Shams Charania Confirms Trade Plans",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T11:35:00.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "EssentiallySports, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-were-lacking-lebron-james-sounds-alarm-on-philadelphia-76ers-as-shams-charania-confirms-trade-plans/",
+      "playerIds": [
+        "1966"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-6c6a335157c7de5c",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Anthony Davis Trade Rumors Take Fresh Turn as Celtics Emerge Favorite Among Teams Competing for Wizards Star",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-15T11:40:00.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-anthony-davis-trade-rumors-take-fresh-turn-as-boston-celtics-emerge-favorite-among-teams-competing-for-washington-wizards-star/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2",
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-ea2238a5b3c1ba75",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "“They Call Him Street Clothes”: Celtics Broadcast Takes Shot at Anthony Davis as Boston Emerges as Trade Suitor",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-15T11:40:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-draft-call-him-street-clothes-celtics-broadcast-takes-shot-at-anthony-davis-as-boston-emerges-as-trade-suitor/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-51a2793c5bed452d",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "76ers Get Direct Link To Anthony Davis Trade They Can’t Afford",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-15T12:06:04.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Heavy, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://heavy.com/sports/nba/philadelphia-76ers/direct-link-anthony-davis-trade-cant-afford/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -22759,7 +23412,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -22797,7 +23450,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -22806,7 +23459,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -22824,7 +23477,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -22842,7 +23495,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -22850,7 +23503,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -22870,7 +23523,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -22878,7 +23531,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -22900,7 +23553,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -22908,7 +23561,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -22917,7 +23570,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -22927,7 +23580,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -22946,7 +23599,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -22954,7 +23607,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-14T12:23:06.749Z"
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -22991,6 +23644,24 @@
       "resolvedAt": "2026-10-16T12:00:00.000Z",
       "transactionRef": "espn-tx-15301a7a448fe1bb",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-trade-4896372-20261016",
+      "playerIds": [
+        "4896372",
+        "5105550",
+        "4684272"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
+    },
+    {
+      "clusterId": "mv-trade-4701208-20261016",
+      "playerIds": [
+        "4701208"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-15T12:51:02.350Z"
     },
     {
       "clusterId": "mv-contract-4845363-20261016",
@@ -23130,7 +23801,7 @@
       "outcome": "partially_materialized",
       "resolvedAt": "2026-12-03T12:00:00.000Z",
       "transactionRef": "espn-tx-c58fdf2e1fc1c354",
-      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks or the Nets.",
+      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks, the Nets or the Cavaliers.",
       "suppressTradeSpeculation": true
     },
     {
