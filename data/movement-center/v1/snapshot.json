@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-16",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-16T20:06:37.121Z",
+    "builtAt": "2026-12-16T23:08:41.449Z",
     "rosterPlayerCount": 511,
-    "headlinesScanned": 26034,
-    "latestHeadlineAt": "2026-12-16T20:05:43.000Z",
+    "headlinesScanned": 26090,
+    "latestHeadlineAt": "2026-12-16T22:47:28.000Z",
     "latestTransactionDate": "2026-12-13",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -152,7 +152,7 @@
     },
     "outlet:sporting-news": {
       "label": "Sporting News",
-      "credibility": 12
+      "credibility": 16
     },
     "reporter:bobby-marks-speaking": {
       "label": "Bobby Marks. Speaking (ESPN)",
@@ -860,12 +860,19 @@
         "mv-a49623916719365f",
         "mv-ed239180df16b16c",
         "mv-dae1513cf2e1a27e",
-        "mv-864d6d20a9eaf841"
+        "mv-864d6d20a9eaf841",
+        "mv-e3f60d36de63497b",
+        "mv-22dc2b4f0d84d1a7",
+        "mv-299aa4f3f0d23359",
+        "mv-f64e0d52a81a273b",
+        "mv-63efbdbee7849e4a",
+        "mv-9e3e4f8ca77d75aa",
+        "mv-dbeea69aaa257bbb"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-16T19:17:31.000Z",
+      "lastMeaningfulAt": "2026-12-16T22:12:15.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -3896,6 +3903,24 @@
       "lastMeaningfulAt": "2026-12-16T14:45:56.000Z",
       "linkedPlayerIds": [
         "6585"
+      ],
+      "linkedTeamIds": [
+        "18"
+      ]
+    },
+    {
+      "id": "mv-trade-3914044-20261216",
+      "headline": "Landry Shamet: trade talk",
+      "primaryClaimId": "mv-f111fa296577de9e",
+      "claimIds": [
+        "mv-f111fa296577de9e"
+      ],
+      "evidenceClass": "reported",
+      "state": "denied",
+      "firstSeenAt": "2026-12-16T20:21:55.000Z",
+      "lastMeaningfulAt": "2026-12-16T20:21:55.000Z",
+      "linkedPlayerIds": [
+        "3914044"
       ],
       "linkedTeamIds": [
         "18"
@@ -22796,6 +22821,165 @@
       "isOriginal": true
     },
     {
+      "id": "mv-e3f60d36de63497b",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Kyrie Irving: Injury status and trade season rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-16T19:47:38.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/kyrie-irving-injury-status-trade-194738195.html",
+      "playerIds": [
+        "6442"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-f111fa296577de9e",
+      "clusterId": "mv-trade-3914044-20261216",
+      "summary": "Knicks insider 'pretty confident' Landry Shamet won't be traded",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "denied",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-16T20:21:55.000Z",
+      "sourceId": "outlet:sporting-news",
+      "sourceLabel": "Sporting News",
+      "sourceUrl": "https://www.sportingnews.com/us/nba/new-york-knicks/news/knicks-insider-confident-landry-shamet-wont-be-traded/28c22f8403edf7bfdb41f9ff%3E",
+      "playerIds": [
+        "3914044"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-22dc2b4f0d84d1a7",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Nick Nurse has interesting response amid Joel Embiid trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-16T20:29:09.000Z",
+      "sourceId": "outlet:larry-brown-sports",
+      "sourceLabel": "Larry Brown Sports",
+      "sourceUrl": "https://larrybrownsports.com/basketball/nick-nurse-addresses-76ers-trade-rumors-joel-embiid/782559",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-299aa4f3f0d23359",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA trade rumors 2026-27: Dallas not talking Kyrie Irving trade, Warriors eyeing Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-16T20:36:08.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-203608778.html",
+      "playerIds": [
+        "6442",
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-f64e0d52a81a273b",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Nick Nurse Addresses Joel Embiid Trade Rumors as 76ers Try to End Skid",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-16T21:07:56.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/philadelphia-76ers/nick-nurse-joel-embiid-trade-rumors/",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-63efbdbee7849e4a",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA rumors: The Mavericks are reportedly unlikely to trade Kyrie Irving ... but should they?",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-16T21:47:10.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/nba-trade-rumors-kyrie-irving-cooper-flagg-two-timelines/",
+      "playerIds": [
+        "6442"
+      ],
+      "teamIds": [
+        "6"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-9e3e4f8ca77d75aa",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "76ers news: Nick Nurse breaks silence on Joel Embiid-Anthony Davis trade rumors blowing up internet",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-16T21:52:54.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-nick-nurse-breaks-silence-on-joel-embiid-anthony-davis-trade-rumors-blowing-up-internet",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-dbeea69aaa257bbb",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Nick Nurse Dismisses Joel Embiid Trade Rumors Amid Anthony Davis Buzz",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-16T22:12:15.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288867/Nick-Nurse-Dismisses-Joel-Embiid-Trade-Rumors-Amid-Anthony-Davis-Buzz",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -24542,7 +24726,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -24580,7 +24764,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -24589,7 +24773,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -24607,7 +24791,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -24625,7 +24809,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -24633,7 +24817,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -24653,7 +24837,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -24661,7 +24845,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -24683,7 +24867,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -24691,7 +24875,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -24700,7 +24884,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -24710,7 +24894,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -24729,7 +24913,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -24737,7 +24921,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -24785,7 +24969,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -24793,7 +24977,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-4845363-20261016",
@@ -24811,7 +24995,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-16T20:06:37.121Z"
+      "resolvedAt": "2026-12-16T23:08:41.449Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
