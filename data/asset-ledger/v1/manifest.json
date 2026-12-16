@@ -1,9 +1,9 @@
 {
   "methodologyVersion": "1.0",
   "datasetVersion": "1.0",
-  "builtAt": "2026-12-16T07:53:28.435Z",
+  "builtAt": "2026-12-16T20:17:18.650Z",
   "season": "2026-27",
-  "sourceHash": "dec1bd04a76d09e90dec8b31d9bbd719e3576f47ed2dfe29492ff5392f00898d",
+  "sourceHash": "62f44486e88c1c661c43754b9123cdb3c7dcfc5646c72c024bb9472751c36e55",
   "structuredTransactionCount": 3,
   "ownershipEdgeCount": 15,
   "contractCount": 572,

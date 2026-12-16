@@ -2,7 +2,7 @@
   "meta": {
     "methodologyVersion": "p18c2-1.0",
     "snapshotDate": "2026-12-16",
-    "retrievedAt": "2026-12-16T07:52:55.438Z",
+    "retrievedAt": "2026-12-16T20:16:44.650Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "4aa880f247c89afc2f3240119d105dc33f23e6ec0d63fb4d2c8c5093764e4248",
+    "sourceHash": "215de0683c1aa5561214fcd720e81fe0e0bc770b9aa73e9102a263301883835a",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -409,12 +409,12 @@
               "playerId": "1641809",
               "franchiseId": "4",
               "season": "2026-27",
-              "salary": 1366314,
-              "capHit": 1366314,
+              "salary": 1750018,
+              "capHit": 1750018,
               "guaranteedAmount": null,
               "guaranteeStatus": "UNKNOWN",
               "optionType": "UNKNOWN",
-              "source": "salary-index-carry-forward"
+              "source": "salary-index"
             }
           ],
           "guaranteedTotal": null,
@@ -493,11 +493,11 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 174068819,
+          "totalSalaryDollars": 174452523,
           "playersUnderContract": 17
         }
       ],
-      "playerSalaryCommitments": 174068819,
+      "playerSalaryCommitments": 174452523,
       "playersWithSalary": 17,
       "playersWithoutSalary": 2
     },
