@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-16",
-    "retrievedAt": "2026-12-16T23:13:48.783Z",
+    "snapshotDate": "2026-12-17",
+    "retrievedAt": "2026-12-17T17:08:39.767Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -2825,29 +2825,6 @@
             "href": "/players/1627750"
           },
           {
-            "playerId": "203932",
-            "playerName": "Aaron Gordon",
-            "age": null,
-            "contractId": "cy-203932-2026",
-            "contractType": "UNKNOWN",
-            "years": [
-              {
-                "contractId": "cy-203932-2026",
-                "playerId": "203932",
-                "franchiseId": "7",
-                "season": "2026-27",
-                "salary": 33658037,
-                "capHit": 33658037,
-                "guaranteedAmount": null,
-                "guaranteeStatus": "UNKNOWN",
-                "optionType": "UNKNOWN",
-                "source": "salary-index"
-              }
-            ],
-            "guaranteedTotal": null,
-            "href": "/players/203932"
-          },
-          {
             "playerId": "1629661",
             "playerName": "Cameron Johnson",
             "age": null,
@@ -2894,19 +2871,19 @@
             "href": "/players/1631128"
           },
           {
-            "playerId": "1630192",
-            "playerName": "Zeke Nnaji",
+            "playerId": "1629060",
+            "playerName": "Rui Hachimura",
             "age": null,
-            "contractId": "cy-1630192-2026",
+            "contractId": "cy-1629060-2026",
             "contractType": "UNKNOWN",
             "years": [
               {
-                "contractId": "cy-1630192-2026",
-                "playerId": "1630192",
+                "contractId": "cy-1629060-2026",
+                "playerId": "1629060",
                 "franchiseId": "7",
                 "season": "2026-27",
-                "salary": 7466667,
-                "capHit": 7466667,
+                "salary": 14000000,
+                "capHit": 14000000,
                 "guaranteedAmount": null,
                 "guaranteeStatus": "UNKNOWN",
                 "optionType": "UNKNOWN",
@@ -2914,7 +2891,30 @@
               }
             ],
             "guaranteedTotal": null,
-            "href": "/players/1630192"
+            "href": "/players/1629060"
+          },
+          {
+            "playerId": "1627884",
+            "playerName": "Derrick Jones Jr.",
+            "age": null,
+            "contractId": "cy-1627884-2026",
+            "contractType": "UNKNOWN",
+            "years": [
+              {
+                "contractId": "cy-1627884-2026",
+                "playerId": "1627884",
+                "franchiseId": "7",
+                "season": "2026-27",
+                "salary": 10476190,
+                "capHit": 10476190,
+                "guaranteedAmount": null,
+                "guaranteeStatus": "UNKNOWN",
+                "optionType": "UNKNOWN",
+                "source": "salary-index"
+              }
+            ],
+            "guaranteedTotal": null,
+            "href": "/players/1627884"
           },
           {
             "playerId": "1642461",
@@ -2938,6 +2938,29 @@
             ],
             "guaranteedTotal": null,
             "href": "/players/1642461"
+          },
+          {
+            "playerId": "1627739",
+            "playerName": "Kris Dunn",
+            "age": null,
+            "contractId": "cy-1627739-2026",
+            "contractType": "UNKNOWN",
+            "years": [
+              {
+                "contractId": "cy-1627739-2026",
+                "playerId": "1627739",
+                "franchiseId": "7",
+                "season": "2026-27",
+                "salary": 5684800,
+                "capHit": 5684800,
+                "guaranteedAmount": null,
+                "guaranteeStatus": "UNKNOWN",
+                "optionType": "UNKNOWN",
+                "source": "salary-index"
+              }
+            ],
+            "guaranteedTotal": null,
+            "href": "/players/1627739"
           },
           {
             "playerId": "1631124",
@@ -3173,12 +3196,12 @@
         "futureCommitments": [
           {
             "season": "2026-27",
-            "totalSalaryDollars": 223110866,
-            "playersUnderContract": 16
+            "totalSalaryDollars": 212147152,
+            "playersUnderContract": 17
           }
         ],
-        "playerSalaryCommitments": 223110866,
-        "playersWithSalary": 16,
+        "playerSalaryCommitments": 212147152,
+        "playersWithSalary": 17,
         "playersWithoutSalary": 1
       },
       "draftAssets": {
@@ -5046,6 +5069,29 @@
             "href": "/players/1627742"
           },
           {
+            "playerId": "203932",
+            "playerName": "Aaron Gordon",
+            "age": null,
+            "contractId": "cy-203932-2026",
+            "contractType": "UNKNOWN",
+            "years": [
+              {
+                "contractId": "cy-203932-2026",
+                "playerId": "203932",
+                "franchiseId": "12",
+                "season": "2026-27",
+                "salary": 33658037,
+                "capHit": 33658037,
+                "guaranteedAmount": null,
+                "guaranteeStatus": "UNKNOWN",
+                "optionType": "UNKNOWN",
+                "source": "salary-index"
+              }
+            ],
+            "guaranteedTotal": null,
+            "href": "/players/203932"
+          },
+          {
             "playerId": "203078",
             "playerName": "Bradley Beal",
             "age": null,
@@ -5090,52 +5136,6 @@
             ],
             "guaranteedTotal": null,
             "href": "/players/1629622"
-          },
-          {
-            "playerId": "1629060",
-            "playerName": "Rui Hachimura",
-            "age": null,
-            "contractId": "cy-1629060-2026",
-            "contractType": "UNKNOWN",
-            "years": [
-              {
-                "contractId": "cy-1629060-2026",
-                "playerId": "1629060",
-                "franchiseId": "12",
-                "season": "2026-27",
-                "salary": 14000000,
-                "capHit": 14000000,
-                "guaranteedAmount": null,
-                "guaranteeStatus": "UNKNOWN",
-                "optionType": "UNKNOWN",
-                "source": "salary-index"
-              }
-            ],
-            "guaranteedTotal": null,
-            "href": "/players/1629060"
-          },
-          {
-            "playerId": "1627884",
-            "playerName": "Derrick Jones Jr.",
-            "age": null,
-            "contractId": "cy-1627884-2026",
-            "contractType": "UNKNOWN",
-            "years": [
-              {
-                "contractId": "cy-1627884-2026",
-                "playerId": "1627884",
-                "franchiseId": "12",
-                "season": "2026-27",
-                "salary": 10476190,
-                "capHit": 10476190,
-                "guaranteedAmount": null,
-                "guaranteeStatus": "UNKNOWN",
-                "optionType": "UNKNOWN",
-                "source": "salary-index"
-              }
-            ],
-            "guaranteedTotal": null,
-            "href": "/players/1627884"
           },
           {
             "playerId": "1643413",
@@ -5184,6 +5184,29 @@
             "href": "/players/201572"
           },
           {
+            "playerId": "1630192",
+            "playerName": "Zeke Nnaji",
+            "age": null,
+            "contractId": "cy-1630192-2026",
+            "contractType": "UNKNOWN",
+            "years": [
+              {
+                "contractId": "cy-1630192-2026",
+                "playerId": "1630192",
+                "franchiseId": "12",
+                "season": "2026-27",
+                "salary": 7466667,
+                "capHit": 7466667,
+                "guaranteedAmount": null,
+                "guaranteeStatus": "UNKNOWN",
+                "optionType": "UNKNOWN",
+                "source": "salary-index"
+              }
+            ],
+            "guaranteedTotal": null,
+            "href": "/players/1630192"
+          },
+          {
             "playerId": "1641711",
             "playerName": "Gradey Dick",
             "age": null,
@@ -5228,29 +5251,6 @@
             ],
             "guaranteedTotal": null,
             "href": "/players/1630543"
-          },
-          {
-            "playerId": "1627739",
-            "playerName": "Kris Dunn",
-            "age": null,
-            "contractId": "cy-1627739-2026",
-            "contractType": "UNKNOWN",
-            "years": [
-              {
-                "contractId": "cy-1627739-2026",
-                "playerId": "1627739",
-                "franchiseId": "12",
-                "season": "2026-27",
-                "salary": 5684800,
-                "capHit": 5684800,
-                "guaranteedAmount": null,
-                "guaranteeStatus": "UNKNOWN",
-                "optionType": "UNKNOWN",
-                "source": "salary-index"
-              }
-            ],
-            "guaranteedTotal": null,
-            "href": "/players/1627739"
           },
           {
             "playerId": "1631104",
@@ -5440,12 +5440,12 @@
         "futureCommitments": [
           {
             "season": "2026-27",
-            "totalSalaryDollars": 203694632,
-            "playersUnderContract": 18
+            "totalSalaryDollars": 214658346,
+            "playersUnderContract": 17
           }
         ],
-        "playerSalaryCommitments": 203694632,
-        "playersWithSalary": 18,
+        "playerSalaryCommitments": 214658346,
+        "playersWithSalary": 17,
         "playersWithoutSalary": 1
       },
       "draftAssets": {
