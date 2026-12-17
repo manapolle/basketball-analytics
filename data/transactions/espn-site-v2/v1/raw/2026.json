@@ -2,9 +2,20 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-17T16:58:04.370Z",
-  "apiCount": 456,
+  "fetchedAt": "2026-12-17T20:38:37.651Z",
+  "apiCount": 457,
   "rows": [
+    {
+      "date": "2026-12-17T08:00Z",
+      "description": "Acquired G Kriss Dunn and Fs Rui Hachimura and Derrick Jones Jr. from the L.A. Clippers in exchange for Fs Aaron Gordon and Zeke Nnaji and draft consideration.",
+      "team": {
+        "id": "7",
+        "abbreviation": "DEN",
+        "displayName": "Denver Nuggets",
+        "location": "Denver",
+        "name": "Nuggets"
+      }
+    },
     {
       "date": "2026-12-11T08:00Z",
       "description": "Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole.",
@@ -1092,17 +1103,6 @@
         "displayName": "Toronto Raptors",
         "location": "Toronto",
         "name": "Raptors"
-      }
-    },
-    {
-      "date": "2026-10-01T07:00Z",
-      "description": "Waived G Jaelen House.",
-      "team": {
-        "id": "26",
-        "abbreviation": "UTAH",
-        "displayName": "Utah Jazz",
-        "location": "Utah",
-        "name": "Jazz"
       }
     },
     {
