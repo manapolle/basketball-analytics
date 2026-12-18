@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-17",
+    "snapshotDate": "2026-12-18",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-17T20:39:43.074Z",
+    "builtAt": "2026-12-18T16:33:47.022Z",
     "rosterPlayerCount": 511,
-    "headlinesScanned": 26571,
-    "latestHeadlineAt": "2026-12-17T20:35:25.000Z",
+    "headlinesScanned": 26894,
+    "latestHeadlineAt": "2026-12-18T16:33:28.000Z",
     "latestTransactionDate": "2026-12-17",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -148,7 +148,7 @@
     },
     "outlet:fadeaway-world": {
       "label": "Fadeaway World",
-      "credibility": 16
+      "credibility": 12
     },
     "outlet:sporting-news": {
       "label": "Sporting News",
@@ -288,6 +288,14 @@
     },
     "reporter:christian-clark": {
       "label": "Christian Clark (The Athletic)",
+      "credibility": 18
+    },
+    "reporter:bobby-marks-many": {
+      "label": "Bobby Marks. Many (ESPN)",
+      "credibility": 18
+    },
+    "reporter:brian-windhorst-the": {
+      "label": "Brian Windhorst. The (ESPN)",
       "credibility": 18
     },
     "ledger:nba-player-movement": {
@@ -568,7 +576,7 @@
     {
       "id": "mv-trade-3062679-20260926",
       "headline": "Josh Hart, Karl-Anthony Towns and others: trade talk",
-      "primaryClaimId": "mv-48acff7ee287be31",
+      "primaryClaimId": "mv-a81efd1d801119fe",
       "claimIds": [
         "mv-ab48d038f12b4a20",
         "mv-268aa6f823567f77",
@@ -593,18 +601,21 @@
         "mv-2ea44a4bdf5240f9",
         "mv-fd7ac36f13f1a52a",
         "mv-595659e5c96be45a",
-        "mv-3fa306ae43f55f11"
+        "mv-3fa306ae43f55f11",
+        "mv-18fcace3313fb89a",
+        "mv-a81efd1d801119fe"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-09-26T13:03:20.000Z",
-      "lastMeaningfulAt": "2026-11-11T19:59:06.000Z",
+      "lastMeaningfulAt": "2026-12-18T11:30:00.000Z",
       "linkedPlayerIds": [
         "3062679",
         "3136195",
         "3102531",
         "3975",
-        "6589"
+        "6589",
+        "3934672"
       ],
       "linkedTeamIds": [
         "18",
@@ -1526,7 +1537,7 @@
     {
       "id": "mv-trade-4432816-20261013",
       "headline": "LaMelo Ball, Julius Randle and others: trade talk",
-      "primaryClaimId": "mv-26bcde1aee8604cf",
+      "primaryClaimId": "mv-7efc5f83435446ed",
       "claimIds": [
         "mv-9d063012845160d0",
         "mv-bed5ef87d7e300f5",
@@ -1630,6 +1641,25 @@
         "mv-28471e1b90539847",
         "mv-26bcde1aee8604cf",
         "mv-abaeebb7141e673c",
+        "mv-b90a0ad53e8984ae",
+        "mv-509ffd15c5089cab",
+        "mv-c001c93846830c81",
+        "mv-dd06a7bc5103a21c",
+        "mv-e1c4154f910b191a",
+        "mv-fed98fad8ce72f01",
+        "mv-8fb6e70268c12cc2",
+        "mv-f03af2545c3126c1",
+        "mv-d9c8a3da849c8571",
+        "mv-9f8dab2a57ef4232",
+        "mv-16aa4b2482ebea1d",
+        "mv-7efc5f83435446ed",
+        "mv-d48edfc99f4074ae",
+        "mv-d0a18171ce55c6e3",
+        "mv-93e7ad39cae23e49",
+        "mv-678a3f354557519e",
+        "mv-444038671069dee7",
+        "mv-2195b11ee162c0aa",
+        "mv-341d5dcaeca4b263",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -1658,7 +1688,9 @@
         "4432573",
         "3059318",
         "3064290",
-        "1966"
+        "1966",
+        "3112335",
+        "3936299"
       ],
       "linkedTeamIds": [
         "16",
@@ -1683,6 +1715,7 @@
         "12",
         "7",
         "11",
+        "6",
         "21"
       ],
       "deal": {
@@ -2289,6 +2322,7 @@
         "mv-dc2fa763ff3b1d46",
         "mv-5aeba19c2dab0c8e",
         "mv-d98869a3edd2a633",
+        "mv-ae3ae7a34828d565",
         "mv-espn-tx-7d353f4b645bcff3~mv-trade-3112335-20261028",
         "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3112335-20261028"
       ],
@@ -4241,6 +4275,49 @@
       ],
       "linkedTeamIds": [
         "12",
+        "28"
+      ]
+    },
+    {
+      "id": "mv-contract-3064290-20261218",
+      "headline": "Aaron Gordon and Peyton Watson: contract future with the Nuggets",
+      "primaryClaimId": "mv-6a3a57c5a62ccbb4",
+      "claimIds": [
+        "mv-6a3a57c5a62ccbb4",
+        "mv-nba-tx-c11d15616448d655~mv-contract-3064290-20261218",
+        "mv-espn-tx-d2f7823aa7d1760e~mv-contract-3064290-20261218"
+      ],
+      "evidenceClass": "reported",
+      "state": "fell_through",
+      "firstSeenAt": "2026-12-18T16:04:13.000Z",
+      "lastMeaningfulAt": "2026-12-17T12:00:00.000Z",
+      "linkedPlayerIds": [
+        "3064290",
+        "4576087"
+      ],
+      "linkedTeamIds": [
+        "7",
+        "12",
+        "5"
+      ],
+      "resolutionNote": "Traded to the Clippers before a new deal with the Nuggets."
+    },
+    {
+      "id": "mv-contract-3975-20261218",
+      "headline": "Stephen Curry: free agency",
+      "primaryClaimId": "mv-91310a5bcdad51b2",
+      "claimIds": [
+        "mv-91310a5bcdad51b2"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-18T16:33:28.000Z",
+      "lastMeaningfulAt": "2026-12-18T16:33:28.000Z",
+      "linkedPlayerIds": [
+        "3975"
+      ],
+      "linkedTeamIds": [
+        "9",
         "28"
       ]
     },
@@ -24196,6 +24273,492 @@
       "negotiationSpecificity": "active_talks"
     },
     {
+      "id": "mv-b90a0ad53e8984ae",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Kendrick Perkins calls out Raptors’ Kawhi Leonard trade after latest injury update",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-17T20:59:48.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/toronto-raptors/raptors-news-kendrick-perkins-calls-out-kawhi-leonard-trade-latest-injury-update",
+      "playerIds": [
+        "6450"
+      ],
+      "teamIds": [
+        "28"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-ae3ae7a34828d565",
+      "clusterId": "mv-trade-3112335-20261028",
+      "summary": "Report reveals whether Devin Booker is seeking a trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-17T22:23:05.000Z",
+      "sourceId": "outlet:larry-brown-sports",
+      "sourceLabel": "Larry Brown Sports",
+      "sourceUrl": "https://larrybrownsports.com/basketball/devin-booker-trade-suns-interest/782688",
+      "playerIds": [
+        "3136193"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-509ffd15c5089cab",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Celtics ‘Perfect’ Anthony Davis Trade Package Revealed Amid New Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-18T00:04:01.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-anthony-davis-perfect-trade-package/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-c001c93846830c81",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Joel Embiid Pushes Back On NBA Trade Rumors After 76ers-Mavericks Game",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T03:46:54.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "Heavy, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://heavy.com/sports/nba/philadelphia-76ers/joel-embiid-pushes-back-nba-trade-rumors-mavericks/",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "6",
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-dd06a7bc5103a21c",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Joel Embiid issues a fiery response to Anthony Davis trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T04:06:40.000Z",
+      "sourceId": "outlet:larry-brown-sports",
+      "sourceLabel": "Larry Brown Sports",
+      "sourceUrl": "https://larrybrownsports.com/basketball/joel-embiid-response-anthony-davis-trade-rumors/782724",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e1c4154f910b191a",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "76ers’ Joel Embiid shuts down trade rumors with strong comment",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T04:36:28.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-joel-embiid-trade-rumors-strong-comment",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-fed98fad8ce72f01",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Joel Embiid responds to trade rumors — on and off the court",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T05:03:21.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/joel-embiid-responds-trade-rumors-050321920.html",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-8fb6e70268c12cc2",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Wizards Chances To Trade For Former MVP Embiid Gets Clearer Picture",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T05:06:42.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "Heavy, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://heavy.com/sports/nba/washington-wizards/trade-for-former-mvp-embiid-gets-clear/",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-18fcace3313fb89a",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "3 Knicks Players More Likely To Be Traded Than Josh Hart After Recent Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T06:37:41.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/new-york-knick/3-knicks-players-more-likely-to-be-traded-than-josh-hart-after-recent-report",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-f03af2545c3126c1",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Joel Embiid addresses 76ers trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T08:47:16.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/234910-joel-embiid-addresses-76ers-trade-rumors",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-d9c8a3da849c8571",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Aaron Gordon grew unhappy with Nuggets trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T09:40:05.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/234920-aaron-gordon-grew-unhappy-with-nuggets-trade-rumors",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-9f8dab2a57ef4232",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Celtics trade deadline primer: Don't expect an Anthony Davis deal, despite rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T10:33:38.000Z",
+      "sourceId": "outlet:the-athletic",
+      "sourceLabel": "The Athletic",
+      "sourceUrl": "https://www.nytimes.com/athletic/7870070/2026/12/18/celtics-nba-trade-deadline-anthony-davis/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-a81efd1d801119fe",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "“I’m Not Playing as Good”: Jalen Brunson Addresses Knicks’ Slump as Josh Hart Responds to Major Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-im-not-playing-as-good-jalen-brunson-addresses-new-york-knicks-slump-as-josh-hart-responds-to-major-trade-rumors/",
+      "playerIds": [
+        "3062679",
+        "3934672"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-16aa4b2482ebea1d",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "“He’s Going Through a Lot”: Jamal Murray, Nikola Jokic and More Reveal Emotional Aftermath of Aaron Gordon Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-18T11:40:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-denver-nuggets-he-s-going-through-a-lot-jamal-murray-nikola-jokic-and-more-reveal-emotional-aftermath-of-aaron-gordon-trade/",
+      "playerIds": [
+        "3064290",
+        "3112335",
+        "3936299"
+      ],
+      "teamIds": [],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-7efc5f83435446ed",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "$94M Nuggets Star Admits He Expected to Be Traded Instead of Aaron Gordon After Months of Struggles",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-18T11:55:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-ninety-four-million-nuggets-star-cameron-johnson-admits-he-expected-to-be-traded-instead-of-aaron-gordon-after-months-of-struggles/",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-d48edfc99f4074ae",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Joel Embiid Had Four Words for the 76ers Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T13:20:40.000Z",
+      "sourceId": "outlet:sportsnaut",
+      "sourceLabel": "Sportsnaut",
+      "sourceUrl": "https://sportsnaut.com/nba/philadelphia-76ers/joel-embiid-had-four-words-for-the-76ers-trade-rumors",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-d0a18171ce55c6e3",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Celtics Land Intriguing Anthony Davis Trade Update Amid Major 76ers Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T13:30:13.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-intriguing-anthony-davis-trade-76ers/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2",
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-93e7ad39cae23e49",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Boston Celtics Insider Pours Ice Water on Rumors of Big Trade, Including for Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T14:43:09.000Z",
+      "sourceId": "outlet:sportsnaut",
+      "sourceLabel": "Sportsnaut",
+      "sourceUrl": "https://sportsnaut.com/nba/boston-celtics-unlikely-to-make-big-trade-anthony-davis-rumors",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-678a3f354557519e",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Joel Embiid Shuts Down Trade Rumors Amid 76ers’ Reported Interest In Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T15:10:07.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/philadelphia-76ers/joel-embiid-shuts-down-trade-rumors-amid-76ers-reported-interest-in-anthony-davis",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-444038671069dee7",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "3 Joel Embiid trades that would make LeBron James giddy (plus 4 other 76ers trades)",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T15:34:27.000Z",
+      "sourceId": "reporter:bobby-marks-many",
+      "sourceLabel": "ClutchPoints, citing Bobby Marks. Many (ESPN)",
+      "reporterLabel": "Bobby Marks. Many, Bobby Marks",
+      "sourceUrl": "https://clutchpoints.com/nba/philadelphia-76ers/joel-embiid-trades-make-lebron-james-giddy-plus-other-76ers-trades",
+      "playerIds": [
+        "1966",
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-2195b11ee162c0aa",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Raptors Urged to Make Major Trade as Kawhi Leonard Now Expected to Miss Entire Season",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T16:01:41.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/toronto-raptors/raptors-kawhi-leonard-major-trade-expected/",
+      "playerIds": [
+        "6450"
+      ],
+      "teamIds": [
+        "28"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-341d5dcaeca4b263",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Aaron Gordon trade could give Nikola Jokic a new spark",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T16:03:01.000Z",
+      "sourceId": "reporter:brian-windhorst-the",
+      "sourceLabel": "TalkBasket, citing Brian Windhorst. The (ESPN)",
+      "reporterLabel": "Brian Windhorst. The, Brian Windhorst",
+      "sourceUrl": "https://www.talkbasket.net/234963-aaron-gordon-trade-could-give-nikola-jokic-a-new-spark",
+      "playerIds": [
+        "3064290",
+        "3112335"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-6a3a57c5a62ccbb4",
+      "clusterId": "mv-contract-3064290-20261218",
+      "summary": "Nuggets View Aaron Gordon Trade As Extension Of Peyton Watson Deal",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T16:04:13.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288895/Nuggets-View-Aaron-Gordon-Trade-As-Extension-Of-Peyton-Watson-Deal",
+      "playerIds": [
+        "3064290",
+        "4576087"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-91310a5bcdad51b2",
+      "clusterId": "mv-contract-3975-20261218",
+      "summary": "Stephen Curry’s Injury Status In Focus As Warriors Visit Shorthanded Raptors: Injury Report, X-Factors And Prediction",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T16:33:28.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba/golden-state-warriors/stephen-currys-injury-status-in-focus-as-warriors-visit-shorthanded-raptors-injury-report-x-factors-and-prediction",
+      "playerIds": [
+        "3975"
+      ],
+      "teamIds": [
+        "9",
+        "28"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -25179,6 +25742,53 @@
       "isOriginal": true
     },
     {
+      "id": "mv-nba-tx-c11d15616448d655~mv-contract-3064290-20261218",
+      "clusterId": "mv-contract-3064290-20261218",
+      "summary": "Acquired forward Zeke Nnaji, forward Aaron Gordon and draft consideration from Denver Nuggets in exchange for forward Rui Hachimura, forward Derrick Jones Jr. and guard Kris Dunn.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "2991139",
+        "3064290",
+        "3936099",
+        "4066648",
+        "4431690"
+      ],
+      "teamIds": [
+        "12"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-d2f7823aa7d1760e~mv-contract-3064290-20261218",
+      "clusterId": "mv-contract-3064290-20261218",
+      "summary": "Acquired G Kriss Dunn and Fs Rui Hachimura and Derrick Jones Jr. from the L.A. Clippers in exchange for Fs Aaron Gordon and Zeke Nnaji and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3064290",
+        "3936099",
+        "4066648",
+        "4431690"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-nba-tx-f528b60b36bb502b",
       "clusterId": "mv-tx-nba-tx-f528b60b36bb502b",
       "summary": "Acquired guard Kam Jones and draft consideration from Indiana Pacers.",
@@ -26130,7 +26740,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -26168,7 +26778,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -26177,7 +26787,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -26195,7 +26805,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -26213,7 +26823,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -26221,7 +26831,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -26241,7 +26851,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -26249,7 +26859,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -26271,7 +26881,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -26279,7 +26889,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -26288,7 +26898,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -26298,7 +26908,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -26317,7 +26927,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -26325,7 +26935,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -26350,7 +26960,9 @@
         "4432573",
         "3059318",
         "3064290",
-        "1966"
+        "1966",
+        "3112335",
+        "3936299"
       ],
       "outcome": "materialized",
       "resolvedAt": "2026-12-03T12:00:00.000Z",
@@ -26376,7 +26988,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -26384,7 +26996,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -26415,7 +27027,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-17T20:39:43.074Z"
+      "resolvedAt": "2026-12-18T16:33:47.022Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -26623,6 +27235,18 @@
       "resolvedAt": "2026-12-17T12:00:00.000Z",
       "transactionRef": "espn-tx-d2f7823aa7d1760e",
       "suppressTradeSpeculation": true
+    },
+    {
+      "clusterId": "mv-contract-3064290-20261218",
+      "playerIds": [
+        "3064290",
+        "4576087"
+      ],
+      "outcome": "did_not_materialize",
+      "resolvedAt": "2026-12-17T12:00:00.000Z",
+      "transactionRef": "espn-tx-d2f7823aa7d1760e",
+      "note": "Traded to the Clippers before a new deal with the Nuggets.",
+      "suppressTradeSpeculation": false
     },
     {
       "clusterId": "mv-tx-nba-tx-f528b60b36bb502b",

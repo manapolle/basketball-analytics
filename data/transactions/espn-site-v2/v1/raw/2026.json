@@ -2,7 +2,7 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-17T20:38:37.651Z",
+  "fetchedAt": "2026-12-18T16:32:42.322Z",
   "apiCount": 457,
   "rows": [
     {
@@ -1103,6 +1103,17 @@
         "displayName": "Toronto Raptors",
         "location": "Toronto",
         "name": "Raptors"
+      }
+    },
+    {
+      "date": "2026-10-01T07:00Z",
+      "description": "Waived G Jaelen House.",
+      "team": {
+        "id": "26",
+        "abbreviation": "UTAH",
+        "displayName": "Utah Jazz",
+        "location": "Utah",
+        "name": "Jazz"
       }
     },
     {
