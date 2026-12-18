@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-18",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-18T16:33:47.022Z",
+    "builtAt": "2026-12-18T20:36:45.076Z",
     "rosterPlayerCount": 511,
-    "headlinesScanned": 26894,
-    "latestHeadlineAt": "2026-12-18T16:33:28.000Z",
+    "headlinesScanned": 26998,
+    "latestHeadlineAt": "2026-12-18T20:27:42.000Z",
     "latestTransactionDate": "2026-12-17",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -296,6 +296,10 @@
     },
     "reporter:brian-windhorst-the": {
       "label": "Brian Windhorst. The (ESPN)",
+      "credibility": 18
+    },
+    "reporter:michael-grange": {
+      "label": "Michael Grange (Sportsnet)",
       "credibility": 18
     },
     "ledger:nba-player-movement": {
@@ -1660,6 +1664,9 @@
         "mv-444038671069dee7",
         "mv-2195b11ee162c0aa",
         "mv-341d5dcaeca4b263",
+        "mv-a43294d37b6ceeda",
+        "mv-fa47dc24b10fe7e9",
+        "mv-c0010aa9e0168172",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -1690,7 +1697,9 @@
         "3064290",
         "1966",
         "3112335",
-        "3936299"
+        "3936299",
+        "3908809",
+        "3917376"
       ],
       "linkedTeamIds": [
         "16",
@@ -4319,6 +4328,27 @@
       "linkedTeamIds": [
         "9",
         "28"
+      ]
+    },
+    {
+      "id": "mv-contract-4396993-20261218",
+      "headline": "Tyrese Haliburton: contract future",
+      "primaryClaimId": "mv-18e748ef6718bde1",
+      "claimIds": [
+        "mv-18e748ef6718bde1",
+        "mv-faa3720e9dfcda49",
+        "mv-14f768023e1a9adb",
+        "mv-9c808f7ac9d1a98d"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-18T20:02:09.000Z",
+      "lastMeaningfulAt": "2026-12-18T20:18:12.000Z",
+      "linkedPlayerIds": [
+        "4396993"
+      ],
+      "linkedTeamIds": [
+        "11"
       ]
     },
     {
@@ -24738,6 +24768,28 @@
       "isOriginal": false
     },
     {
+      "id": "mv-a43294d37b6ceeda",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T16:05:33.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/",
+      "playerIds": [
+        "3059318",
+        "3908809",
+        "4432158"
+      ],
+      "teamIds": [
+        "5"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-91310a5bcdad51b2",
       "clusterId": "mv-contract-3975-20261218",
       "summary": "Stephen Curry’s Injury Status In Focus As Warriors Visit Shorthanded Raptors: Injury Report, X-Factors And Prediction",
@@ -24756,6 +24808,128 @@
         "9",
         "28"
       ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-fa47dc24b10fe7e9",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA rumors: Raptors discussed Jaylen Brown trade with Celtics before pivoting to Kawhi Leonard",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T16:53:31.000Z",
+      "sourceId": "reporter:michael-grange",
+      "sourceLabel": "ClutchPoints, citing Michael Grange (Sportsnet)",
+      "reporterLabel": "Michael Grange",
+      "sourceUrl": "https://clutchpoints.com/nba/toronto-raptors/nba-rumors-raptors-discussed-jaylen-brown-trade-with-celtics-before-pivoting-to-kawhi-leonard",
+      "playerIds": [
+        "6450",
+        "3917376"
+      ],
+      "teamIds": [
+        "2",
+        "28"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c0010aa9e0168172",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA rumors: Celtics insider drops bomb on all that Anthony Davis trade speculation",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T17:19:43.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-rumors-celtics-insider-drops-bomb-on-all-that-anthony-davis-trade-speculation",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-18e748ef6718bde1",
+      "clusterId": "mv-contract-4396993-20261218",
+      "summary": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "original_report",
+      "publishedAt": "2026-12-18T20:02:09.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Shams Charania. (ESPN)",
+      "reporterLabel": "Shams Charania., Shams Charania",
+      "sourceUrl": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [
+        "11"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-faa3720e9dfcda49",
+      "clusterId": "mv-contract-4396993-20261218",
+      "summary": "Pacers' Tyrese Haliburton to reportedly miss 'extended period' with left hamstring strain",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T20:05:44.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/article/pacers-tyrese-haliburton-to-reportedly-miss-extended-period-with-left-hamstring-strain-200617969.html",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [
+        "11"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-14f768023e1a9adb",
+      "clusterId": "mv-contract-4396993-20261218",
+      "summary": "Tyrese Haliburton expected to miss ‘extended time’ as new hamstring injury update surfaces",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T20:06:29.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "ClutchPoints, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://clutchpoints.com/nba/indiana-pacers/pacers-news-tyrese-haliburton-expected-miss-extended-time-new-hamstring-injury-update",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-9c808f7ac9d1a98d",
+      "clusterId": "mv-contract-4396993-20261218",
+      "summary": "Tyrese Haliburton (Hamstring) Facing Another Extended Absence",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T20:18:12.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Hoops Rumors, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-hamstring-facing-another-extended-absence.html",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [],
       "isOriginal": false
     },
     {
@@ -26740,7 +26914,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -26778,7 +26952,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -26787,7 +26961,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -26805,7 +26979,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -26823,7 +26997,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -26831,7 +27005,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -26851,7 +27025,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -26859,7 +27033,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -26881,7 +27055,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -26889,7 +27063,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -26898,7 +27072,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -26908,7 +27082,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -26927,7 +27101,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -26935,7 +27109,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -26962,7 +27136,9 @@
         "3064290",
         "1966",
         "3112335",
-        "3936299"
+        "3936299",
+        "3908809",
+        "3917376"
       ],
       "outcome": "materialized",
       "resolvedAt": "2026-12-03T12:00:00.000Z",
@@ -26988,7 +27164,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -26996,7 +27172,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -27027,7 +27203,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T16:33:47.022Z"
+      "resolvedAt": "2026-12-18T20:36:45.076Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
