@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-18",
+    "snapshotDate": "2026-12-19",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-18T20:36:45.076Z",
+    "builtAt": "2026-12-19T15:40:22.769Z",
     "rosterPlayerCount": 511,
-    "headlinesScanned": 26998,
-    "latestHeadlineAt": "2026-12-18T20:27:42.000Z",
+    "headlinesScanned": 27262,
+    "latestHeadlineAt": "2026-12-19T15:31:01.000Z",
     "latestTransactionDate": "2026-12-17",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -44,7 +44,7 @@
     },
     "outlet:cbs-sports": {
       "label": "CBS Sports",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:larry-brown-sports": {
       "label": "Larry Brown Sports",
@@ -55,8 +55,8 @@
       "credibility": 30
     },
     "reporter:shams-charania": {
-      "label": "Shams Charania (ESPN)",
-      "credibility": 30
+      "label": "Shams Charania. (ESPN)",
+      "credibility": 18
     },
     "reporter:anthony-slater": {
       "label": "Anthony Slater (ESPN)",
@@ -104,7 +104,7 @@
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 12
+      "credibility": 16
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -607,12 +607,13 @@
         "mv-595659e5c96be45a",
         "mv-3fa306ae43f55f11",
         "mv-18fcace3313fb89a",
-        "mv-a81efd1d801119fe"
+        "mv-a81efd1d801119fe",
+        "mv-4cff35b7ddc0fa8a"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-09-26T13:03:20.000Z",
-      "lastMeaningfulAt": "2026-12-18T11:30:00.000Z",
+      "lastMeaningfulAt": "2026-12-19T15:01:17.000Z",
       "linkedPlayerIds": [
         "3062679",
         "3136195",
@@ -1282,7 +1283,7 @@
         "mv-890fd223d3abfea4"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-07T08:05:33.000Z",
       "lastMeaningfulAt": "2026-10-20T05:21:59.000Z",
       "linkedPlayerIds": [
@@ -1541,7 +1542,7 @@
     {
       "id": "mv-trade-4432816-20261013",
       "headline": "LaMelo Ball, Julius Randle and others: trade talk",
-      "primaryClaimId": "mv-7efc5f83435446ed",
+      "primaryClaimId": "mv-3a8fe093123182ea",
       "claimIds": [
         "mv-9d063012845160d0",
         "mv-bed5ef87d7e300f5",
@@ -1667,6 +1668,10 @@
         "mv-a43294d37b6ceeda",
         "mv-fa47dc24b10fe7e9",
         "mv-c0010aa9e0168172",
+        "mv-e0f135e93acd700f",
+        "mv-3a8fe093123182ea",
+        "mv-6f37c4a8f00579bd",
+        "mv-4276fc4a5e7e3fdc",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -2097,7 +2102,7 @@
         "mv-1b6214d53b23662f"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-20T04:56:29.000Z",
       "lastMeaningfulAt": "2026-10-20T04:56:29.000Z",
       "linkedPlayerIds": [
@@ -3576,6 +3581,8 @@
         "mv-7f80c7d14450f014",
         "mv-269654793273a255",
         "mv-5917a7ff7c316b85",
+        "mv-592d242c1bd72fe4",
+        "mv-1fb9f7e40e731fae",
         "mv-nba-tx-c11d15616448d655~mv-trade-3936099-20261125",
         "mv-espn-tx-d2f7823aa7d1760e~mv-trade-3936099-20261125"
       ],
@@ -3612,6 +3619,7 @@
         "5",
         "20",
         "4",
+        "18",
         "6"
       ],
       "deal": {
@@ -3668,7 +3676,7 @@
           }
         ]
       },
-      "resolutionNote": "Traded to the Clippers. Reports had named the Raptors, the Lakers, the Hawks, the Celtics, the Warriors, the Trail Blazers, the Wizards, the Cavaliers, the 76ers or the Bulls."
+      "resolutionNote": "Traded to the Clippers. Reports had named the Raptors, the Lakers, the Hawks, the Celtics, the Warriors, the Trail Blazers, the Wizards, the Cavaliers, the 76ers, the Bulls or the Knicks."
     },
     {
       "id": "mv-contract-4596528-20261127",
@@ -4255,12 +4263,13 @@
       "headline": "OG Anunoby: trade talk",
       "primaryClaimId": "mv-240faa0bf2b08879",
       "claimIds": [
-        "mv-240faa0bf2b08879"
+        "mv-240faa0bf2b08879",
+        "mv-23a56e40e0022016"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-17T13:07:55.000Z",
-      "lastMeaningfulAt": "2026-12-17T13:07:55.000Z",
+      "lastMeaningfulAt": "2026-12-19T14:09:52.000Z",
       "linkedPlayerIds": [
         "3934719"
       ],
@@ -4332,23 +4341,44 @@
     },
     {
       "id": "mv-contract-4396993-20261218",
-      "headline": "Tyrese Haliburton: contract future",
+      "headline": "Tyrese Haliburton: contract future with the Pacers",
       "primaryClaimId": "mv-18e748ef6718bde1",
       "claimIds": [
         "mv-18e748ef6718bde1",
         "mv-faa3720e9dfcda49",
         "mv-14f768023e1a9adb",
-        "mv-9c808f7ac9d1a98d"
+        "mv-9c808f7ac9d1a98d",
+        "mv-301585b7add20e51",
+        "mv-7a1f444423bb3d0f",
+        "mv-09d6362cd81f6f0a"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-18T20:02:09.000Z",
-      "lastMeaningfulAt": "2026-12-18T20:18:12.000Z",
+      "lastMeaningfulAt": "2026-12-18T22:22:19.000Z",
       "linkedPlayerIds": [
         "4396993"
       ],
       "linkedTeamIds": [
         "11"
+      ]
+    },
+    {
+      "id": "mv-trade-5254165-20261219",
+      "headline": "Keaton Wagler: trade talk",
+      "primaryClaimId": "mv-beef2e432990292e",
+      "claimIds": [
+        "mv-beef2e432990292e"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-19T01:07:26.000Z",
+      "lastMeaningfulAt": "2026-12-19T01:07:26.000Z",
+      "linkedPlayerIds": [
+        "5254165"
+      ],
+      "linkedTeamIds": [
+        "12"
       ]
     },
     {
@@ -24933,6 +24963,254 @@
       "isOriginal": false
     },
     {
+      "id": "mv-592d242c1bd72fe4",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Bulls Eyeing Final Jalen Smith Trade Decision Amid Lakers, Knicks Interest",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-18T20:47:57.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/chicago-bulls/final-jalen-smith-trade-decision-lakers-knicks-interest/",
+      "playerIds": [
+        "4397189"
+      ],
+      "teamIds": [
+        "4",
+        "13",
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-301585b7add20e51",
+      "clusterId": "mv-contract-4396993-20261218",
+      "summary": "Tyrese Haliburton Aggravates Left Hamstring, Out Extended Period",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T20:53:35.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "RealGM, citing Shams Charania. (ESPN)",
+      "reporterLabel": "Shams Charania., Shams Charania",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288944/Tyrese-Haliburton-Aggravates-Left-Hamstring-Out-Extended-Period",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-7a1f444423bb3d0f",
+      "clusterId": "mv-contract-4396993-20261218",
+      "summary": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-18T21:13:00.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [
+        "11"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-1fb9f7e40e731fae",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "76ers Get Major Joel Embiid Trade Update Amid Anthony Davis Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-18T22:05:30.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Heavy, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://heavy.com/sports/nba/philadelphia-76ers/76ers-joel-embiid-trade/",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-09d6362cd81f6f0a",
+      "clusterId": "mv-contract-4396993-20261218",
+      "summary": "Tyrese Haliburton out for ‘extended time’ for Pacers after aggravating hamstring strain",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-18T22:22:19.000Z",
+      "sourceId": "outlet:new-york-post",
+      "sourceLabel": "New York Post",
+      "sourceUrl": "https://nypost.com/2026/12/18/sports/pacers-tyrese-haliburton-out-for-extended-time-with-hamstring-injury/",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [
+        "11"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-beef2e432990292e",
+      "clusterId": "mv-trade-5254165-20261219",
+      "summary": "Clippers Notes: Trade, Gordon, Griffin, Wagler, Beal, More",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-19T01:07:26.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Hoops Rumors, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
+      "playerIds": [
+        "5254165"
+      ],
+      "teamIds": [
+        "12"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e0f135e93acd700f",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Naz Reid Makes Telling Statement Amid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-19T03:53:53.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/charlotte-hornets/naz-reid-makes-telling-statement-amid-trade-rumors/",
+      "playerIds": [
+        "4396971"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-3a8fe093123182ea",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Hornets’ Naz Reid ‘definitely’ wants to stay in Charlotte despite trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-19T05:57:21.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/charlotte-hornets/hornets-news-naz-reid-definitely-wants-stay-despite-trade-rumors",
+      "playerIds": [
+        "4396971"
+      ],
+      "teamIds": [
+        "30"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-6f37c4a8f00579bd",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "“The Franchise Will Be Dead”: Charles Barkley Warns Joel Embiid for Anthony Davis Trade Could Cost 76ers Executives Their Jobs",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-19T11:45:00.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "EssentiallySports, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://www.essentiallysports.com/nba-legends-basketball-news-the-franchise-will-be-dead-charles-barkley-warns-joel-embiid-for-anthony-davis-trade-could-cost-76ers-executives-their-jobs/",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-23a56e40e0022016",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "Knicks Trade Rumors: 3 Key Players Including OG Anunoby Available, Potential Targets, And A Failed Pursuit",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-19T14:09:52.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/new-york-knick/knicks-trade-rumors-3-key-players-including-og-anunoby-available-potential-targets-failed-pursuit",
+      "playerIds": [
+        "3934719"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-4276fc4a5e7e3fdc",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Lakers Get Naz Reid’s Unfiltered Response to Trade Rumors After Beating Timberwolves Again",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-19T14:35:01.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-naz-reid-unfiltered-trade-response/",
+      "playerIds": [
+        "4396971"
+      ],
+      "teamIds": [
+        "13",
+        "16"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-4cff35b7ddc0fa8a",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Knicks Open To Trading Anyone But Jalen Brunson, Karl-Anthony Towns",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-19T15:01:17.000Z",
+      "sourceId": "reporter:chris-haynes",
+      "sourceLabel": "RealGM, citing Chris Haynes (NBA on Prime)",
+      "reporterLabel": "Chris Haynes",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288948/Knicks-Open-To-Trading-Anyone-But-Jalen-Brunson-Karl-Anthony-Towns",
+      "playerIds": [
+        "3136195",
+        "3934672"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -26914,7 +27192,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -26952,7 +27230,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -26961,7 +27239,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -26979,7 +27257,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -26997,7 +27275,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -27005,7 +27283,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -27025,7 +27303,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -27033,7 +27311,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -27050,12 +27328,20 @@
       "suppressTradeSpeculation": false
     },
     {
+      "clusterId": "mv-contract-4683678-20261007",
+      "playerIds": [
+        "4683678"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
+    },
+    {
       "clusterId": "mv-contract-4432247-20261009",
       "playerIds": [
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -27063,7 +27349,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -27072,7 +27358,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -27082,7 +27368,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -27101,7 +27387,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -27109,7 +27395,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -27164,7 +27450,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -27172,7 +27458,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -27203,7 +27489,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-18T20:36:45.076Z"
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -27224,6 +27510,14 @@
       "resolvedAt": "2026-10-19T12:00:00.000Z",
       "transactionRef": "nba-tx-98939218256f7b52",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-contract-4397233-20261020",
+      "playerIds": [
+        "4397233"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-19T15:40:22.769Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -27378,7 +27672,7 @@
       "outcome": "partially_materialized",
       "resolvedAt": "2026-12-17T12:00:00.000Z",
       "transactionRef": "espn-tx-d2f7823aa7d1760e",
-      "note": "Traded to the Clippers. Reports had named the Raptors, the Lakers, the Hawks, the Celtics, the Warriors, the Trail Blazers, the Wizards, the Cavaliers, the 76ers or the Bulls.",
+      "note": "Traded to the Clippers. Reports had named the Raptors, the Lakers, the Hawks, the Celtics, the Warriors, the Trail Blazers, the Wizards, the Cavaliers, the 76ers, the Bulls or the Knicks.",
       "suppressTradeSpeculation": true
     },
     {
