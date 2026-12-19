@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-19",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-19T15:40:22.769Z",
+    "builtAt": "2026-12-19T19:55:52.747Z",
     "rosterPlayerCount": 511,
-    "headlinesScanned": 27262,
-    "latestHeadlineAt": "2026-12-19T15:31:01.000Z",
+    "headlinesScanned": 27355,
+    "latestHeadlineAt": "2026-12-19T19:43:01.000Z",
     "latestTransactionDate": "2026-12-17",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -104,7 +104,7 @@
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -884,12 +884,13 @@
         "mv-63efbdbee7849e4a",
         "mv-9e3e4f8ca77d75aa",
         "mv-dbeea69aaa257bbb",
-        "mv-895885ca9c11d219"
+        "mv-895885ca9c11d219",
+        "mv-f68fdd7df8f98113"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-16T22:15:58.000Z",
+      "lastMeaningfulAt": "2026-12-19T18:46:20.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1672,6 +1673,9 @@
         "mv-3a8fe093123182ea",
         "mv-6f37c4a8f00579bd",
         "mv-4276fc4a5e7e3fdc",
+        "mv-a9a14afd3f6868eb",
+        "mv-c70c32ef4e881f2b",
+        "mv-6b0d0e5694d62260",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -4379,6 +4383,26 @@
       ],
       "linkedTeamIds": [
         "12"
+      ]
+    },
+    {
+      "id": "mv-trade-4432823-20261219",
+      "headline": "Jaylin Williams and Nikola Topić: trade talk",
+      "primaryClaimId": "mv-f4051362cdfa4266",
+      "claimIds": [
+        "mv-f4051362cdfa4266"
+      ],
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-19T17:42:31.000Z",
+      "lastMeaningfulAt": "2026-12-19T17:42:31.000Z",
+      "linkedPlayerIds": [
+        "4432823",
+        "5159925"
+      ],
+      "linkedTeamIds": [
+        "3",
+        "25"
       ]
     },
     {
@@ -25211,6 +25235,109 @@
       "isOriginal": false
     },
     {
+      "id": "mv-a9a14afd3f6868eb",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "76ers Check In on NBA Champion Amid Joel Embiid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-19T16:15:42.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/philadelphia-76ers/76ers-brook-lopez-joel-embiid-trade/",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c70c32ef4e881f2b",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "The Kawhi Leonard Situation Is A Warning To Teams Interested In Acquiring Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-19T16:26:56.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba/washington-wizards/kawhi-leonard-situation-warning-to-teams-interested-acquiring-anthony-davis",
+      "playerIds": [
+        "6450",
+        "6583"
+      ],
+      "teamIds": [],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-6b0d0e5694d62260",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA rumors: Knicks pursued Trey Murphy III before Nets trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-19T16:45:52.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-rumors-knicks-pursued-trey-murphy-iii-nets-trade",
+      "playerIds": [
+        "4397688"
+      ],
+      "teamIds": [
+        "17",
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-f4051362cdfa4266",
+      "clusterId": "mv-trade-4432823-20261219",
+      "summary": "NBA rumors: Thunder, Pelicans have discussed Herb Jones trade involving Jaylin Williams, Nikola Topic",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-19T17:42:31.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-thunder-pelicans-discussed-herb-jones-trade-involving-jaylin-williams-nikola-topic",
+      "playerIds": [
+        "4432823",
+        "5159925"
+      ],
+      "teamIds": [
+        "3",
+        "25"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-f68fdd7df8f98113",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "New NY Knicks Report Points to Big Trade in Next Few Weeks: Looking at 8 Potential Targets, Including Tyler Herro",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-19T18:46:20.000Z",
+      "sourceId": "outlet:sportsnaut",
+      "sourceLabel": "Sportsnaut",
+      "sourceUrl": "https://sportsnaut.com/nba/new-york-knicks-big-trade-potential-powell-herro-bridges-ingram",
+      "playerIds": [
+        "4395725"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -27192,7 +27319,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -27230,7 +27357,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -27239,7 +27366,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -27257,7 +27384,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -27275,7 +27402,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -27283,7 +27410,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -27303,7 +27430,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -27311,7 +27438,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -27333,7 +27460,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -27341,7 +27468,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -27349,7 +27476,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -27358,7 +27485,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -27368,7 +27495,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -27387,7 +27514,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -27395,7 +27522,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -27450,7 +27577,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -27458,7 +27585,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -27489,7 +27616,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -27517,7 +27644,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-19T15:40:22.769Z"
+      "resolvedAt": "2026-12-19T19:55:52.747Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
