@@ -2,7 +2,7 @@
   "meta": {
     "methodologyVersion": "p18c2-1.0",
     "snapshotDate": "2026-12-20",
-    "retrievedAt": "2026-12-20T16:01:00.937Z",
+    "retrievedAt": "2026-12-20T20:14:35.887Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "1c7219dd0de4dd03c21f1f9970ccbc9101d4080cea6b58cc51f083d768cfe830",
+    "sourceHash": "215de0683c1aa5561214fcd720e81fe0e0bc770b9aa73e9102a263301883835a",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -12535,6 +12535,29 @@
             "href": "/players/1642927"
           },
           {
+            "playerId": "1642615",
+            "playerName": "Tyreke Key",
+            "age": null,
+            "contractId": "cy-1642615-2026",
+            "contractType": "UNKNOWN",
+            "years": [
+              {
+                "contractId": "cy-1642615-2026",
+                "playerId": "1642615",
+                "franchiseId": "28",
+                "season": "2026-27",
+                "salary": null,
+                "capHit": null,
+                "guaranteedAmount": null,
+                "guaranteeStatus": "UNKNOWN",
+                "optionType": "UNKNOWN",
+                "source": "espn-roster-no-salary"
+              }
+            ],
+            "guaranteedTotal": null,
+            "href": "/players/1642615"
+          },
+          {
             "playerId": "1641869",
             "playerName": "Malachi Smith",
             "age": null,
@@ -12567,7 +12590,7 @@
         ],
         "playerSalaryCommitments": 202555202,
         "playersWithSalary": 15,
-        "playersWithoutSalary": 2
+        "playersWithoutSalary": 3
       },
       "draftAssets": {
         "franchiseId": "28",

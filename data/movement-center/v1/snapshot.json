@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-20",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-20T15:52:56.761Z",
+    "builtAt": "2026-12-20T20:10:22.345Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 27583,
-    "latestHeadlineAt": "2026-12-20T15:40:59.000Z",
+    "headlinesScanned": 27674,
+    "latestHeadlineAt": "2026-12-20T20:09:56.000Z",
     "latestTransactionDate": "2026-12-19",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -1684,6 +1684,7 @@
         "mv-76bf56bda1b043af",
         "mv-43bf5a32be5fdf8f",
         "mv-7bcd46c437d92ddb",
+        "mv-f2c557ec43c77bc0",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -3545,7 +3546,7 @@
     {
       "id": "mv-trade-3936099-20261125",
       "headline": "Derrick Jones Jr., Peyton Watson and others: trade talk",
-      "primaryClaimId": "mv-5917a7ff7c316b85",
+      "primaryClaimId": "mv-411d574d5858fb51",
       "claimIds": [
         "mv-a6e67a08166156c6",
         "mv-6ba7880afa38c757",
@@ -3596,6 +3597,11 @@
         "mv-5917a7ff7c316b85",
         "mv-592d242c1bd72fe4",
         "mv-1fb9f7e40e731fae",
+        "mv-373edf4d479f815d",
+        "mv-7cc88fd58069f3c6",
+        "mv-c243fc828ec8c1f9",
+        "mv-4b12273a20ab93cb",
+        "mv-411d574d5858fb51",
         "mv-nba-tx-c11d15616448d655~mv-trade-3936099-20261125",
         "mv-espn-tx-d2f7823aa7d1760e~mv-trade-3936099-20261125"
       ],
@@ -3617,7 +3623,8 @@
         "3936299",
         "3064290",
         "4066648",
-        "1966"
+        "1966",
+        "6450"
       ],
       "linkedTeamIds": [
         "7",
@@ -4437,6 +4444,24 @@
         "9",
         "20",
         "7"
+      ]
+    },
+    {
+      "id": "mv-trade-4709138-20261220",
+      "headline": "Brandin Podziemski: trade talk",
+      "primaryClaimId": "mv-ccbaea517384f4c1",
+      "claimIds": [
+        "mv-ccbaea517384f4c1"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-20T18:23:54.000Z",
+      "lastMeaningfulAt": "2026-12-20T18:23:54.000Z",
+      "linkedPlayerIds": [
+        "4709138"
+      ],
+      "linkedTeamIds": [
+        "9"
       ]
     },
     {
@@ -25580,6 +25605,147 @@
       "isOriginal": false
     },
     {
+      "id": "mv-f2c557ec43c77bc0",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA rumors: Celtics’ Anthony Davis trade interest comes with summer twist",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-20T15:55:22.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-celtics-anthony-davis-trade-interest-comes-with-summer-twist",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-373edf4d479f815d",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Bulls Respond to Jalen Smith Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-20T16:29:51.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/chicago-bulls/bulls-statement-jalen-smith-trade-rumors/",
+      "playerIds": [
+        "4397189"
+      ],
+      "teamIds": [
+        "4"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-7cc88fd58069f3c6",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "NBA rumors: Kawhi Leonard injury disaster nukes Raptors’ frontrunner status for Anthony Davis trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-20T16:35:31.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-kawhi-leonard-injury-disaster-nukes-raptors-frontrunner-status-for-anthony-davis-trade",
+      "playerIds": [
+        "6450",
+        "6583"
+      ],
+      "teamIds": [
+        "28"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c243fc828ec8c1f9",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "NBA rumors: Hawks fans will perk up at Anthony Davis trade nugget that puts them in same breath as Warriors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-20T17:01:34.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-hawks-fans-will-perk-up-anthony-davis-trade-nugget-same-breath-warriors",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "1",
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-4b12273a20ab93cb",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Warriors Linked to Another All-Star Center Amid Anthony Davis Trade Buzz",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-20T17:30:17.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/warriors-karl-anthony-towns-offseason-interest/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-ccbaea517384f4c1",
+      "clusterId": "mv-trade-4709138-20261220",
+      "summary": "“Put His Life on the Line”: Brandin Podziemski’s Father Sends Strong Message to Steve Kerr & Co Amid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-20T18:23:54.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-put-his-life-on-the-line-brandin-podziemskis-father-sends-strong-message-to-steve-kerr-co-amid-trade-rumors/",
+      "playerIds": [
+        "4709138"
+      ],
+      "teamIds": [],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-411d574d5858fb51",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "“He Didn’t Practice Today”: 76ers HC Gives Joel Embiid Health Update Amid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-20T19:24:13.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-draft-he-didnt-practice-today-seventy-sixers-hc-gives-joel-embiid-health-update-amid-trade-rumors/",
+      "playerIds": [
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -27561,7 +27727,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -27599,7 +27765,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -27608,7 +27774,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -27626,7 +27792,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -27644,7 +27810,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -27652,7 +27818,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -27672,7 +27838,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -27680,7 +27846,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -27702,7 +27868,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -27710,7 +27876,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -27718,7 +27884,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -27727,7 +27893,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -27737,7 +27903,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -27756,7 +27922,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -27764,7 +27930,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -27819,7 +27985,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -27827,7 +27993,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -27858,7 +28024,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -27886,7 +28052,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-20T15:52:56.761Z"
+      "resolvedAt": "2026-12-20T20:10:22.345Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -28036,7 +28202,8 @@
         "3936299",
         "3064290",
         "4066648",
-        "1966"
+        "1966",
+        "6450"
       ],
       "outcome": "partially_materialized",
       "resolvedAt": "2026-12-17T12:00:00.000Z",
