@@ -2,9 +2,20 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-19T19:54:48.322Z",
-  "apiCount": 457,
+  "fetchedAt": "2026-12-20T15:51:51.142Z",
+  "apiCount": 458,
   "rows": [
+    {
+      "date": "2026-12-19T08:00Z",
+      "description": "Signed G Blake Wesley.",
+      "team": {
+        "id": "11",
+        "abbreviation": "IND",
+        "displayName": "Indiana Pacers",
+        "location": "Indiana",
+        "name": "Pacers"
+      }
+    },
     {
       "date": "2026-12-17T08:00Z",
       "description": "Acquired G Kriss Dunn and Fs Rui Hachimura and Derrick Jones Jr. from the L.A. Clippers in exchange for Fs Aaron Gordon and Zeke Nnaji and draft consideration.",

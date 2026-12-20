@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-19",
-    "retrievedAt": "2026-12-19T19:59:57.052Z",
+    "snapshotDate": "2026-12-20",
+    "retrievedAt": "2026-12-20T16:01:00.937Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "215de0683c1aa5561214fcd720e81fe0e0bc770b9aa73e9102a263301883835a",
+    "sourceHash": "1c7219dd0de4dd03c21f1f9970ccbc9101d4080cea6b58cc51f083d768cfe830",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -1773,29 +1773,6 @@
             "href": "/players/1641809"
           },
           {
-            "playerId": "1631115",
-            "playerName": "Orlando Robinson",
-            "age": null,
-            "contractId": "cy-1631115-2026",
-            "contractType": "UNKNOWN",
-            "years": [
-              {
-                "contractId": "cy-1631115-2026",
-                "playerId": "1631115",
-                "franchiseId": "4",
-                "season": "2026-27",
-                "salary": 1366314,
-                "capHit": 1366314,
-                "guaranteedAmount": null,
-                "guaranteeStatus": "UNKNOWN",
-                "optionType": "UNKNOWN",
-                "source": "salary-index-carry-forward"
-              }
-            ],
-            "guaranteedTotal": null,
-            "href": "/players/1631115"
-          },
-          {
             "playerId": "1643591",
             "playerName": "Tobe Awaka",
             "age": null,
@@ -1845,12 +1822,12 @@
         "futureCommitments": [
           {
             "season": "2026-27",
-            "totalSalaryDollars": 174452523,
-            "playersUnderContract": 17
+            "totalSalaryDollars": 173086209,
+            "playersUnderContract": 16
           }
         ],
-        "playerSalaryCommitments": 174452523,
-        "playersWithSalary": 17,
+        "playerSalaryCommitments": 173086209,
+        "playersWithSalary": 16,
         "playersWithoutSalary": 2
       },
       "draftAssets": {
@@ -13560,7 +13537,7 @@
     "salaryNullAsZero": 0,
     "teamsWithPayroll": 30,
     "teamsWithContracts": 30,
-    "playersWithSalary": 478,
+    "playersWithSalary": 477,
     "unmatchedSalaryNames": 19,
     "draftAssetsStructured": 0
   }
