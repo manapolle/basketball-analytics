@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-21",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-21T20:01:24.658Z",
+    "builtAt": "2026-12-21T23:06:58.887Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 28039,
-    "latestHeadlineAt": "2026-12-21T19:57:01.000Z",
+    "headlinesScanned": 28116,
+    "latestHeadlineAt": "2026-12-21T23:01:59.000Z",
     "latestTransactionDate": "2026-12-20",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -3615,6 +3615,7 @@
         "mv-1d842a945e581400",
         "mv-0b9832d1cb378c44",
         "mv-5fc696ce75cab589",
+        "mv-1dab4f69022b7380",
         "mv-nba-tx-c11d15616448d655~mv-trade-3936099-20261125",
         "mv-espn-tx-d2f7823aa7d1760e~mv-trade-3936099-20261125"
       ],
@@ -3638,7 +3639,8 @@
         "4066648",
         "1966",
         "6450",
-        "2595516"
+        "2595516",
+        "4396971"
       ],
       "linkedTeamIds": [
         "7",
@@ -3655,7 +3657,8 @@
         "4",
         "18",
         "8",
-        "6"
+        "6",
+        "30"
       ],
       "deal": {
         "date": "2026-12-16",
@@ -26156,6 +26159,25 @@
       "isOriginal": false
     },
     {
+      "id": "mv-1dab4f69022b7380",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "NBA trade rumors 2026-27: Latest on market for Anthony Davis, Naz Reid wants to stay in Charlotte",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-21T21:18:29.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html",
+      "playerIds": [
+        "6583",
+        "4396971"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -28137,7 +28159,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -28175,7 +28197,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -28184,7 +28206,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -28202,7 +28224,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -28220,7 +28242,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -28228,7 +28250,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -28248,7 +28270,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -28256,7 +28278,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -28278,7 +28300,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -28286,7 +28308,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -28294,7 +28316,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -28302,7 +28324,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -28311,7 +28333,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -28321,7 +28343,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -28340,7 +28362,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -28348,7 +28370,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -28403,7 +28425,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -28411,7 +28433,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -28442,7 +28464,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -28470,7 +28492,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -28478,7 +28500,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T20:01:24.658Z"
+      "resolvedAt": "2026-12-21T23:06:58.887Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -28630,7 +28652,8 @@
         "4066648",
         "1966",
         "6450",
-        "2595516"
+        "2595516",
+        "4396971"
       ],
       "outcome": "partially_materialized",
       "resolvedAt": "2026-12-17T12:00:00.000Z",
