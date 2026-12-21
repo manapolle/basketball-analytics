@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-20",
-    "retrievedAt": "2026-12-20T20:14:35.887Z",
+    "snapshotDate": "2026-12-21",
+    "retrievedAt": "2026-12-21T20:11:45.824Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -283,29 +283,6 @@
           "href": "/players/1630543"
         },
         {
-          "playerId": "1631104",
-          "playerName": "Blake Wesley",
-          "age": null,
-          "contractId": "cy-1631104-2026",
-          "contractType": "UNKNOWN",
-          "years": [
-            {
-              "contractId": "cy-1631104-2026",
-              "playerId": "1631104",
-              "franchiseId": "12",
-              "season": "2026-27",
-              "salary": 5643732,
-              "capHit": 5643732,
-              "guaranteedAmount": null,
-              "guaranteeStatus": "UNKNOWN",
-              "optionType": "UNKNOWN",
-              "source": "salary-index-carry-forward"
-            }
-          ],
-          "guaranteedTotal": null,
-          "href": "/players/1631104"
-        },
-        {
           "playerId": "1641757",
           "playerName": "Jordan Miller",
           "age": null,
@@ -470,12 +447,12 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 214658346,
-          "playersUnderContract": 17
+          "totalSalaryDollars": 209014614,
+          "playersUnderContract": 16
         }
       ],
-      "playerSalaryCommitments": 214658346,
-      "playersWithSalary": 17,
+      "playerSalaryCommitments": 209014614,
+      "playersWithSalary": 16,
       "playersWithoutSalary": 1
     },
     "draftAssets": {

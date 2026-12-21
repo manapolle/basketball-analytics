@@ -2,9 +2,20 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-20T20:09:20.877Z",
-  "apiCount": 458,
+  "fetchedAt": "2026-12-21T20:00:17.616Z",
+  "apiCount": 459,
   "rows": [
+    {
+      "date": "2026-12-20T08:00Z",
+      "description": "Signed G Blake Wesley to a rest-of-season contract.",
+      "team": {
+        "id": "11",
+        "abbreviation": "IND",
+        "displayName": "Indiana Pacers",
+        "location": "Indiana",
+        "name": "Pacers"
+      }
+    },
     {
       "date": "2026-12-19T08:00Z",
       "description": "Signed G Blake Wesley.",
