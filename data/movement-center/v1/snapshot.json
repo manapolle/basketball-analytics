@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-22",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-22T17:45:18.923Z",
+    "builtAt": "2026-12-22T21:33:45.538Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 28459,
-    "latestHeadlineAt": "2026-12-22T17:43:58.000Z",
+    "headlinesScanned": 28562,
+    "latestHeadlineAt": "2026-12-22T21:30:12.000Z",
     "latestTransactionDate": "2026-12-20",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -584,7 +584,7 @@
     {
       "id": "mv-trade-3062679-20260926",
       "headline": "Josh Hart, Karl-Anthony Towns and others: trade talk",
-      "primaryClaimId": "mv-98eda3be61a2f17e",
+      "primaryClaimId": "mv-6d93b496c47f3d5c",
       "claimIds": [
         "mv-ab48d038f12b4a20",
         "mv-268aa6f823567f77",
@@ -618,12 +618,17 @@
         "mv-718a3a7f91a4f9f8",
         "mv-ed99bc4fec78227b",
         "mv-98eda3be61a2f17e",
-        "mv-78e5cacd969b9854"
+        "mv-78e5cacd969b9854",
+        "mv-24172a340f4da873",
+        "mv-55f7cc1e36d580cf",
+        "mv-fb60f94484086e75",
+        "mv-d5beff3855a459c4",
+        "mv-6d93b496c47f3d5c"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-09-26T13:03:20.000Z",
-      "lastMeaningfulAt": "2026-12-22T16:21:27.000Z",
+      "lastMeaningfulAt": "2026-12-22T19:32:48.000Z",
       "linkedPlayerIds": [
         "3062679",
         "3136195",
@@ -904,12 +909,15 @@
         "mv-5ae145239b05e730",
         "mv-65b7684726c176d6",
         "mv-07504c490a241f2b",
-        "mv-d8967ee3b4bd8835"
+        "mv-d8967ee3b4bd8835",
+        "mv-c12d7b5f2d5b8c8d",
+        "mv-157d47e6e779508c",
+        "mv-7c8514db62b3ee87"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-22T16:48:04.000Z",
+      "lastMeaningfulAt": "2026-12-22T19:45:58.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1702,6 +1710,7 @@
         "mv-43bf5a32be5fdf8f",
         "mv-7bcd46c437d92ddb",
         "mv-f2c557ec43c77bc0",
+        "mv-28ad63d2c098b92a",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -2242,7 +2251,7 @@
         "mv-9c4f550ec534151f"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-23T17:58:10.000Z",
       "lastMeaningfulAt": "2026-10-23T17:58:10.000Z",
       "linkedPlayerIds": [
@@ -3243,12 +3252,13 @@
         "mv-508e0a30fe6ef124",
         "mv-a84af5664b555cfa",
         "mv-aff028fe36d2f9e8",
-        "mv-b04d3510ece4a01d"
+        "mv-b04d3510ece4a01d",
+        "mv-9d2b44821c343094"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-12-08T14:57:30.000Z",
+      "lastMeaningfulAt": "2026-12-22T18:43:21.000Z",
       "linkedPlayerIds": [
         "3064440",
         "3155942",
@@ -3258,7 +3268,9 @@
       "linkedTeamIds": [
         "14",
         "4",
-        "23"
+        "23",
+        "7",
+        "9"
       ]
     },
     {
@@ -3564,7 +3576,7 @@
     {
       "id": "mv-trade-3936099-20261125",
       "headline": "Derrick Jones Jr., Peyton Watson and others: trade talk",
-      "primaryClaimId": "mv-90920d33ce562d6d",
+      "primaryClaimId": "mv-e85a66c96d010dbc",
       "claimIds": [
         "mv-a6e67a08166156c6",
         "mv-6ba7880afa38c757",
@@ -3635,6 +3647,8 @@
         "mv-90920d33ce562d6d",
         "mv-e0b7eca2486f296b",
         "mv-ba81fe41b0dded2d",
+        "mv-7e03bfd0be30582a",
+        "mv-e85a66c96d010dbc",
         "mv-nba-tx-c11d15616448d655~mv-trade-3936099-20261125",
         "mv-espn-tx-d2f7823aa7d1760e~mv-trade-3936099-20261125"
       ],
@@ -26546,6 +26560,253 @@
       "isOriginal": false
     },
     {
+      "id": "mv-24172a340f4da873",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Brian Windhorst Gives Knicks Trade Update After Josh Hart Warns Teammates of Impending Moves",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-22T18:09:32.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Basketball News, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-brian-windhorst-gives-new-york-knicks-trade-update-after-josh-hart-warns-teammates-of-impending-moves/",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-55f7cc1e36d580cf",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T18:14:38.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-fb60f94484086e75",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Knicks’ Behind-the-Scenes Trade Activity Revealed After Josh Hart’s Warning",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-22T18:17:52.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Heavy, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://heavy.com/sports/nba/new-york-knicks/knicks-trade-activity-josh-hart-warning/",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-d5beff3855a459c4",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart: If Knicks don't turn things around, 'trades will be made, trades will happen'",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T18:30:15.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/josh-hart-knicks-dont-turn-183015563.html",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-9d2b44821c343094",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Warriors, Nuggets among 5 teams linked to trade for Kings' Zach LaVine",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T18:43:21.000Z",
+      "sourceId": "outlet:sporting-news",
+      "sourceLabel": "Sporting News",
+      "sourceUrl": "https://www.sportingnews.com/us/nba/golden-state-warriors/news/warriors-nuggets-5-teams-linked-trade-kings-zach-lavine/8675ba1212cf71a33213093a%3E",
+      "playerIds": [
+        "3064440"
+      ],
+      "teamIds": [
+        "7",
+        "9",
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c12d7b5f2d5b8c8d",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Insider Reveals Raptors’ Interest in Tyler Herro",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T18:50:39.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/toronto-raptors/raptors-tyler-herro-trade-rumors/",
+      "playerIds": [
+        "4395725"
+      ],
+      "teamIds": [
+        "28"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-157d47e6e779508c",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Mavericks’ Star Kyrie Irving Reportedly Linked to an Improbable Trade Destination",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-22T19:22:16.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/dallas-mavericks/mavericks-star-kyrie-irving-reportedly-linked-improbable-trade-destination/",
+      "playerIds": [
+        "6442"
+      ],
+      "teamIds": [
+        "6"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-6d93b496c47f3d5c",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart warns teammates that 'trades are going to happen' if Knicks can't rebound after tough start",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T19:32:48.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/article/josh-hart-warns-teammates-that-trades-are-going-to-happen-if-knicks-cant-rebound-after-tough-start-193248619.html",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-7c8514db62b3ee87",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Lakers’ Projected Trade Package for Brook Lopez Emerges Amid New Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-22T19:45:58.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-brook-lopez-trade-package/",
+      "playerIds": [
+        "3448"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-7e03bfd0be30582a",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Aaron Gordon on trade to Clippers: 'This is something that you take personally'",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T20:39:37.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/aaron-gordon-trade-clippers-something-203937326.html",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "12"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-e85a66c96d010dbc",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Aaron Gordon took trade to Clippers personally: 'I will be looking to kill Denver every time'",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T20:42:00.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/breaking-news/article/aaron-gordon-took-trade-to-clippers-personally-i-will-be-looking-to-kill-denver-every-time-204200953.html",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "12"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-28ad63d2c098b92a",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Celtics Emerge as Top Trade Destination for Zion Williamson Amid New Pelicans Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-22T20:50:43.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-zion-williamson-trade-destination/",
+      "playerIds": [
+        "4395628"
+      ],
+      "teamIds": [
+        "2",
+        "3"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -28527,7 +28788,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -28565,7 +28826,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -28574,7 +28835,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -28592,7 +28853,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -28610,7 +28871,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -28618,7 +28879,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -28638,7 +28899,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -28646,7 +28907,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -28668,7 +28929,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -28676,7 +28937,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -28684,7 +28945,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -28692,7 +28953,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -28701,7 +28962,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -28711,7 +28972,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -28730,7 +28991,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -28738,7 +28999,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -28793,7 +29054,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -28801,7 +29062,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -28832,7 +29093,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -28860,7 +29121,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -28868,7 +29129,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T17:45:18.923Z"
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -28879,6 +29140,14 @@
       "resolvedAt": "2026-10-23T12:00:00.000Z",
       "transactionRef": "nba-tx-9a9400588d2c1610",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-trade-4395628-20261023",
+      "playerIds": [
+        "4395628"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-22T21:33:45.538Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",

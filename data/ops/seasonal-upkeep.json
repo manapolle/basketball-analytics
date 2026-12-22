@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:43:58.158Z",
+  "generatedAt": "2026-12-22T21:32:16.844Z",
   "season": "2026-27",
   "phase": "regular",
   "tipDate": "2026-10-20",
@@ -12,7 +12,7 @@
     {
       "id": "season-tables-stale-gp",
       "severity": "warn",
-      "detail": "2026-27 cached player GP max 21 trails ESPN standings max 30; refresh NBA season totals on the home runner. The snapshot generatedAt alone is not a freshness check."
+      "detail": "2026-27 cached player GP max 21 trails ESPN standings max 31; refresh NBA season totals on the home runner. The snapshot generatedAt alone is not a freshness check."
     }
   ]
 }
