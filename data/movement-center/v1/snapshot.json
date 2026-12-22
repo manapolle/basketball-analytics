@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-21",
+    "snapshotDate": "2026-12-22",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-21T23:06:58.887Z",
+    "builtAt": "2026-12-22T17:45:18.923Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 28116,
-    "latestHeadlineAt": "2026-12-21T23:01:59.000Z",
+    "headlinesScanned": 28459,
+    "latestHeadlineAt": "2026-12-22T17:43:58.000Z",
     "latestTransactionDate": "2026-12-20",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -44,7 +44,7 @@
     },
     "outlet:cbs-sports": {
       "label": "CBS Sports",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:larry-brown-sports": {
       "label": "Larry Brown Sports",
@@ -84,7 +84,7 @@
     },
     "outlet:yahoo-sports": {
       "label": "Yahoo Sports",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:espn": {
       "label": "ESPN",
@@ -168,7 +168,7 @@
     },
     "outlet:hoops-rumors": {
       "label": "Hoops Rumors",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:essentiallysports": {
       "label": "EssentiallySports",
@@ -301,6 +301,10 @@
     "reporter:michael-grange": {
       "label": "Michael Grange (Sportsnet)",
       "credibility": 18
+    },
+    "reporter:stefan-bondy": {
+      "label": "Stefan Bondy (New York Post)",
+      "credibility": 22
     },
     "ledger:nba-player-movement": {
       "label": "Player movement log",
@@ -580,7 +584,7 @@
     {
       "id": "mv-trade-3062679-20260926",
       "headline": "Josh Hart, Karl-Anthony Towns and others: trade talk",
-      "primaryClaimId": "mv-a81efd1d801119fe",
+      "primaryClaimId": "mv-98eda3be61a2f17e",
       "claimIds": [
         "mv-ab48d038f12b4a20",
         "mv-268aa6f823567f77",
@@ -608,12 +612,18 @@
         "mv-3fa306ae43f55f11",
         "mv-18fcace3313fb89a",
         "mv-a81efd1d801119fe",
-        "mv-4cff35b7ddc0fa8a"
+        "mv-4cff35b7ddc0fa8a",
+        "mv-d6de0577929c1a18",
+        "mv-4dd3f90065f3d0aa",
+        "mv-718a3a7f91a4f9f8",
+        "mv-ed99bc4fec78227b",
+        "mv-98eda3be61a2f17e",
+        "mv-78e5cacd969b9854"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-09-26T13:03:20.000Z",
-      "lastMeaningfulAt": "2026-12-19T15:01:17.000Z",
+      "lastMeaningfulAt": "2026-12-22T16:21:27.000Z",
       "linkedPlayerIds": [
         "3062679",
         "3136195",
@@ -626,7 +636,8 @@
         "18",
         "9",
         "13",
-        "15"
+        "15",
+        "5"
       ]
     },
     {
@@ -891,12 +902,14 @@
         "mv-0254e8460c05bf3a",
         "mv-f0e88a024f34f45a",
         "mv-5ae145239b05e730",
-        "mv-65b7684726c176d6"
+        "mv-65b7684726c176d6",
+        "mv-07504c490a241f2b",
+        "mv-d8967ee3b4bd8835"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-21T17:09:38.000Z",
+      "lastMeaningfulAt": "2026-12-22T16:48:04.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -3277,12 +3290,13 @@
       "headline": "Cade Cunningham: trade talk",
       "primaryClaimId": "mv-c2647ce29e21a11c",
       "claimIds": [
-        "mv-c2647ce29e21a11c"
+        "mv-c2647ce29e21a11c",
+        "mv-fd47e0da9ac9e012"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-18T18:32:32.000Z",
-      "lastMeaningfulAt": "2026-11-18T18:32:32.000Z",
+      "lastMeaningfulAt": "2026-12-22T17:27:23.000Z",
       "linkedPlayerIds": [
         "4432166"
       ],
@@ -3550,7 +3564,7 @@
     {
       "id": "mv-trade-3936099-20261125",
       "headline": "Derrick Jones Jr., Peyton Watson and others: trade talk",
-      "primaryClaimId": "mv-411d574d5858fb51",
+      "primaryClaimId": "mv-90920d33ce562d6d",
       "claimIds": [
         "mv-a6e67a08166156c6",
         "mv-6ba7880afa38c757",
@@ -3616,6 +3630,11 @@
         "mv-0b9832d1cb378c44",
         "mv-5fc696ce75cab589",
         "mv-1dab4f69022b7380",
+        "mv-99edeba54c895a81",
+        "mv-23ef150aa3f40f1a",
+        "mv-90920d33ce562d6d",
+        "mv-e0b7eca2486f296b",
+        "mv-ba81fe41b0dded2d",
         "mv-nba-tx-c11d15616448d655~mv-trade-3936099-20261125",
         "mv-espn-tx-d2f7823aa7d1760e~mv-trade-3936099-20261125"
       ],
@@ -3640,7 +3659,8 @@
         "1966",
         "6450",
         "2595516",
-        "4396971"
+        "4396971",
+        "4278067"
       ],
       "linkedTeamIds": [
         "7",
@@ -3657,8 +3677,8 @@
         "4",
         "18",
         "8",
-        "6",
-        "30"
+        "30",
+        "6"
       ],
       "deal": {
         "date": "2026-12-16",
@@ -3714,7 +3734,7 @@
           }
         ]
       },
-      "resolutionNote": "Traded to the Clippers. Reports had named the Raptors, the Lakers, the Hawks, the Celtics, the Warriors, the Trail Blazers, the Wizards, the Cavaliers, the 76ers, the Bulls, the Knicks or the Pistons."
+      "resolutionNote": "Traded to the Clippers. Reports had named the Raptors, the Lakers, the Hawks, the Celtics, the Warriors, the Trail Blazers, the Wizards, the Cavaliers, the 76ers, the Bulls, the Knicks, the Pistons or the Hornets."
     },
     {
       "id": "mv-contract-4596528-20261127",
@@ -4299,16 +4319,17 @@
     {
       "id": "mv-trade-3934719-20261217",
       "headline": "OG Anunoby: trade talk",
-      "primaryClaimId": "mv-240faa0bf2b08879",
+      "primaryClaimId": "mv-e375c5019180fdd5",
       "claimIds": [
         "mv-240faa0bf2b08879",
         "mv-23a56e40e0022016",
-        "mv-8dd3479168916c1a"
+        "mv-8dd3479168916c1a",
+        "mv-e375c5019180fdd5"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-17T13:07:55.000Z",
-      "lastMeaningfulAt": "2026-12-19T21:03:26.000Z",
+      "lastMeaningfulAt": "2026-12-22T12:05:00.000Z",
       "linkedPlayerIds": [
         "3934719"
       ],
@@ -4536,6 +4557,25 @@
       ],
       "linkedTeamIds": [
         "10"
+      ]
+    },
+    {
+      "id": "mv-trade-4396907-20261222",
+      "headline": "Darius Garland: trade talk",
+      "primaryClaimId": "mv-5b2d502b90fb3552",
+      "claimIds": [
+        "mv-5b2d502b90fb3552"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-22T17:00:46.000Z",
+      "lastMeaningfulAt": "2026-12-22T17:00:46.000Z",
+      "linkedPlayerIds": [
+        "4396907"
+      ],
+      "linkedTeamIds": [
+        "29",
+        "12"
       ]
     },
     {
@@ -26178,6 +26218,334 @@
       "isOriginal": false
     },
     {
+      "id": "mv-07504c490a241f2b",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Knicks Notes: Brunson, Center Targets, Starters, Rings",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-22T00:56:45.000Z",
+      "sourceId": "reporter:stefan-bondy",
+      "sourceLabel": "Hoops Rumors, citing Stefan Bondy (New York Post)",
+      "reporterLabel": "Stefan Bondy",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html",
+      "playerIds": [
+        "3934672"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-d6de0577929c1a18",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart has Knicks’ dire trade warning: ‘Five games past critical’",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T02:50:15.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/knicks-burned-cavs-deluge-3s-025015516.html",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-4dd3f90065f3d0aa",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart Says 'Trades Will Happen' If Knicks Don't Improve Following Loss To Cavs",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T06:08:10.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289049/Josh-Hart-Says-Trades-Will-Happen-If-Knicks-Dont-Improve-Following-Loss-To-Cavs",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "5",
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-718a3a7f91a4f9f8",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart Expects Knicks Trades If Current Roster Doesn't Turn It Around",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T11:57:12.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289054/Josh-Hart-Expects-Knicks-Trades-If-Current-Roster-Doesnt-Turn-It-Around",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e375c5019180fdd5",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "“Ask Him”: Mike Brown Dodges Question on OG Anunoby’s Struggles Amid Knicks Trade Speculation",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T12:05:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-ask-him-mike-brown-dodges-question-on-og-anunoby-s-struggles-amid-new-york-knicks-trade-speculation/",
+      "playerIds": [
+        "3934719"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-99edeba54c895a81",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Aaron Gordon Took Nuggets Trade Personally, Vows To “Kill Denver” Every Time They Play",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T12:27:09.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba/denver-nuggets/aaron-gordon-took-nuggets-trade-personally-vows-kill-denver-every-time-they-play",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-23ef150aa3f40f1a",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Aaron Gordon takes Nuggets trade personally, vows to 'kill Denver' after Clippers debut",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T12:45:13.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/aaron-gordon-takes-nuggets-trade-124513734.html",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "7",
+        "12"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-ed99bc4fec78227b",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart: ‘Trades Will Be Made’ If Knicks Don’t Start Winning",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T14:00:23.000Z",
+      "sourceId": "outlet:hoops-rumors",
+      "sourceLabel": "Hoops Rumors",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-98eda3be61a2f17e",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart sends harsh 'trades will happen' Knicks warning",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T15:29:46.000Z",
+      "sourceId": "outlet:sporting-news",
+      "sourceLabel": "Sporting News",
+      "sourceUrl": "https://www.sportingnews.com/us/nba/new-york-knicks/news/josh-hart-sends-harsh-trades-will-happen-knicks-warning/2b22d6aca3d31e2e35ddcd0f%3E",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-90920d33ce562d6d",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-22T15:33:51.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-e0b7eca2486f296b",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Naz Reid addresses trade rumors, makes clear where he stands with Charlotte Hornets",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T16:21:13.000Z",
+      "sourceId": "outlet:sporting-news",
+      "sourceLabel": "Sporting News",
+      "sourceUrl": "https://www.sportingnews.com/us/nba/news/naz-reid-addresses-trade-rumors-charlotte-hornets/c0bdfd53d212929ff16e3697%3E",
+      "playerIds": [
+        "4396971"
+      ],
+      "teamIds": [
+        "30"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-78e5cacd969b9854",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Knicks rumors: Brian Windhorst on notice with trade activity after Josh Hart’s harsh prediction",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-22T16:21:27.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "ClutchPoints, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://clutchpoints.com/nba/new-york-knicks/knicks-rumors-brian-windhorst-notice-trade-activity-josh-harts-harsh-prediction",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-d8967ee3b4bd8835",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Raptors Still Interested in Domantas Sabonis",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T16:48:04.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/toronto-raptors/raptors-still-interested-in-domantas-sabonis/",
+      "playerIds": [
+        "3155942"
+      ],
+      "teamIds": [
+        "28"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-5b2d502b90fb3552",
+      "clusterId": "mv-trade-4396907-20261222",
+      "summary": "Darius Garland emerges as Grizzlies trade target",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-22T17:00:46.000Z",
+      "sourceId": "reporter:chris-mannix",
+      "sourceLabel": "TalkBasket, citing Chris Mannix (Sports Illustrated)",
+      "reporterLabel": "Chris Mannix",
+      "sourceUrl": "https://www.talkbasket.net/235724-darius-garland-emerges-as-grizzlies-trade-target",
+      "playerIds": [
+        "4396907"
+      ],
+      "teamIds": [
+        "29"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-fd47e0da9ac9e012",
+      "clusterId": "mv-trade-4432166-20261118",
+      "summary": "Detroit Pistons Linked to 2-Time All-Star as Help for Cade Cunningham",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T17:27:23.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/detroit-pistons/zach-lavine-cade-cunningham/",
+      "playerIds": [
+        "4432166"
+      ],
+      "teamIds": [
+        "8"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-ba81fe41b0dded2d",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Bulls Trade Rumors: Norman Powell’s Future, Jalen Smith’s Market, And Nic Claxton’s Trade Value",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T17:37:56.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/chicago-bulls/bulls-trade-rumors-norman-powells-future-jalen-smiths-market-nic-claxtons-trade-value",
+      "playerIds": [
+        "2595516",
+        "4278067",
+        "4397189"
+      ],
+      "teamIds": [
+        "4"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -28159,7 +28527,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -28197,7 +28565,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -28206,7 +28574,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -28224,7 +28592,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -28242,7 +28610,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -28250,7 +28618,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -28270,7 +28638,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -28278,7 +28646,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -28300,7 +28668,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -28308,7 +28676,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -28316,7 +28684,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -28324,7 +28692,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -28333,7 +28701,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -28343,7 +28711,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -28362,7 +28730,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -28370,7 +28738,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -28425,7 +28793,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -28433,7 +28801,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -28464,7 +28832,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -28492,7 +28860,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -28500,7 +28868,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-21T23:06:58.887Z"
+      "resolvedAt": "2026-12-22T17:45:18.923Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -28653,12 +29021,13 @@
         "1966",
         "6450",
         "2595516",
-        "4396971"
+        "4396971",
+        "4278067"
       ],
       "outcome": "partially_materialized",
       "resolvedAt": "2026-12-17T12:00:00.000Z",
       "transactionRef": "espn-tx-d2f7823aa7d1760e",
-      "note": "Traded to the Clippers. Reports had named the Raptors, the Lakers, the Hawks, the Celtics, the Warriors, the Trail Blazers, the Wizards, the Cavaliers, the 76ers, the Bulls, the Knicks or the Pistons.",
+      "note": "Traded to the Clippers. Reports had named the Raptors, the Lakers, the Hawks, the Celtics, the Warriors, the Trail Blazers, the Wizards, the Cavaliers, the 76ers, the Bulls, the Knicks, the Pistons or the Hornets.",
       "suppressTradeSpeculation": true
     },
     {

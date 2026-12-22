@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-21",
-    "retrievedAt": "2026-12-21T23:12:25.487Z",
+    "snapshotDate": "2026-12-22",
+    "retrievedAt": "2026-12-22T17:54:15.914Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "215de0683c1aa5561214fcd720e81fe0e0bc770b9aa73e9102a263301883835a",
+    "sourceHash": "911eead2bb342128a82e98fd77e6a7eb995acb6854300d4861f319d59e422b6b",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -4772,29 +4772,6 @@
             "href": "/players/1626162"
           },
           {
-            "playerId": "1631104",
-            "playerName": "Blake Wesley",
-            "age": null,
-            "contractId": "cy-1631104-2026",
-            "contractType": "UNKNOWN",
-            "years": [
-              {
-                "contractId": "cy-1631104-2026",
-                "playerId": "1631104",
-                "franchiseId": "11",
-                "season": "2026-27",
-                "salary": 5643732,
-                "capHit": 5643732,
-                "guaranteedAmount": null,
-                "guaranteeStatus": "UNKNOWN",
-                "optionType": "UNKNOWN",
-                "source": "salary-index-carry-forward"
-              }
-            ],
-            "guaranteedTotal": null,
-            "href": "/players/1631104"
-          },
-          {
             "playerId": "1641767",
             "playerName": "Ben Sheppard",
             "age": null,
@@ -4910,6 +4887,29 @@
             "href": "/players/1642277"
           },
           {
+            "playerId": "1631104",
+            "playerName": "Blake Wesley",
+            "age": null,
+            "contractId": "cy-1631104-2026",
+            "contractType": "UNKNOWN",
+            "years": [
+              {
+                "contractId": "cy-1631104-2026",
+                "playerId": "1631104",
+                "franchiseId": "11",
+                "season": "2026-27",
+                "salary": 1604793,
+                "capHit": 1604793,
+                "guaranteedAmount": null,
+                "guaranteeStatus": "UNKNOWN",
+                "optionType": "UNKNOWN",
+                "source": "salary-index"
+              }
+            ],
+            "guaranteedTotal": null,
+            "href": "/players/1631104"
+          },
+          {
             "playerId": "1631245",
             "playerName": "Quenton Jackson",
             "age": null,
@@ -4982,11 +4982,11 @@
         "futureCommitments": [
           {
             "season": "2026-27",
-            "totalSalaryDollars": 213380321,
+            "totalSalaryDollars": 209341382,
             "playersUnderContract": 16
           }
         ],
-        "playerSalaryCommitments": 213380321,
+        "playerSalaryCommitments": 209341382,
         "playersWithSalary": 16,
         "playersWithoutSalary": 2
       },
