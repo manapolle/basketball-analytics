@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-23",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-23T17:36:45.398Z",
+    "builtAt": "2026-12-23T21:25:10.191Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 28915,
-    "latestHeadlineAt": "2026-12-23T17:33:48.000Z",
+    "headlinesScanned": 28993,
+    "latestHeadlineAt": "2026-12-23T21:20:44.000Z",
     "latestTransactionDate": "2026-12-20",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -29238,7 +29238,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -29276,7 +29276,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -29285,7 +29285,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -29303,7 +29303,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -29321,7 +29321,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -29329,7 +29329,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -29349,7 +29349,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -29357,7 +29357,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -29379,7 +29379,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -29387,7 +29387,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -29395,7 +29395,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -29403,7 +29403,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -29412,7 +29412,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -29422,7 +29422,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -29441,7 +29441,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -29449,7 +29449,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -29504,7 +29504,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -29512,7 +29512,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -29543,7 +29543,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -29571,7 +29571,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -29579,7 +29579,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -29597,7 +29597,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T17:36:45.398Z"
+      "resolvedAt": "2026-12-23T21:25:10.191Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
