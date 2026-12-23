@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-22",
+    "snapshotDate": "2026-12-23",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-22T21:33:45.538Z",
+    "builtAt": "2026-12-23T17:36:45.398Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 28562,
-    "latestHeadlineAt": "2026-12-22T21:30:12.000Z",
+    "headlinesScanned": 28915,
+    "latestHeadlineAt": "2026-12-23T17:33:48.000Z",
     "latestTransactionDate": "2026-12-20",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -100,11 +100,11 @@
     },
     "outlet:talkbasket": {
       "label": "TalkBasket",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 12
+      "credibility": 16
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -912,12 +912,19 @@
         "mv-d8967ee3b4bd8835",
         "mv-c12d7b5f2d5b8c8d",
         "mv-157d47e6e779508c",
-        "mv-7c8514db62b3ee87"
+        "mv-7c8514db62b3ee87",
+        "mv-e359cdec6a70ab69",
+        "mv-85b929b5b72692ac",
+        "mv-0d1713ff5f4ebf85",
+        "mv-22c93fbd7079497c",
+        "mv-206973bf4a7460ce",
+        "mv-092915d8752aee3e",
+        "mv-0c6f5bc6deb04125"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-22T19:45:58.000Z",
+      "lastMeaningfulAt": "2026-12-23T15:44:57.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -939,7 +946,11 @@
         "4701208",
         "6450",
         "3155942",
-        "3934672"
+        "3934672",
+        "3975",
+        "3064440",
+        "4066328",
+        "4065648"
       ],
       "linkedTeamIds": [
         "6",
@@ -963,6 +974,8 @@
         "19",
         "15",
         "24",
+        "5",
+        "16",
         "25",
         "23"
       ]
@@ -3253,24 +3266,29 @@
         "mv-a84af5664b555cfa",
         "mv-aff028fe36d2f9e8",
         "mv-b04d3510ece4a01d",
-        "mv-9d2b44821c343094"
+        "mv-9d2b44821c343094",
+        "mv-33d91df1e08f1594",
+        "mv-621c008d155fb65a"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-12-22T18:43:21.000Z",
+      "lastMeaningfulAt": "2026-12-22T22:34:46.000Z",
       "linkedPlayerIds": [
         "3064440",
         "3155942",
         "5142620",
-        "4066262"
+        "4066262",
+        "3978",
+        "3064514"
       ],
       "linkedTeamIds": [
         "14",
         "4",
         "23",
         "7",
-        "9"
+        "9",
+        "17"
       ]
     },
     {
@@ -4333,17 +4351,20 @@
     {
       "id": "mv-trade-3934719-20261217",
       "headline": "OG Anunoby: trade talk",
-      "primaryClaimId": "mv-e375c5019180fdd5",
+      "primaryClaimId": "mv-711df4adbee1fafe",
       "claimIds": [
         "mv-240faa0bf2b08879",
         "mv-23a56e40e0022016",
         "mv-8dd3479168916c1a",
-        "mv-e375c5019180fdd5"
+        "mv-e375c5019180fdd5",
+        "mv-5b8b7b6068ee0acd",
+        "mv-af4aa6026e709734",
+        "mv-711df4adbee1fafe"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-17T13:07:55.000Z",
-      "lastMeaningfulAt": "2026-12-22T12:05:00.000Z",
+      "lastMeaningfulAt": "2026-12-23T15:52:39.000Z",
       "linkedPlayerIds": [
         "3934719"
       ],
@@ -4590,6 +4611,80 @@
       "linkedTeamIds": [
         "29",
         "12"
+      ]
+    },
+    {
+      "id": "mv-contract-4900671-20261222",
+      "headline": "Ajay Mitchell: contract future with the Thunder",
+      "primaryClaimId": "mv-f8eb81decf8c515d",
+      "claimIds": [
+        "mv-50ff3d9ea0c345ad",
+        "mv-f8eb81decf8c515d"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-22T23:03:47.000Z",
+      "lastMeaningfulAt": "2026-12-23T15:45:43.000Z",
+      "linkedPlayerIds": [
+        "4900671"
+      ],
+      "linkedTeamIds": [
+        "25"
+      ]
+    },
+    {
+      "id": "mv-contract-3032976-20261223",
+      "headline": "Rudy Gobert: contract future with the Timberwolves",
+      "primaryClaimId": "mv-2e8230a08382fb7c",
+      "claimIds": [
+        "mv-2e8230a08382fb7c"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-23T07:03:17.000Z",
+      "lastMeaningfulAt": "2026-12-23T07:03:17.000Z",
+      "linkedPlayerIds": [
+        "3032976"
+      ],
+      "linkedTeamIds": [
+        "16"
+      ]
+    },
+    {
+      "id": "mv-trade-5105839-20261223",
+      "headline": "Brice Sensabaugh: trade talk",
+      "primaryClaimId": "mv-21f7cf2b2ad2f060",
+      "claimIds": [
+        "mv-21f7cf2b2ad2f060"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-23T14:27:40.000Z",
+      "lastMeaningfulAt": "2026-12-23T14:27:40.000Z",
+      "linkedPlayerIds": [
+        "5105839"
+      ],
+      "linkedTeamIds": [
+        "26"
+      ]
+    },
+    {
+      "id": "mv-trade-4277843-20261223",
+      "headline": "Gary Trent Jr.: trade talk",
+      "primaryClaimId": "mv-f3bebffd388d1b77",
+      "claimIds": [
+        "mv-f3bebffd388d1b77"
+      ],
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-23T15:30:23.000Z",
+      "lastMeaningfulAt": "2026-12-23T15:30:23.000Z",
+      "linkedPlayerIds": [
+        "4277843"
+      ],
+      "linkedTeamIds": [
+        "7",
+        "15"
       ]
     },
     {
@@ -26807,6 +26902,361 @@
       "isOriginal": false
     },
     {
+      "id": "mv-33d91df1e08f1594",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Nuggets Linked to Zach LaVine in Potential Reunion With DeMar DeRozan",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T22:25:20.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/denver-nuggets/zach-lavine-demar-derozan/",
+      "playerIds": [
+        "3978",
+        "3064440"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-621c008d155fb65a",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "NBA rumors: Why Nets aren’t biting on Kings’ Domantas Sabonis-Julius Randle trade desires",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T22:34:46.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-nets-arent-biting-kings-domantas-sabonis-julius-randle-trade",
+      "playerIds": [
+        "3064514",
+        "3155942"
+      ],
+      "teamIds": [
+        "17",
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-50ff3d9ea0c345ad",
+      "clusterId": "mv-contract-4900671-20261222",
+      "summary": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-22T23:03:47.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell",
+      "playerIds": [
+        "4900671"
+      ],
+      "teamIds": [
+        "25"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e359cdec6a70ab69",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Mavericks Linked to 2-Time All-Star Running Mate for Cooper Flagg",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-23T00:49:49.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/dallas-mavericks/zach-lavine-cooper-flagg/",
+      "playerIds": [
+        "5041939",
+        "5105817"
+      ],
+      "teamIds": [
+        "6"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-2e8230a08382fb7c",
+      "clusterId": "mv-contract-3032976-20261223",
+      "summary": "Timberwolves Likely To Re-Sign Rudy Gobert",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-23T07:03:17.000Z",
+      "sourceId": "reporter:jake-fischer",
+      "sourceLabel": "RealGM, citing Jake Fischer (The Stein Line)",
+      "reporterLabel": "Jake Fischer",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert",
+      "playerIds": [
+        "3032976"
+      ],
+      "teamIds": [
+        "16"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-85b929b5b72692ac",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Round Up: Hall Of Fame Nominees Announced, West Teams Cancel Anthony Davis Trade Plans, Warriors ‘Load Manage’ Curry & More",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-23T11:56:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-nba-round-up-hall-of-fame-nominees-announced-west-team-minnesota-timberwolves-cancel-anthony-davis-trade-plans-golden-state-warriors-load-manage-stephen-curry-more/",
+      "playerIds": [
+        "6583",
+        "3975"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-0d1713ff5f4ebf85",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Rumors: Zach LaVine Eyes Miami, Wizards’ Asking Price For Anthony Davis, And Knicks’ Trade Plans",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-23T12:24:23.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/miami-heat/nba-rumors-zach-lavine-eyes-miami-wizards-asking-price-anthony-davis-knicks-trade-plans",
+      "playerIds": [
+        "6583",
+        "3064440"
+      ],
+      "teamIds": [
+        "18",
+        "27"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-5b8b7b6068ee0acd",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "Knicks’ Projected Trade Haul in OG Anunoby Deal Emerges Amid New Insider Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-23T12:28:14.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/new-york-knicks/knicks-projected-trade-haul-anunoby/",
+      "playerIds": [
+        "3934719"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-21f7cf2b2ad2f060",
+      "clusterId": "mv-trade-5105839-20261223",
+      "summary": "Brice Sensabaugh Drawing Trade Interest From Rival Teams",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-23T14:27:40.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289083/Brice-Sensabaugh-Drawing-Trade-Interest-From-Rival-Teams",
+      "playerIds": [
+        "5105839"
+      ],
+      "teamIds": [],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-22c93fbd7079497c",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA rumors: Timberwolves, Cavs make Anthony Davis trade decisions after internal debate",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-23T14:35:01.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-timberwolves-cavs-make-anthony-davis-trade-decisions-after-internal-debate",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "5",
+        "16"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-af4aa6026e709734",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "Knicks Rumors: Core, Trade Market, Anunoby, Bridges",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-23T15:01:03.000Z",
+      "sourceId": "reporter:chris-haynes",
+      "sourceLabel": "Hoops Rumors, citing Chris Haynes (NBA on Prime)",
+      "reporterLabel": "Chris Haynes",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/knicks-rumors-core-trade-market-anunoby-bridges.html",
+      "playerIds": [
+        "3934719"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-206973bf4a7460ce",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA rumors: Could Hawks, Raptors pursue Jarrett Allen trade harder than Anthony Davis?",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-23T15:01:16.000Z",
+      "sourceId": "reporter:jake-fischer",
+      "sourceLabel": "ClutchPoints, citing Jake Fischer (The Stein Line)",
+      "reporterLabel": "Jake Fischer",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-rumors-could-hawks-raptors-pursue-jarrett-allen-trade-harder-than-anthony-davis",
+      "playerIds": [
+        "6583",
+        "4066328"
+      ],
+      "teamIds": [
+        "1",
+        "28"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-f3bebffd388d1b77",
+      "clusterId": "mv-trade-4277843-20261223",
+      "summary": "NBA rumors: Bucks’ Gary Trent Jr. punishment makes Nuggets trade decision even more baffling",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-23T15:30:23.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-rumors-bucks-gary-trent-jr-punishment-makes-nuggets-trade-decision-even-more-baffling",
+      "playerIds": [
+        "4277843"
+      ],
+      "teamIds": [
+        "7",
+        "15"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-092915d8752aee3e",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Celtics Reportedly Traded Jaylen Brown To Avoid Locker Room Tension With Jayson Tatum",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-23T15:37:40.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba/celtics-reportedly-traded-jaylen-brown-to-avoid-locker-room-tension-with-jayson-tatum",
+      "playerIds": [
+        "3917376",
+        "4065648"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-0c6f5bc6deb04125",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Bucks rumors: The ‘most probable’ player to be traded confirmed to not be Tyler Herro",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-23T15:44:57.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/milwaukee-bucks/bucks-rumors-most-probable-player-to-be-traded-confirmed-not-be-tyler-herro",
+      "playerIds": [
+        "4395725"
+      ],
+      "teamIds": [
+        "15"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-f8eb81decf8c515d",
+      "clusterId": "mv-contract-4900671-20261222",
+      "summary": "Thunder expected to pursue Ajay Mitchell extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-23T15:45:43.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/235876-thunder-expected-to-pursue-ajay-mitchell-extension",
+      "playerIds": [
+        "4900671"
+      ],
+      "teamIds": [
+        "25"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-711df4adbee1fafe",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "Knicks field trade calls on Anunoby, Bridges and Hart",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-23T15:52:39.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/235879-knicks-field-trade-calls-on-anunoby-bridges-and-hart",
+      "playerIds": [
+        "3934719"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -28788,7 +29238,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -28826,7 +29276,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -28835,7 +29285,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -28853,7 +29303,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -28871,7 +29321,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -28879,7 +29329,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -28899,7 +29349,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -28907,7 +29357,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -28929,7 +29379,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -28937,7 +29387,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -28945,7 +29395,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -28953,7 +29403,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -28962,7 +29412,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -28972,7 +29422,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -28991,7 +29441,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -28999,7 +29449,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -29054,7 +29504,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -29062,7 +29512,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -29093,7 +29543,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -29121,7 +29571,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -29129,7 +29579,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -29147,7 +29597,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-22T21:33:45.538Z"
+      "resolvedAt": "2026-12-23T17:36:45.398Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
