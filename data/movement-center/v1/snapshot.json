@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-23",
+    "snapshotDate": "2026-12-24",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-23T21:25:10.191Z",
+    "builtAt": "2026-12-24T17:31:02.648Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 28993,
-    "latestHeadlineAt": "2026-12-23T21:20:44.000Z",
+    "headlinesScanned": 29376,
+    "latestHeadlineAt": "2026-12-24T17:14:51.000Z",
     "latestTransactionDate": "2026-12-20",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -919,12 +919,13 @@
         "mv-22c93fbd7079497c",
         "mv-206973bf4a7460ce",
         "mv-092915d8752aee3e",
-        "mv-0c6f5bc6deb04125"
+        "mv-0c6f5bc6deb04125",
+        "mv-fc0e467cf2edca3a"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-23T15:44:57.000Z",
+      "lastMeaningfulAt": "2026-12-24T12:31:59.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -2283,7 +2284,7 @@
         "mv-18920474a8170e5d"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-25T16:28:12.000Z",
       "lastMeaningfulAt": "2026-10-25T16:28:12.000Z",
       "linkedPlayerIds": [
@@ -3667,6 +3668,7 @@
         "mv-ba81fe41b0dded2d",
         "mv-7e03bfd0be30582a",
         "mv-e85a66c96d010dbc",
+        "mv-73156d45eb21960a",
         "mv-nba-tx-c11d15616448d655~mv-trade-3936099-20261125",
         "mv-espn-tx-d2f7823aa7d1760e~mv-trade-3936099-20261125"
       ],
@@ -4350,7 +4352,7 @@
     },
     {
       "id": "mv-trade-3934719-20261217",
-      "headline": "OG Anunoby: trade talk",
+      "headline": "OG Anunoby and Naz Reid: trade talk",
       "primaryClaimId": "mv-711df4adbee1fafe",
       "claimIds": [
         "mv-240faa0bf2b08879",
@@ -4359,17 +4361,20 @@
         "mv-e375c5019180fdd5",
         "mv-5b8b7b6068ee0acd",
         "mv-af4aa6026e709734",
-        "mv-711df4adbee1fafe"
+        "mv-711df4adbee1fafe",
+        "mv-da01edc043d74814"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-17T13:07:55.000Z",
-      "lastMeaningfulAt": "2026-12-23T15:52:39.000Z",
+      "lastMeaningfulAt": "2026-12-24T00:38:03.000Z",
       "linkedPlayerIds": [
-        "3934719"
+        "3934719",
+        "4396971"
       ],
       "linkedTeamIds": [
-        "18"
+        "18",
+        "30"
       ]
     },
     {
@@ -27257,6 +27262,68 @@
       "isOriginal": true
     },
     {
+      "id": "mv-da01edc043d74814",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "Knicks Blockbuster Naz Reid Trade Pitch Ships Out OG Anunoby in Massive Deal",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-24T00:38:03.000Z",
+      "sourceId": "reporter:chris-haynes",
+      "sourceLabel": "Heavy, citing Chris Haynes (NBA on Prime)",
+      "reporterLabel": "Chris Haynes",
+      "sourceUrl": "https://heavy.com/sports/nba/new-york-knicks/knicks-naz-reid-og-anunoby-trade-pitch/",
+      "playerIds": [
+        "3934719",
+        "4396971"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-fc0e467cf2edca3a",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Steve Kerr Dishes On Warriors’ Jimmy Butler ‘Trade’ Plans",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-24T12:31:59.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/steve-kerr-dishes-warriors-jimmy-butler-trade-plans/",
+      "playerIds": [
+        "6430"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-73156d45eb21960a",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Bulls Coach Makes Strong Norman Powell Statement Amid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-24T12:35:17.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/chicago-bulls/tiago-splitter-norman-powell-trade-rumors/",
+      "playerIds": [
+        "2595516"
+      ],
+      "teamIds": [
+        "4"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -29238,7 +29305,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -29276,7 +29343,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -29285,7 +29352,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -29303,7 +29370,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -29321,7 +29388,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -29329,7 +29396,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -29349,7 +29416,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -29357,7 +29424,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -29379,7 +29446,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -29387,7 +29454,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -29395,7 +29462,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -29403,7 +29470,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -29412,7 +29479,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -29422,7 +29489,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -29441,7 +29508,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -29449,7 +29516,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -29504,7 +29571,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -29512,7 +29579,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -29543,7 +29610,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -29571,7 +29638,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -29579,7 +29646,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -29597,7 +29664,16 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-23T21:25:10.191Z"
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
+    },
+    {
+      "clusterId": "mv-trade-5060631-20261025",
+      "playerIds": [
+        "5060631",
+        "5113969"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-24T17:31:02.648Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
