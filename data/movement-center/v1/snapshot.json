@@ -3,13 +3,13 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-24",
+    "snapshotDate": "2026-12-25",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-24T21:22:58.182Z",
+    "builtAt": "2026-12-25T17:27:48.478Z",
     "rosterPlayerCount": 510,
-    "headlinesScanned": 29466,
-    "latestHeadlineAt": "2026-12-24T21:21:41.000Z",
-    "latestTransactionDate": "2026-12-20",
+    "headlinesScanned": 29725,
+    "latestHeadlineAt": "2026-12-25T17:03:27.000Z",
+    "latestTransactionDate": "2026-12-24",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
       "Basketball News",
@@ -84,7 +84,7 @@
     },
     "outlet:yahoo-sports": {
       "label": "Yahoo Sports",
-      "credibility": 16
+      "credibility": 12
     },
     "outlet:espn": {
       "label": "ESPN",
@@ -100,11 +100,11 @@
     },
     "outlet:talkbasket": {
       "label": "TalkBasket",
-      "credibility": 16
+      "credibility": 12
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -305,6 +305,10 @@
     "reporter:stefan-bondy": {
       "label": "Stefan Bondy (New York Post)",
       "credibility": 22
+    },
+    "outlet:the-guardian": {
+      "label": "The Guardian",
+      "credibility": 12
     },
     "ledger:nba-player-movement": {
       "label": "Player movement log",
@@ -920,12 +924,14 @@
         "mv-206973bf4a7460ce",
         "mv-092915d8752aee3e",
         "mv-0c6f5bc6deb04125",
-        "mv-fc0e467cf2edca3a"
+        "mv-fc0e467cf2edca3a",
+        "mv-8e3e7a8f17a29406",
+        "mv-41f388b801f7fc16"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-24T12:31:59.000Z",
+      "lastMeaningfulAt": "2026-12-25T14:42:14.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1174,7 +1180,7 @@
         "mv-d3471754c7c14ff3"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-05T07:47:20.000Z",
       "lastMeaningfulAt": "2026-10-26T09:33:13.000Z",
       "linkedPlayerIds": [
@@ -1240,7 +1246,7 @@
     },
     {
       "id": "mv-contract-4683692-20261006",
-      "headline": "Cason Wallace, Karl-Anthony Towns and others: free agency",
+      "headline": "Cason Wallace, Karl-Anthony Towns and others: reported extension with the Knicks",
       "primaryClaimId": "mv-abb18f46843d904e",
       "claimIds": [
         "mv-d46db2f4a349df07",
@@ -1296,6 +1302,18 @@
         "mv-1ab018db54128be9",
         "mv-bb175844e8a2deff",
         "mv-59391c31d785ecd8",
+        "mv-b0a6ecc2068443fe",
+        "mv-426da7d2b87507b4",
+        "mv-138ac74f1df30715",
+        "mv-dbc843a3bc2b9091",
+        "mv-a818eba001332f26",
+        "mv-75a9229de1e00018",
+        "mv-c1797dcc14a7b32f",
+        "mv-8fe8845b86fe453e",
+        "mv-dedc02ee7f4a23d9",
+        "mv-30684572eda4b2eb",
+        "mv-64977fa9e962f25e",
+        "mv-141eac3d915ab1d5",
         "mv-espn-tx-34855363e48984d2"
       ],
       "evidenceClass": "reported",
@@ -2683,12 +2701,13 @@
         "mv-2e5ec3549d2b8f49",
         "mv-96c25bd1f5797dac",
         "mv-07c4ac337f06c932",
-        "mv-54387b15990a4db5"
+        "mv-54387b15990a4db5",
+        "mv-9094f456ab5cd505"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-01T13:58:47.000Z",
-      "lastMeaningfulAt": "2026-12-11T19:13:29.000Z",
+      "lastMeaningfulAt": "2026-12-25T06:53:58.000Z",
       "linkedPlayerIds": [
         "2595516",
         "4066336",
@@ -3270,12 +3289,13 @@
         "mv-9d2b44821c343094",
         "mv-33d91df1e08f1594",
         "mv-621c008d155fb65a",
-        "mv-97283147c1c70047"
+        "mv-97283147c1c70047",
+        "mv-9f10657355bd12ab"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-12-24T18:17:21.000Z",
+      "lastMeaningfulAt": "2026-12-25T02:13:34.000Z",
       "linkedPlayerIds": [
         "3064440",
         "3155942",
@@ -3670,6 +3690,8 @@
         "mv-7e03bfd0be30582a",
         "mv-e85a66c96d010dbc",
         "mv-73156d45eb21960a",
+        "mv-4097e0c56ff88c2e",
+        "mv-ffdebc2dbc68212b",
         "mv-nba-tx-c11d15616448d655~mv-trade-3936099-20261125",
         "mv-espn-tx-d2f7823aa7d1760e~mv-trade-3936099-20261125"
       ],
@@ -27346,6 +27368,378 @@
       "isOriginal": false
     },
     {
+      "id": "mv-b0a6ecc2068443fe",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns, Knicks reportedly agree to 4-year, $220 million contract extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-24T23:41:53.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/breaking-news/article/karl-anthony-towns-knicks-reportedly-agree-to-4-year-220-million-contract-extension-234153982.html",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-426da7d2b87507b4",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "BREAKING: Knicks sign Karl-Anthony Towns to extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-24T23:45:43.000Z",
+      "sourceId": "reporter:shams-charania-the",
+      "sourceLabel": "TalkBasket, citing Shams Charania. The (ESPN)",
+      "reporterLabel": "Shams Charania. The, Shams Charania",
+      "sourceUrl": "https://www.talkbasket.net/236209-breaking-knicks-sign-karl-anthony-towns-to-extension",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-138ac74f1df30715",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns, Knicks Agree To Four-Year Extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-24T23:45:51.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Hoops Rumors, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania, Ian Begley",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-dbc843a3bc2b9091",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-24T23:45:54.000Z",
+      "sourceId": "outlet:the-athletic",
+      "sourceLabel": "The Athletic",
+      "sourceUrl": "https://www.nytimes.com/athletic/7555793/2026/12/24/knicks-karl-anthony-towns-extension/",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-a818eba001332f26",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns inks monster $220 million contract extension with Knicks",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-24T23:54:15.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "ClutchPoints, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://clutchpoints.com/nba/new-york-knicks/knicks-news-karl-anthony-towns-inks-monster-220-million-contract-extension",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-75a9229de1e00018",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns accepts $56 million contract discount",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T00:04:14.000Z",
+      "sourceId": "reporter:shams-charania-the",
+      "sourceLabel": "TalkBasket, citing Shams Charania. The (ESPN)",
+      "reporterLabel": "Shams Charania. The, Shams Charania",
+      "sourceUrl": "https://www.talkbasket.net/236211-karl-anthony-towns-accepts-56-million-contract-discount",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-c1797dcc14a7b32f",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns, New York Knicks agree to 4-year, $220 million extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T00:22:22.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-york-knicks-002222333.html",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-8fe8845b86fe453e",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Knicks and Karl-Anthony Towns agree to 4-year, $220 million extension, AP source says",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T00:32:07.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-agree-003207028.html",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-dedc02ee7f4a23d9",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Knicks rumors: What New York’s Karl-Anthony Towns contract extension really means",
+      "claimType": "extension_talks",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-25T00:56:50.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/new-york-knicks/knicks-rumors-what-new-yorks-karl-anthony-towns-contract-extension-really-means",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-30684572eda4b2eb",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns, Knicks Agree To Four-Year, $220M Extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T02:11:10.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "RealGM, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289100/Karl-Anthony-Towns-Knicks-Agree-To-Four-Year-$220M-Extension",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-9f10657355bd12ab",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "DeMar DeRozan Away From Nuggets As Trade Or Release Explored",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T02:13:34.000Z",
+      "sourceId": "reporter:shams-charania-the",
+      "sourceLabel": "RealGM, citing Shams Charania. The (ESPN)",
+      "reporterLabel": "Shams Charania. The, Shams Charania",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289101/DeMar-DeRozan-Away-From-Nuggets-As-Trade-Or-Release-Explored",
+      "playerIds": [
+        "3978"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-64977fa9e962f25e",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T02:25:18.000Z",
+      "sourceId": "outlet:the-guardian",
+      "sourceLabel": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-141eac3d915ab1d5",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Knicks, Karl-Anthony Towns reportedly agree to four-year, $220 million extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T04:59:26.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-reportedly-045926015.html",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-9094f456ab5cd505",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Lauri Markkanen emerges as a name to watch in NBA trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-25T06:53:58.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/236234-lauri-markkanen-emerges-as-a-name-to-watch-in-nba-trade-rumors",
+      "playerIds": [
+        "4066336"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-8e3e7a8f17a29406",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Trade Rumors: Karl-Anthony Towns Deal Impact, Warriors Hit, Bad Clipper & More",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-25T13:57:00.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/nba-trade-rumors-karl-anthony-towns-deal-impact-warriors-hit-bad-clipper-more/",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-41f388b801f7fc16",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Good News Emerges About Anthony Davis And The Warriors Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T14:42:14.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Heavy, citing Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/good-news-about-anthony-davis-trade-rumors/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-4097e0c56ff88c2e",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Jamal Murray Future With Nuggets Get Good News Amid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T15:02:10.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Heavy, citing Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://heavy.com/sports/nba/denver-nuggets/jamal-murray-future-amid-trade-rumors/",
+      "playerIds": [
+        "3936299"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-ffdebc2dbc68212b",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Lakers’ Projected Trade Package for Naz Reid Emerges With 2 Names Amid New Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T15:56:21.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-naz-reid-projected-trade-package/",
+      "playerIds": [
+        "4396971"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -29327,7 +29721,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -29365,7 +29759,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -29374,7 +29768,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -29392,7 +29786,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -29410,7 +29804,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -29418,7 +29812,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -29438,7 +29832,19 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
+    },
+    {
+      "clusterId": "mv-trade-6589-20261005",
+      "playerIds": [
+        "6589",
+        "4701232",
+        "4897943",
+        "4278077",
+        "4277922"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -29446,7 +29852,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -29468,7 +29874,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -29476,7 +29882,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -29484,7 +29890,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -29492,7 +29898,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -29501,7 +29907,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -29511,7 +29917,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -29530,7 +29936,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -29538,7 +29944,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -29593,7 +29999,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -29601,7 +30007,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -29632,7 +30038,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -29660,7 +30066,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -29668,7 +30074,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -29686,7 +30092,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -29695,7 +30101,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-24T21:22:58.182Z"
+      "resolvedAt": "2026-12-25T17:27:48.478Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
