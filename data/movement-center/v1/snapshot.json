@@ -3,13 +3,13 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-25",
+    "snapshotDate": "2026-12-26",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-25T21:25:35.291Z",
-    "rosterPlayerCount": 510,
-    "headlinesScanned": 29816,
-    "latestHeadlineAt": "2026-12-25T21:24:35.000Z",
-    "latestTransactionDate": "2026-12-24",
+    "builtAt": "2026-12-26T16:42:53.131Z",
+    "rosterPlayerCount": 509,
+    "headlinesScanned": 30115,
+    "latestHeadlineAt": "2026-12-26T16:40:16.000Z",
+    "latestTransactionDate": "2026-12-25",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
       "Basketball News",
@@ -76,7 +76,7 @@
     },
     "outlet:realgm": {
       "label": "RealGM",
-      "credibility": 8
+      "credibility": 16
     },
     "outlet:nbc-sports-bay-area": {
       "label": "NBC Sports Bay Area",
@@ -180,7 +180,7 @@
     },
     "outlet:basketball-news": {
       "label": "Basketball News",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:marca": {
       "label": "Marca",
@@ -927,12 +927,14 @@
         "mv-fc0e467cf2edca3a",
         "mv-8e3e7a8f17a29406",
         "mv-41f388b801f7fc16",
-        "mv-3fe24fcacc327905"
+        "mv-3fe24fcacc327905",
+        "mv-1caf041870d361bb",
+        "mv-883f9906261cbd76"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-25T17:49:08.000Z",
+      "lastMeaningfulAt": "2026-12-26T16:32:58.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1247,7 +1249,7 @@
     },
     {
       "id": "mv-contract-4683692-20261006",
-      "headline": "Cason Wallace, Karl-Anthony Towns and others: reported extension with the Knicks",
+      "headline": "Cason Wallace, Karl-Anthony Towns and others: extension talks with the Knicks",
       "primaryClaimId": "mv-abb18f46843d904e",
       "claimIds": [
         "mv-d46db2f4a349df07",
@@ -1315,6 +1317,8 @@
         "mv-30684572eda4b2eb",
         "mv-64977fa9e962f25e",
         "mv-141eac3d915ab1d5",
+        "mv-fa85cabf5c02b6c0",
+        "mv-3520a169afeec7df",
         "mv-espn-tx-34855363e48984d2"
       ],
       "evidenceClass": "reported",
@@ -3291,12 +3295,13 @@
         "mv-33d91df1e08f1594",
         "mv-621c008d155fb65a",
         "mv-97283147c1c70047",
-        "mv-9f10657355bd12ab"
+        "mv-9f10657355bd12ab",
+        "mv-c5367da92d7270e9"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-12-25T02:13:34.000Z",
+      "lastMeaningfulAt": "2026-12-26T04:11:54.000Z",
       "linkedPlayerIds": [
         "3064440",
         "3155942",
@@ -4587,7 +4592,7 @@
     },
     {
       "id": "mv-contract-2991230-20261221",
-      "headline": "Fred VanVleet and Gary Trent Jr.: contract future",
+      "headline": "Fred VanVleet: contract future",
       "primaryClaimId": "mv-8f8f2c2416e69219",
       "claimIds": [
         "mv-8f8f2c2416e69219"
@@ -4597,12 +4602,10 @@
       "firstSeenAt": "2026-12-21T12:22:42.000Z",
       "lastMeaningfulAt": "2026-12-21T12:22:42.000Z",
       "linkedPlayerIds": [
-        "2991230",
-        "4277843"
+        "2991230"
       ],
       "linkedTeamIds": [
-        "10",
-        "15"
+        "10"
       ]
     },
     {
@@ -4695,25 +4698,6 @@
       ],
       "linkedTeamIds": [
         "26"
-      ]
-    },
-    {
-      "id": "mv-trade-4277843-20261223",
-      "headline": "Gary Trent Jr.: trade talk",
-      "primaryClaimId": "mv-f3bebffd388d1b77",
-      "claimIds": [
-        "mv-f3bebffd388d1b77"
-      ],
-      "evidenceClass": "rumored",
-      "state": "unresolved",
-      "firstSeenAt": "2026-12-23T15:30:23.000Z",
-      "lastMeaningfulAt": "2026-12-23T15:30:23.000Z",
-      "linkedPlayerIds": [
-        "4277843"
-      ],
-      "linkedTeamIds": [
-        "7",
-        "15"
       ]
     },
     {
@@ -26070,8 +26054,7 @@
       "sourceLabel": "RealGM",
       "sourceUrl": "https://basketball.realgm.com/wiretap/289034/NBPA-President-Fred-VanVleet-Calls-Gary-Trent-Jr-Contract-Ruling-A-Slippery-Slope",
       "playerIds": [
-        "2991230",
-        "4277843"
+        "2991230"
       ],
       "teamIds": [],
       "isOriginal": true
@@ -27184,27 +27167,6 @@
       "isOriginal": false
     },
     {
-      "id": "mv-f3bebffd388d1b77",
-      "clusterId": "mv-trade-4277843-20261223",
-      "summary": "NBA rumors: Bucks’ Gary Trent Jr. punishment makes Nuggets trade decision even more baffling",
-      "claimType": "trade_interest",
-      "evidenceClass": "rumored",
-      "state": "unresolved",
-      "provenanceKind": "aggregation",
-      "publishedAt": "2026-12-23T15:30:23.000Z",
-      "sourceId": "outlet:clutchpoints",
-      "sourceLabel": "ClutchPoints",
-      "sourceUrl": "https://clutchpoints.com/nba/nba-rumors-bucks-gary-trent-jr-punishment-makes-nuggets-trade-decision-even-more-baffling",
-      "playerIds": [
-        "4277843"
-      ],
-      "teamIds": [
-        "7",
-        "15"
-      ],
-      "isOriginal": false
-    },
-    {
       "id": "mv-092915d8752aee3e",
       "clusterId": "mv-trade-6442-20261001",
       "summary": "Celtics Reportedly Traded Jaylen Brown To Avoid Locker Room Tension With Jayson Tatum",
@@ -27760,6 +27722,107 @@
         "28"
       ],
       "isOriginal": false
+    },
+    {
+      "id": "mv-1caf041870d361bb",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Report: Five teams remain interested in Anthony Davis trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-25T22:15:40.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Larry Brown Sports, citing Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://larrybrownsports.com/basketball/report-five-teams-remain-interested-anthony-davis/783743",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-fa85cabf5c02b6c0",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns explains motivation behind taking discount with Knicks extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-25T23:35:55.000Z",
+      "sourceId": "outlet:new-york-post",
+      "sourceLabel": "New York Post",
+      "sourceUrl": "https://nypost.com/2026/12/25/sports/karl-anthony-towns-explains-motivation-behind-taking-knicks-discount/",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-3520a169afeec7df",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Karl-Anthony Towns 'Surprised' By How Quickly Knicks Extension Came Together",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-26T01:50:02.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289109/Karl-Anthony-Towns-Surprised-By-How-Quickly-Knicks-Extension-Came-Together",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-c5367da92d7270e9",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Nuggets Coach Pushes Back on DeMar DeRozan Report Amid Trade Buzz",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-26T04:11:54.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/denver-nuggets/nuggets-david-adelman-demar-derozan-trade-report/",
+      "playerIds": [
+        "3978"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-883f9906261cbd76",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "“It’s a Condition of His Contract”: Ex-ESPN Host Bullishly Asserts LeBron James’ Sixers Influence Amid Joel Embiid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-26T16:32:58.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-its-a-condition-of-his-contract-ex-espn-host-dan-le-batard-bullishly-asserts-lebron-james-philadelphia-seventy-sixers-influence-amid-joel-embiid-trade-rumors/",
+      "playerIds": [
+        "1966",
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": true
     },
     {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
@@ -29743,7 +29806,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -29781,7 +29844,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -29790,7 +29853,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -29808,7 +29871,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -29826,7 +29889,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -29834,7 +29897,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -29854,7 +29917,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -29866,7 +29929,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -29874,7 +29937,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -29896,7 +29959,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -29904,7 +29967,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -29912,7 +29975,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -29920,7 +29983,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -29929,7 +29992,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -29939,7 +30002,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -29958,7 +30021,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -29966,7 +30029,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -30021,7 +30084,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -30029,7 +30092,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -30060,7 +30123,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -30088,7 +30151,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -30096,7 +30159,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -30114,7 +30177,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -30123,7 +30186,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-25T21:25:35.291Z"
+      "resolvedAt": "2026-12-26T16:42:53.131Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",

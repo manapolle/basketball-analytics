@@ -2,7 +2,7 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "methodologyNote": "ESPN free-text transaction blurbs only. No structured player/pick assets or ownership edges.",
-  "builtAt": "2026-12-25T21:24:18.577Z",
+  "builtAt": "2026-12-26T16:41:49.322Z",
   "espnCalendarYears": [
     2000,
     2001,
@@ -36,7 +36,7 @@
   "ownershipEdgeCount": 0,
   "earliestDate": "2000-11-02",
   "latestDate": "2026-12-20",
-  "contentHash": "ac2dc986df4d1a35ec872f6439d2e2365ddb3d29",
+  "contentHash": "5aff7c5a5419e2595fcdd2ffe8c1cafe9338542a",
   "limitations": [
     "Source rows are team-centric free-text descriptions (date + team + description).",
     "No athlete ids — player identity remains unresolved; no player assets emitted.",
