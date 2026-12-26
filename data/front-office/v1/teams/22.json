@@ -2,7 +2,7 @@
   "meta": {
     "methodologyVersion": "p18c2-1.0",
     "snapshotDate": "2026-12-26",
-    "retrievedAt": "2026-12-26T16:50:57.771Z",
+    "retrievedAt": "2026-12-26T20:18:04.766Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "5074c27b95b593abbf2a8493bcb694d2d66832babd0cdfebb539108981c90fa1",
+    "sourceHash": "911eead2bb342128a82e98fd77e6a7eb995acb6854300d4861f319d59e422b6b",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -166,6 +166,29 @@
           ],
           "guaranteedTotal": null,
           "href": "/players/1641739"
+        },
+        {
+          "playerId": "1629018",
+          "playerName": "Gary Trent Jr.",
+          "age": null,
+          "contractId": "cy-1629018-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-1629018-2026",
+              "playerId": "1629018",
+              "franchiseId": "22",
+              "season": "2026-27",
+              "salary": 15200000,
+              "capHit": 15200000,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/1629018"
         },
         {
           "playerId": "1629057",
@@ -447,12 +470,12 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 202350965,
-          "playersUnderContract": 16
+          "totalSalaryDollars": 217550965,
+          "playersUnderContract": 17
         }
       ],
-      "playerSalaryCommitments": 202350965,
-      "playersWithSalary": 16,
+      "playerSalaryCommitments": 217550965,
+      "playersWithSalary": 17,
       "playersWithoutSalary": 1
     },
     "draftAssets": {

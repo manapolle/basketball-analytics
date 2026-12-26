@@ -1,13 +1,13 @@
 {
   "methodologyVersion": "p18c2-1.0",
   "snapshotDate": "2026-12-26",
-  "retrievedAt": "2026-12-26T16:50:57.771Z",
-  "sourceHash": "5074c27b95b593abbf2a8493bcb694d2d66832babd0cdfebb539108981c90fa1",
+  "retrievedAt": "2026-12-26T20:18:04.766Z",
+  "sourceHash": "911eead2bb342128a82e98fd77e6a7eb995acb6854300d4861f319d59e422b6b",
   "status": "VALIDATED",
   "season": "2026-27",
   "teamCount": 30,
   "teamsWithPayroll": 30,
-  "playersWithSalary": 476,
+  "playersWithSalary": 477,
   "capabilities": {
     "PAYROLL": "PARTIAL",
     "CONTRACTS": "PARTIAL",

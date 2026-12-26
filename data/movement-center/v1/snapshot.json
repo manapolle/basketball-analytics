@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-26",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-26T16:42:53.131Z",
-    "rosterPlayerCount": 509,
-    "headlinesScanned": 30115,
-    "latestHeadlineAt": "2026-12-26T16:40:16.000Z",
+    "builtAt": "2026-12-26T20:13:47.545Z",
+    "rosterPlayerCount": 510,
+    "headlinesScanned": 30177,
+    "latestHeadlineAt": "2026-12-26T20:10:49.000Z",
     "latestTransactionDate": "2026-12-25",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -3296,12 +3296,13 @@
         "mv-621c008d155fb65a",
         "mv-97283147c1c70047",
         "mv-9f10657355bd12ab",
-        "mv-c5367da92d7270e9"
+        "mv-c5367da92d7270e9",
+        "mv-122410b2ff85b9f2"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-12-26T04:11:54.000Z",
+      "lastMeaningfulAt": "2026-12-26T20:07:05.000Z",
       "linkedPlayerIds": [
         "3064440",
         "3155942",
@@ -4592,20 +4593,23 @@
     },
     {
       "id": "mv-contract-2991230-20261221",
-      "headline": "Fred VanVleet: contract future",
+      "headline": "Fred VanVleet and Gary Trent Jr.: contract future",
       "primaryClaimId": "mv-8f8f2c2416e69219",
       "claimIds": [
-        "mv-8f8f2c2416e69219"
+        "mv-8f8f2c2416e69219",
+        "mv-nba-tx-9c06d46d1a370c91"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "completed",
       "firstSeenAt": "2026-12-21T12:22:42.000Z",
-      "lastMeaningfulAt": "2026-12-21T12:22:42.000Z",
+      "lastMeaningfulAt": "2026-12-25T12:00:00.000Z",
       "linkedPlayerIds": [
-        "2991230"
+        "2991230",
+        "4277843"
       ],
       "linkedTeamIds": [
-        "10"
+        "10",
+        "22"
       ]
     },
     {
@@ -4698,6 +4702,26 @@
       ],
       "linkedTeamIds": [
         "26"
+      ]
+    },
+    {
+      "id": "mv-trade-4277843-20261223",
+      "headline": "Gary Trent Jr.: trade talk",
+      "primaryClaimId": "mv-f3bebffd388d1b77",
+      "claimIds": [
+        "mv-f3bebffd388d1b77"
+      ],
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-23T15:30:23.000Z",
+      "lastMeaningfulAt": "2026-12-23T15:30:23.000Z",
+      "linkedPlayerIds": [
+        "4277843"
+      ],
+      "linkedTeamIds": [
+        "7",
+        "15",
+        "22"
       ]
     },
     {
@@ -26054,7 +26078,8 @@
       "sourceLabel": "RealGM",
       "sourceUrl": "https://basketball.realgm.com/wiretap/289034/NBPA-President-Fred-VanVleet-Calls-Gary-Trent-Jr-Contract-Ruling-A-Slippery-Slope",
       "playerIds": [
-        "2991230"
+        "2991230",
+        "4277843"
       ],
       "teamIds": [],
       "isOriginal": true
@@ -27167,6 +27192,27 @@
       "isOriginal": false
     },
     {
+      "id": "mv-f3bebffd388d1b77",
+      "clusterId": "mv-trade-4277843-20261223",
+      "summary": "NBA rumors: Bucks’ Gary Trent Jr. punishment makes Nuggets trade decision even more baffling",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-23T15:30:23.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-rumors-bucks-gary-trent-jr-punishment-makes-nuggets-trade-decision-even-more-baffling",
+      "playerIds": [
+        "4277843"
+      ],
+      "teamIds": [
+        "7",
+        "15"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-092915d8752aee3e",
       "clusterId": "mv-trade-6442-20261001",
       "summary": "Celtics Reportedly Traded Jaylen Brown To Avoid Locker Room Tension With Jayson Tatum",
@@ -27823,6 +27869,28 @@
         "20"
       ],
       "isOriginal": true
+    },
+    {
+      "id": "mv-122410b2ff85b9f2",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "NBA Rumors: Update on Trade Talks Between Sacramento Kings, Brooklyn Nets on Julius Randle-Domantas Swap",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-26T20:07:05.000Z",
+      "sourceId": "outlet:sportsnaut",
+      "sourceLabel": "Sportsnaut",
+      "sourceUrl": "https://sportsnaut.com/nba/nba-trade-rumors-sacramento-kings-julius-randle-domantas-sabonis",
+      "playerIds": [
+        "3064514"
+      ],
+      "teamIds": [
+        "17",
+        "23"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
     },
     {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
@@ -28855,6 +28923,26 @@
       "isOriginal": true
     },
     {
+      "id": "mv-nba-tx-9c06d46d1a370c91",
+      "clusterId": "mv-contract-2991230-20261221",
+      "summary": "Signed guard Gary Trent Jr. to a Rest-of-Season Contract.",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "4277843"
+      ],
+      "teamIds": [
+        "22"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-nba-tx-f528b60b36bb502b",
       "clusterId": "mv-tx-nba-tx-f528b60b36bb502b",
       "summary": "Acquired guard Kam Jones and draft consideration from Indiana Pacers.",
@@ -29806,7 +29894,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -29844,7 +29932,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -29853,7 +29941,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -29871,7 +29959,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -29889,7 +29977,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -29897,7 +29985,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -29917,7 +30005,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -29929,7 +30017,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -29937,7 +30025,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -29959,7 +30047,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -29967,7 +30055,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -29975,7 +30063,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -29983,7 +30071,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -29992,7 +30080,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -30002,7 +30090,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -30021,7 +30109,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -30029,7 +30117,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -30084,7 +30172,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -30092,7 +30180,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -30123,7 +30211,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -30151,7 +30239,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -30159,7 +30247,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -30177,7 +30265,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -30186,7 +30274,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-26T16:42:53.131Z"
+      "resolvedAt": "2026-12-26T20:13:47.545Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
@@ -30379,6 +30467,17 @@
       "resolvedAt": "2026-12-17T12:00:00.000Z",
       "transactionRef": "espn-tx-d2f7823aa7d1760e",
       "note": "Traded to the Clippers before a new deal with the Nuggets.",
+      "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-contract-2991230-20261221",
+      "playerIds": [
+        "2991230",
+        "4277843"
+      ],
+      "outcome": "materialized",
+      "resolvedAt": "2026-12-25T12:00:00.000Z",
+      "transactionRef": "nba-tx-9c06d46d1a370c91",
       "suppressTradeSpeculation": false
     },
     {
