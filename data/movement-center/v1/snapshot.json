@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-27",
+    "snapshotDate": "2026-12-28",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-27T20:44:58.797Z",
-    "rosterPlayerCount": 510,
-    "headlinesScanned": 30488,
-    "latestHeadlineAt": "2026-12-27T20:30:00.000Z",
+    "builtAt": "2026-12-28T21:11:19.082Z",
+    "rosterPlayerCount": 509,
+    "headlinesScanned": 30866,
+    "latestHeadlineAt": "2026-12-28T21:09:52.000Z",
     "latestTransactionDate": "2026-12-26",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -68,7 +68,7 @@
     },
     "outlet:the-athletic": {
       "label": "The Athletic",
-      "credibility": 12
+      "credibility": 24
     },
     "outlet:sportsnaut": {
       "label": "Sportsnaut",
@@ -76,7 +76,7 @@
     },
     "outlet:realgm": {
       "label": "RealGM",
-      "credibility": 8
+      "credibility": 16
     },
     "outlet:nbc-sports-bay-area": {
       "label": "NBC Sports Bay Area",
@@ -116,7 +116,7 @@
     },
     "outlet:heavy": {
       "label": "Heavy",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:malika-andrews": {
       "label": "Malika Andrews (ESPN)",
@@ -152,7 +152,7 @@
     },
     "outlet:sporting-news": {
       "label": "Sporting News",
-      "credibility": 12
+      "credibility": 16
     },
     "reporter:bobby-marks-speaking": {
       "label": "Bobby Marks. Speaking (ESPN)",
@@ -627,12 +627,13 @@
         "mv-55f7cc1e36d580cf",
         "mv-fb60f94484086e75",
         "mv-d5beff3855a459c4",
-        "mv-6d93b496c47f3d5c"
+        "mv-6d93b496c47f3d5c",
+        "mv-65e49fd49099b90b"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-09-26T13:03:20.000Z",
-      "lastMeaningfulAt": "2026-12-22T19:32:48.000Z",
+      "lastMeaningfulAt": "2026-12-27T21:14:17.000Z",
       "linkedPlayerIds": [
         "3062679",
         "3136195",
@@ -931,12 +932,19 @@
         "mv-1caf041870d361bb",
         "mv-883f9906261cbd76",
         "mv-485865f341bdbf1f",
-        "mv-6535e4663d52fc0c"
+        "mv-6535e4663d52fc0c",
+        "mv-f534dc4fb747f08f",
+        "mv-3ba43ce1cbd49c0b",
+        "mv-46cc10716d4f01a4",
+        "mv-2c38447b1348790e",
+        "mv-ab603ddd5dcb6785",
+        "mv-ffe47a0136feccab",
+        "mv-6afd8e943cb8bc0a"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-27T11:46:00.000Z",
+      "lastMeaningfulAt": "2026-12-28T17:55:32.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1251,7 +1259,7 @@
     },
     {
       "id": "mv-contract-4683692-20261006",
-      "headline": "Cason Wallace, Karl-Anthony Towns and others: extension talks",
+      "headline": "Cason Wallace, Karl-Anthony Towns and others: extension talks with the Knicks",
       "primaryClaimId": "mv-abb18f46843d904e",
       "claimIds": [
         "mv-d46db2f4a349df07",
@@ -1322,6 +1330,8 @@
         "mv-fa85cabf5c02b6c0",
         "mv-3520a169afeec7df",
         "mv-7be1c9f212d88939",
+        "mv-f8c99649a4d43068",
+        "mv-332df6a21e65aafa",
         "mv-espn-tx-34855363e48984d2"
       ],
       "evidenceClass": "reported",
@@ -1611,7 +1621,7 @@
     {
       "id": "mv-trade-4432816-20261013",
       "headline": "LaMelo Ball, Julius Randle and others: trade talk",
-      "primaryClaimId": "mv-2c2be02e8dff6fd9",
+      "primaryClaimId": "mv-657904a2c9364c8c",
       "claimIds": [
         "mv-9d063012845160d0",
         "mv-bed5ef87d7e300f5",
@@ -1752,6 +1762,9 @@
         "mv-f2c557ec43c77bc0",
         "mv-28ad63d2c098b92a",
         "mv-2c2be02e8dff6fd9",
+        "mv-1414b8cbf4727333",
+        "mv-657904a2c9364c8c",
+        "mv-1051487690477999",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -2492,7 +2505,7 @@
         "mv-33a651afb6bbf681"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-29T20:38:01.000Z",
       "lastMeaningfulAt": "2026-10-29T20:38:01.000Z",
       "linkedPlayerIds": [
@@ -2686,7 +2699,7 @@
     {
       "id": "mv-trade-2595516-20261101",
       "headline": "Norman Powell, Lauri Markkanen and others: trade talk",
-      "primaryClaimId": "mv-54387b15990a4db5",
+      "primaryClaimId": "mv-5fd90e631be1ee5f",
       "claimIds": [
         "mv-53c734b5259d58ad",
         "mv-17c1f682c46b7cf5",
@@ -2711,12 +2724,17 @@
         "mv-96c25bd1f5797dac",
         "mv-07c4ac337f06c932",
         "mv-54387b15990a4db5",
-        "mv-9094f456ab5cd505"
+        "mv-9094f456ab5cd505",
+        "mv-e852b09da92dfb1b",
+        "mv-060e08fd73e62798",
+        "mv-ddec4ebbf872adcb",
+        "mv-41def7271ace53aa",
+        "mv-5fd90e631be1ee5f"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-01T13:58:47.000Z",
-      "lastMeaningfulAt": "2026-12-25T06:53:58.000Z",
+      "lastMeaningfulAt": "2026-12-28T15:12:53.000Z",
       "linkedPlayerIds": [
         "2595516",
         "4066336",
@@ -2729,7 +2747,9 @@
         "4",
         "15",
         "3",
-        "26"
+        "26",
+        "11",
+        "12"
       ]
     },
     {
@@ -3266,12 +3286,13 @@
         "mv-cebab99b13d29c81",
         "mv-a4ab395f6679d7ce",
         "mv-9a97e9b99dd95878",
-        "mv-b2203cd10d0859e0"
+        "mv-b2203cd10d0859e0",
+        "mv-e4e3f0f411702857"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T14:18:45.000Z",
-      "lastMeaningfulAt": "2026-12-11T19:28:00.000Z",
+      "lastMeaningfulAt": "2026-12-28T16:02:56.000Z",
       "linkedPlayerIds": [
         "4396993"
       ],
@@ -3298,9 +3319,6 @@
         "mv-9d2b44821c343094",
         "mv-33d91df1e08f1594",
         "mv-621c008d155fb65a",
-        "mv-97283147c1c70047",
-        "mv-9f10657355bd12ab",
-        "mv-c5367da92d7270e9",
         "mv-122410b2ff85b9f2"
       ],
       "evidenceClass": "reported",
@@ -3312,7 +3330,6 @@
         "3155942",
         "5142620",
         "4066262",
-        "3978",
         "3064514"
       ],
       "linkedTeamIds": [
@@ -4749,6 +4766,43 @@
       ],
       "linkedTeamIds": [
         "8"
+      ]
+    },
+    {
+      "id": "mv-trade-4683021-20261227",
+      "headline": "Deni Avdija: trade talk",
+      "primaryClaimId": "mv-432f0ac188252a9f",
+      "claimIds": [
+        "mv-432f0ac188252a9f"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-27T23:19:09.000Z",
+      "lastMeaningfulAt": "2026-12-27T23:19:09.000Z",
+      "linkedPlayerIds": [
+        "4683021"
+      ],
+      "linkedTeamIds": [
+        "27",
+        "22"
+      ]
+    },
+    {
+      "id": "mv-trade-4432808-20261228",
+      "headline": "James Wiseman: trade talk",
+      "primaryClaimId": "mv-49ef882bb8bd0c8b",
+      "claimIds": [
+        "mv-49ef882bb8bd0c8b"
+      ],
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-28T12:35:16.000Z",
+      "lastMeaningfulAt": "2026-12-28T12:35:16.000Z",
+      "linkedPlayerIds": [
+        "4432808"
+      ],
+      "linkedTeamIds": [
+        "18"
       ]
     },
     {
@@ -26978,7 +27032,6 @@
       "sourceLabel": "Heavy",
       "sourceUrl": "https://heavy.com/sports/nba/denver-nuggets/zach-lavine-demar-derozan/",
       "playerIds": [
-        "3978",
         "3064440"
       ],
       "teamIds": [
@@ -27383,27 +27436,6 @@
       "isOriginal": false
     },
     {
-      "id": "mv-97283147c1c70047",
-      "clusterId": "mv-trade-3064440-20261117",
-      "summary": "DeMar DeRozan Takes Drastic Step Amid Nuggets Trade Rumors",
-      "claimType": "trade_interest",
-      "evidenceClass": "reported",
-      "state": "unresolved",
-      "provenanceKind": "cites_report",
-      "publishedAt": "2026-12-24T18:17:21.000Z",
-      "sourceId": "reporter:chris-haynes",
-      "sourceLabel": "EssentiallySports, citing Chris Haynes (NBA on Prime)",
-      "reporterLabel": "Chris Haynes",
-      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-demar-derozan-takes-drastic-step-amid-denver-nuggets-trade-rumors/",
-      "playerIds": [
-        "3978"
-      ],
-      "teamIds": [
-        "7"
-      ],
-      "isOriginal": false
-    },
-    {
       "id": "mv-b0a6ecc2068443fe",
       "clusterId": "mv-contract-4683692-20261006",
       "summary": "Karl-Anthony Towns, Knicks reportedly agree to 4-year, $220 million contract extension",
@@ -27611,27 +27643,6 @@
       ],
       "isOriginal": false,
       "negotiationSpecificity": "offer"
-    },
-    {
-      "id": "mv-9f10657355bd12ab",
-      "clusterId": "mv-trade-3064440-20261117",
-      "summary": "DeMar DeRozan Away From Nuggets As Trade Or Release Explored",
-      "claimType": "trade_interest",
-      "evidenceClass": "reported",
-      "state": "unresolved",
-      "provenanceKind": "cites_report",
-      "publishedAt": "2026-12-25T02:13:34.000Z",
-      "sourceId": "reporter:shams-charania-the",
-      "sourceLabel": "RealGM, citing Shams Charania. The (ESPN)",
-      "reporterLabel": "Shams Charania. The, Shams Charania",
-      "sourceUrl": "https://basketball.realgm.com/wiretap/289101/DeMar-DeRozan-Away-From-Nuggets-As-Trade-Or-Release-Explored",
-      "playerIds": [
-        "3978"
-      ],
-      "teamIds": [
-        "7"
-      ],
-      "isOriginal": false
     },
     {
       "id": "mv-64977fa9e962f25e",
@@ -27857,26 +27868,6 @@
       "isOriginal": true
     },
     {
-      "id": "mv-c5367da92d7270e9",
-      "clusterId": "mv-trade-3064440-20261117",
-      "summary": "Nuggets Coach Pushes Back on DeMar DeRozan Report Amid Trade Buzz",
-      "claimType": "trade_interest",
-      "evidenceClass": "reported",
-      "state": "unresolved",
-      "provenanceKind": "cites_report",
-      "publishedAt": "2026-12-26T04:11:54.000Z",
-      "sourceId": "outlet:heavy",
-      "sourceLabel": "Heavy",
-      "sourceUrl": "https://heavy.com/sports/nba/denver-nuggets/nuggets-david-adelman-demar-derozan-trade-report/",
-      "playerIds": [
-        "3978"
-      ],
-      "teamIds": [
-        "7"
-      ],
-      "isOriginal": false
-    },
-    {
       "id": "mv-883f9906261cbd76",
       "clusterId": "mv-trade-6442-20261001",
       "summary": "“It’s a Condition of His Contract”: Ex-ESPN Host Bullishly Asserts LeBron James’ Sixers Influence Amid Joel Embiid Trade Rumors",
@@ -28079,6 +28070,438 @@
       ],
       "teamIds": [
         "8"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-65e49fd49099b90b",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Josh Hart Delivers Strong Response Amid Reports That Knicks May Trade Him Before Deadline",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-27T21:14:17.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/new-york-knicks/josh-hart-delivers-strong-response-amid-reports-that-knicks-may-trade-him-before-deadline/",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-f534dc4fb747f08f",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Celtics ‘Most Aggressive’ Trade Package for Anthony Davis Revealed Amid New Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-27T22:01:08.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-aggressive-anthony-davis-trade-package/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-432f0ac188252a9f",
+      "clusterId": "mv-trade-4683021-20261227",
+      "summary": "Hall Of Famer Says Wizards Shouldn’t Regret Trading Deni Avdija",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-27T23:19:09.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/washington-wizards/hall-of-famer-says-wizards-shouldnt-regret-trading-deni-avdija/",
+      "playerIds": [
+        "4683021"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-f8c99649a4d43068",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Is Josh Hart next for a Knicks extension? 'Hopefully, we can figure something out'",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-27T23:30:44.000Z",
+      "sourceId": "outlet:the-athletic",
+      "sourceLabel": "The Athletic",
+      "sourceUrl": "https://www.nytimes.com/athletic/7892705/2026/12/27/knicks-josh-hart-contract-extension-nba/",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-3ba43ce1cbd49c0b",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Celtics Get Major Anthony Davis-76ers Trade News After New Report by ESPN Insider",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-28T00:44:41.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-76ers-anthony-davis-trade-espn/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2",
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-332df6a21e65aafa",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-28T02:33:56.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289122/Josh-Hart-Hopes-For-Extension-With-Knicks-Ready-To-Sacrifice-A-Little-Bit",
+      "playerIds": [
+        "3062679"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-e852b09da92dfb1b",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Jazz Not 'Discouraging' Trade Discussions Involving Lauri Markkanen",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-28T05:53:57.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "RealGM, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289125/Jazz-Not-Discouraging-Trade-Discussions-Involving-Lauri-Markkanen",
+      "playerIds": [
+        "4066336"
+      ],
+      "teamIds": [
+        "26"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-46cc10716d4f01a4",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Warriors Star Draymond Green Makes Brutally Honest Admission Amid Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-28T06:10:29.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/draymond-green-injury-trade-comments/",
+      "playerIds": [
+        "6589"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-49ef882bb8bd0c8b",
+      "clusterId": "mv-trade-4432808-20261228",
+      "summary": "Knicks’ Mike Brown Gets Honest On James Wiseman As Trade Rumors Loom",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-28T12:35:16.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/new-york-knicks/mike-brown-honest-james-wiseman-trade-rumors-loom/",
+      "playerIds": [
+        "4432808"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-2c38447b1348790e",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Draymond Green Makes Feelings Clear on Warriors Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-28T12:55:50.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/draymond-green-feelings-warriors-trade-rumors/",
+      "playerIds": [
+        "6589"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-060e08fd73e62798",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Jazz are listening to Lauri Markkanen trade calls",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-28T14:16:49.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "TalkBasket, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://www.talkbasket.net/236815-jazz-are-listening-to-lauri-markkanen-trade-calls",
+      "playerIds": [
+        "4066336"
+      ],
+      "teamIds": [
+        "26"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-ddec4ebbf872adcb",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "NBA Trade Rumors: Jazz’s Stance On Lauri Markkanen, Clippers Shopping Two Veterans, Pacers Seeking Upgrades",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-28T14:21:25.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/utah-jazz/nba-trade-rumors-jazzs-stance-lauri-markkanen-clippers-shopping-two-veterans-pacers-seeking-upgrades",
+      "playerIds": [
+        "4066336"
+      ],
+      "teamIds": [
+        "11",
+        "12",
+        "26"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-41def7271ace53aa",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "NBA rumors: Lauri Markkanen trade update will catch Jazz fans’ attention",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-28T14:54:20.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "ClutchPoints, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-rumors-lauri-markkanen-trade-update-jazz-fans",
+      "playerIds": [
+        "4066336"
+      ],
+      "teamIds": [
+        "26"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-5fd90e631be1ee5f",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-28T15:12:53.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/",
+      "playerIds": [
+        "4066336"
+      ],
+      "teamIds": [
+        "26"
+      ],
+      "isOriginal": true,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-e4e3f0f411702857",
+      "clusterId": "mv-trade-4396993-20261117",
+      "summary": "Pacers rumors: What Marc Stein is hearing about trade deadline strategy with Tyrese Haliburton out again",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-28T16:02:56.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "ClutchPoints, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://clutchpoints.com/nba/indiana-pacers/pacers-rumors-what-marc-stein-hearing-trade-deadline-strategy-tyrese-haliburton-out",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [
+        "11"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-1414b8cbf4727333",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Clippers rumors: Marc Stein dumps cold water on Aaron Gordon getting flipped before trade deadline",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-28T16:06:06.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "ClutchPoints, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein",
+      "sourceUrl": "https://clutchpoints.com/nba/los-angeles-clippers/clippers-rumors-marc-stein-dumps-cold-water-aaron-gordon-flipped-trade-deadline",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "12"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-657904a2c9364c8c",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Anthony Davis ‘clean exit strategy’ revealed amid Warriors’ continued trade interest",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-28T16:37:01.000Z",
+      "sourceId": "outlet:sporting-news",
+      "sourceLabel": "Sporting News",
+      "sourceUrl": "https://www.sportingnews.com/us/nba/washington-wizards/news/anthony-davis-clean-exit-strategy-revealed-amid-warriors-continued-trade-interest/c8f7f882dc3f74bee3e1f0fe%3E",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-ab603ddd5dcb6785",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Miami Heat Get Heads-Up on Kyrie Irving Trade That’s Been “Sitting There”",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-28T16:48:41.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-miami-heat-get-heads-up-on-kyrie-irving-trade-thats-been-sitting-there/",
+      "playerIds": [
+        "6442"
+      ],
+      "teamIds": [
+        "14"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-ffe47a0136feccab",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA rumors: Heat insider reveals real trade need, and it’s not Kyrie Irving",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-28T17:49:35.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/miami-heat/nba-rumors-heat-insider-real-trade-need-not-kyrie-irving",
+      "playerIds": [
+        "6442"
+      ],
+      "teamIds": [
+        "14"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-6afd8e943cb8bc0a",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA rumors: Bill Simmons is still trying to trade Kyrie Irving to Heat",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-28T17:55:32.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-bill-simmons-is-still-trying-to-trade-kyrie-irving-to-heat",
+      "playerIds": [
+        "6442"
+      ],
+      "teamIds": [
+        "14"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-1051487690477999",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Warriors Not Trading For Naz Reid As Of Now, Insider Says",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "denied",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-28T19:26:45.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Heavy, citing Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/naz-reid-trade-denied/",
+      "playerIds": [
+        "4396971"
+      ],
+      "teamIds": [
+        "9"
       ],
       "isOriginal": false
     },
@@ -30084,7 +30507,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -30122,7 +30545,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -30131,7 +30554,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -30149,7 +30572,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -30167,7 +30590,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -30175,7 +30598,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -30195,7 +30618,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -30207,7 +30630,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -30215,7 +30638,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -30237,7 +30660,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -30245,7 +30668,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -30253,7 +30676,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -30261,7 +30684,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -30270,7 +30693,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -30280,7 +30703,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -30299,7 +30722,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -30307,7 +30730,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -30362,7 +30785,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -30370,7 +30793,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -30401,7 +30824,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -30429,7 +30852,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -30437,7 +30860,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -30455,7 +30878,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -30464,7 +30887,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-4594268-20261028",
@@ -30472,7 +30895,7 @@
         "4594268"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-27T20:44:58.797Z"
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
@@ -30490,6 +30913,14 @@
       "transactionRef": "espn-tx-c58fdf2e1fc1c354",
       "note": "Traded to the Pelicans. Reports had named the Nuggets, the Warriors, the Bulls, the Grizzlies, the Kings, the Heat or the Celtics.",
       "suppressTradeSpeculation": true
+    },
+    {
+      "clusterId": "mv-contract-5211983-20261029",
+      "playerIds": [
+        "5211983"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-28T21:11:19.082Z"
     },
     {
       "clusterId": "mv-trade-4437244-20261029",

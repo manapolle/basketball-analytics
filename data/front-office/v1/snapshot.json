@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-27",
-    "retrievedAt": "2026-12-27T20:48:56.048Z",
+    "snapshotDate": "2026-12-28",
+    "retrievedAt": "2026-12-28T21:20:48.305Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "911eead2bb342128a82e98fd77e6a7eb995acb6854300d4861f319d59e422b6b",
+    "sourceHash": "5074c27b95b593abbf2a8493bcb694d2d66832babd0cdfebb539108981c90fa1",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -3009,29 +3009,6 @@
             "href": "/players/1628963"
           },
           {
-            "playerId": "201942",
-            "playerName": "DeMar DeRozan",
-            "age": null,
-            "contractId": "cy-201942-2026",
-            "contractType": "UNKNOWN",
-            "years": [
-              {
-                "contractId": "cy-201942-2026",
-                "playerId": "201942",
-                "franchiseId": "7",
-                "season": "2026-27",
-                "salary": 2449421,
-                "capHit": 2449421,
-                "guaranteedAmount": null,
-                "guaranteeStatus": "UNKNOWN",
-                "optionType": "UNKNOWN",
-                "source": "salary-index"
-              }
-            ],
-            "guaranteedTotal": null,
-            "href": "/players/201942"
-          },
-          {
             "playerId": "1626145",
             "playerName": "Tyus Jones",
             "age": null,
@@ -3173,12 +3150,12 @@
         "futureCommitments": [
           {
             "season": "2026-27",
-            "totalSalaryDollars": 212147152,
-            "playersUnderContract": 17
+            "totalSalaryDollars": 209697731,
+            "playersUnderContract": 16
           }
         ],
-        "playerSalaryCommitments": 212147152,
-        "playersWithSalary": 17,
+        "playerSalaryCommitments": 209697731,
+        "playersWithSalary": 16,
         "playersWithoutSalary": 1
       },
       "draftAssets": {
@@ -13560,8 +13537,8 @@
     "salaryNullAsZero": 0,
     "teamsWithPayroll": 30,
     "teamsWithContracts": 30,
-    "playersWithSalary": 477,
-    "unmatchedSalaryNames": 19,
+    "playersWithSalary": 476,
+    "unmatchedSalaryNames": 20,
     "draftAssetsStructured": 0
   }
 }
