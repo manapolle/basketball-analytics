@@ -3,13 +3,13 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-28",
+    "snapshotDate": "2026-12-29",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-28T21:11:19.082Z",
+    "builtAt": "2026-12-29T00:43:10.946Z",
     "rosterPlayerCount": 509,
-    "headlinesScanned": 30866,
-    "latestHeadlineAt": "2026-12-28T21:09:52.000Z",
-    "latestTransactionDate": "2026-12-26",
+    "headlinesScanned": 30944,
+    "latestHeadlineAt": "2026-12-29T00:37:34.000Z",
+    "latestTransactionDate": "2026-12-28",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
       "Basketball News",
@@ -1332,6 +1332,7 @@
         "mv-7be1c9f212d88939",
         "mv-f8c99649a4d43068",
         "mv-332df6a21e65aafa",
+        "mv-3286a8d49f2124c5",
         "mv-espn-tx-34855363e48984d2"
       ],
       "evidenceClass": "reported",
@@ -4417,12 +4418,14 @@
         "mv-af4aa6026e709734",
         "mv-711df4adbee1fafe",
         "mv-da01edc043d74814",
-        "mv-3714371ed1865110"
+        "mv-3714371ed1865110",
+        "mv-66edf5c5ed121752",
+        "mv-39c209d2363f8c2e"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-17T13:07:55.000Z",
-      "lastMeaningfulAt": "2026-12-27T00:49:24.000Z",
+      "lastMeaningfulAt": "2026-12-29T00:18:46.000Z",
       "linkedPlayerIds": [
         "3934719",
         "4396971"
@@ -4430,6 +4433,8 @@
       "linkedTeamIds": [
         "18",
         "13",
+        "24",
+        "10",
         "30"
       ]
     },
@@ -4803,6 +4808,25 @@
       ],
       "linkedTeamIds": [
         "18"
+      ]
+    },
+    {
+      "id": "mv-contract-5107199-20261228",
+      "headline": "Daniss Jenkins: contract future with the Bucks",
+      "primaryClaimId": "mv-f08d3b9f71adeb02",
+      "claimIds": [
+        "mv-f08d3b9f71adeb02"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-28T21:47:05.000Z",
+      "lastMeaningfulAt": "2026-12-28T21:47:05.000Z",
+      "linkedPlayerIds": [
+        "5107199"
+      ],
+      "linkedTeamIds": [
+        "15",
+        "8"
       ]
     },
     {
@@ -28506,6 +28530,89 @@
       "isOriginal": false
     },
     {
+      "id": "mv-f08d3b9f71adeb02",
+      "clusterId": "mv-contract-5107199-20261228",
+      "summary": "Terminating Trent's contract was 'best decision' for Bucks, Jenkins says",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-28T21:47:05.000Z",
+      "sourceId": "outlet:espn",
+      "sourceLabel": "ESPN",
+      "sourceUrl": "https://www.espn.com/nba/story/_/id/50895377/releasing-trent-best-interests-bucks-jenkins-says",
+      "playerIds": [
+        "5107199"
+      ],
+      "teamIds": [
+        "15"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-3286a8d49f2124c5",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Brian Windhorst explains why Knicks got let off the hook with Karl-Anthony Towns extension",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-28T22:00:21.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "ClutchPoints, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://clutchpoints.com/nba/new-york-knicks/knicks-news-brian-windhorst-explains-why-let-off-hook-karl-anthony-towns-extension",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-66edf5c5ed121752",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "Knicks Land Spurs’ Projected Star-Studded Trade Package for OG Anunoby Amid Insider Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-29T00:09:12.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/new-york-knicks/knicks-spurs-trade-package-anunoby-report/",
+      "playerIds": [
+        "3934719"
+      ],
+      "teamIds": [
+        "18",
+        "24"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-39c209d2363f8c2e",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "Rockets Linked To Dream OG Anunoby Trade With Knicks",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-29T00:18:46.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/houston-rockets/rockets-linked-og-anunoby-trade-knicks/",
+      "playerIds": [
+        "3934719"
+      ],
+      "teamIds": [
+        "10",
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -30507,7 +30614,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -30545,7 +30652,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -30554,7 +30661,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -30572,7 +30679,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -30590,7 +30697,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -30598,7 +30705,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -30618,7 +30725,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -30630,7 +30737,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -30638,7 +30745,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -30660,7 +30767,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -30668,7 +30775,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -30676,7 +30783,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -30684,7 +30791,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -30693,7 +30800,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -30703,7 +30810,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -30722,7 +30829,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -30730,7 +30837,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -30785,7 +30892,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -30793,7 +30900,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -30824,7 +30931,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -30852,7 +30959,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -30860,7 +30967,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -30878,7 +30985,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -30887,7 +30994,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-4594268-20261028",
@@ -30895,7 +31002,7 @@
         "4594268"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
@@ -30920,7 +31027,7 @@
         "5211983"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-28T21:11:19.082Z"
+      "resolvedAt": "2026-12-29T00:43:10.946Z"
     },
     {
       "clusterId": "mv-trade-4437244-20261029",
