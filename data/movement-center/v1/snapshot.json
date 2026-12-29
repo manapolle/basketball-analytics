@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-29",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-29T00:43:10.946Z",
+    "builtAt": "2026-12-29T18:22:30.979Z",
     "rosterPlayerCount": 509,
-    "headlinesScanned": 30944,
-    "latestHeadlineAt": "2026-12-29T00:37:34.000Z",
+    "headlinesScanned": 31238,
+    "latestHeadlineAt": "2026-12-29T18:20:49.000Z",
     "latestTransactionDate": "2026-12-28",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -76,7 +76,7 @@
     },
     "outlet:realgm": {
       "label": "RealGM",
-      "credibility": 16
+      "credibility": 8
     },
     "outlet:nbc-sports-bay-area": {
       "label": "NBC Sports Bay Area",
@@ -1766,6 +1766,9 @@
         "mv-1414b8cbf4727333",
         "mv-657904a2c9364c8c",
         "mv-1051487690477999",
+        "mv-9fa346044cab0a7a",
+        "mv-683e57f8a153ac0d",
+        "mv-134c8dba80fd37aa",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -2149,19 +2152,22 @@
     },
     {
       "id": "mv-trade-4712849-20261019",
-      "headline": "Anthony Black: trade talk",
-      "primaryClaimId": "mv-aa986d46cdeceef4",
+      "headline": "Anthony Black and Jalen Suggs: trade talk",
+      "primaryClaimId": "mv-d52a5da3cea53ca0",
       "claimIds": [
         "mv-4cf191b1abd8beee",
         "mv-7a0f14456f96051b",
-        "mv-aa986d46cdeceef4"
+        "mv-aa986d46cdeceef4",
+        "mv-ccce2ad57502cf4e",
+        "mv-d52a5da3cea53ca0"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-19T13:02:48.000Z",
-      "lastMeaningfulAt": "2026-12-10T13:17:11.000Z",
+      "lastMeaningfulAt": "2026-12-29T16:17:45.000Z",
       "linkedPlayerIds": [
-        "4712849"
+        "4712849",
+        "4432165"
       ],
       "linkedTeamIds": [
         "19"
@@ -2582,7 +2588,7 @@
         "mv-909bec937ec8a8ee"
       ],
       "evidenceClass": "rumored",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-30T01:24:09.000Z",
       "lastMeaningfulAt": "2026-10-30T01:24:09.000Z",
       "linkedPlayerIds": [
@@ -2601,7 +2607,7 @@
         "mv-d6cae18b7fd839f0"
       ],
       "evidenceClass": "rumored",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-30T15:52:45.000Z",
       "lastMeaningfulAt": "2026-10-30T15:52:45.000Z",
       "linkedPlayerIds": [
@@ -3170,6 +3176,7 @@
         "mv-5cae999e03998d3d",
         "mv-05fb40e820fd8b22",
         "mv-db17f8c19e0a3e2e",
+        "mv-fe1ac6183815be53",
         "mv-espn-tx-7d353f4b645bcff3~mv-trade-3907497-20261113",
         "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3907497-20261113"
       ],
@@ -3288,17 +3295,19 @@
         "mv-a4ab395f6679d7ce",
         "mv-9a97e9b99dd95878",
         "mv-b2203cd10d0859e0",
-        "mv-e4e3f0f411702857"
+        "mv-e4e3f0f411702857",
+        "mv-0ea2a0469ff0efce"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T14:18:45.000Z",
-      "lastMeaningfulAt": "2026-12-28T16:02:56.000Z",
+      "lastMeaningfulAt": "2026-12-29T15:58:14.000Z",
       "linkedPlayerIds": [
         "4396993"
       ],
       "linkedTeamIds": [
-        "11"
+        "11",
+        "14"
       ]
     },
     {
@@ -4827,6 +4836,27 @@
       "linkedTeamIds": [
         "15",
         "8"
+      ]
+    },
+    {
+      "id": "mv-trade-4396909-20261229",
+      "headline": "Aaron Nesmith: trade talk",
+      "primaryClaimId": "mv-cd71618956ca979e",
+      "claimIds": [
+        "mv-8ae01ed147ac3f87",
+        "mv-29fed83ebe8e9ffe",
+        "mv-cd71618956ca979e"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-29T13:49:33.000Z",
+      "lastMeaningfulAt": "2026-12-29T15:01:30.000Z",
+      "linkedPlayerIds": [
+        "4396909"
+      ],
+      "linkedTeamIds": [
+        "14",
+        "11"
       ]
     },
     {
@@ -28613,6 +28643,216 @@
       "isOriginal": false
     },
     {
+      "id": "mv-9fa346044cab0a7a",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Celtics Receive Anthony Davis-76ers Trade News After New Insider Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-29T13:31:26.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-anthony-davis-76ers-trade-report/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "2",
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-8ae01ed147ac3f87",
+      "clusterId": "mv-trade-4396909-20261229",
+      "summary": "Heat Have Shown Interest In Aaron Nesmith",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-29T13:49:33.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289141/Heat-Have-Shown-Interest-In-Aaron-Nesmith",
+      "playerIds": [
+        "4396909"
+      ],
+      "teamIds": [
+        "14"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-fe1ac6183815be53",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns rumors: Why Dillon Brooks is suddenly on trade watch",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-29T14:27:40.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/phoenix-suns/suns-rumors-why-dillon-brooks-trade-watch",
+      "playerIds": [
+        "3155526"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-29fed83ebe8e9ffe",
+      "clusterId": "mv-trade-4396909-20261229",
+      "summary": "Heat Have Interest In Pacers’ Aaron Nesmith",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-29T14:41:28.000Z",
+      "sourceId": "reporter:sam-amick",
+      "sourceLabel": "Hoops Rumors, citing Sam Amick (The Athletic)",
+      "reporterLabel": "Sam Amick",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/heat-have-interest-in-pacers-aaron-nesmith.html",
+      "playerIds": [
+        "4396909"
+      ],
+      "teamIds": [
+        "11",
+        "14"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-683e57f8a153ac0d",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Clippers’ Aaron Gordon Open to Another Trade With One Preference: Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-29T14:54:39.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-clippers/clippers-aaron-gordon-trade-preference/",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "12"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-cd71618956ca979e",
+      "clusterId": "mv-trade-4396909-20261229",
+      "summary": "Heat show interest in Aaron Nesmith",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-29T15:01:30.000Z",
+      "sourceId": "reporter:sam-amick",
+      "sourceLabel": "TalkBasket, citing Sam Amick (The Athletic)",
+      "reporterLabel": "Sam Amick",
+      "sourceUrl": "https://www.talkbasket.net/236964-heat-show-interest-in-aaron-nesmith",
+      "playerIds": [
+        "4396909"
+      ],
+      "teamIds": [
+        "14"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-ccce2ad57502cf4e",
+      "clusterId": "mv-trade-4712849-20261019",
+      "summary": "Anthony Black, Jalen Suggs draw trade interest",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-29T15:11:58.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/236969-anthony-black-jalen-suggs-draw-trade-interest",
+      "playerIds": [
+        "4432165",
+        "4712849"
+      ],
+      "teamIds": [],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-0ea2a0469ff0efce",
+      "clusterId": "mv-trade-4396993-20261117",
+      "summary": "NBA rumors: Heat targeting Pacers for trade with Tyrese Haliburton out",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-29T15:58:14.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-heat-target-pacers-trade-aaron-nesmith-tyrese-haliburton",
+      "playerIds": [
+        "4396993"
+      ],
+      "teamIds": [
+        "11",
+        "14"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-134c8dba80fd37aa",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Clippers rumors: Aaron Gordon’s desire for LA to trade him to playoff team met with harsh reality",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-29T16:02:57.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/los-angeles-clippers/clippers-rumors-aaron-gordon-request-la-trade-playoff-team-reality",
+      "playerIds": [
+        "3064290"
+      ],
+      "teamIds": [
+        "12"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-d52a5da3cea53ca0",
+      "clusterId": "mv-trade-4712849-20261019",
+      "summary": "Magic rumors: ‘Something’s gotta give’ at trade deadline, and that’s likely Anthony Black or Jalen Suggs",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-29T16:17:45.000Z",
+      "sourceId": "reporter:sam-amick",
+      "sourceLabel": "ClutchPoints, citing Sam Amick (The Athletic)",
+      "reporterLabel": "Sam Amick",
+      "sourceUrl": "https://clutchpoints.com/nba/orlando-magic/magic-rumors-somethings-gotta-give-at-trade-deadline-and-thats-likely-anthony-black-jalen-suggs",
+      "playerIds": [
+        "4432165",
+        "4712849"
+      ],
+      "teamIds": [
+        "19"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -30614,7 +30854,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -30652,7 +30892,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -30661,7 +30901,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -30679,7 +30919,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -30697,7 +30937,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -30705,7 +30945,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -30725,7 +30965,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -30737,7 +30977,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -30745,7 +30985,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -30767,7 +31007,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -30775,7 +31015,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -30783,7 +31023,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -30791,7 +31031,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -30800,7 +31040,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -30810,7 +31050,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -30829,7 +31069,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -30837,7 +31077,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -30892,7 +31132,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -30900,7 +31140,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -30931,7 +31171,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -30959,7 +31199,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -30967,7 +31207,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -30985,7 +31225,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -30994,7 +31234,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4594268-20261028",
@@ -31002,7 +31242,7 @@
         "4594268"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
@@ -31027,7 +31267,7 @@
         "5211983"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-29T00:43:10.946Z"
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4437244-20261029",
@@ -31038,6 +31278,22 @@
       "resolvedAt": "2026-12-03T12:00:00.000Z",
       "transactionRef": "espn-tx-c58fdf2e1fc1c354",
       "suppressTradeSpeculation": true
+    },
+    {
+      "clusterId": "mv-trade-3907387-20261030",
+      "playerIds": [
+        "3907387"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
+    },
+    {
+      "clusterId": "mv-trade-2991230-20261030",
+      "playerIds": [
+        "2991230"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-29T18:22:30.979Z"
     },
     {
       "clusterId": "mv-trade-4397688-20261030",

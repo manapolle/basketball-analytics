@@ -2,7 +2,7 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-29T00:41:59.934Z",
+  "fetchedAt": "2026-12-29T18:21:18.680Z",
   "apiCount": 460,
   "rows": [
     {
@@ -1103,6 +1103,17 @@
         "displayName": "Orlando Magic",
         "location": "Orlando",
         "name": "Magic"
+      }
+    },
+    {
+      "date": "2026-10-05T07:00Z",
+      "description": "Waived G Isaiah Stevens.",
+      "team": {
+        "id": "4",
+        "abbreviation": "CHI",
+        "displayName": "Chicago Bulls",
+        "location": "Chicago",
+        "name": "Bulls"
       }
     },
     {
