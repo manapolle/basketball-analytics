@@ -2,7 +2,7 @@
   "meta": {
     "methodologyVersion": "p18c2-1.0",
     "snapshotDate": "2026-12-29",
-    "retrievedAt": "2026-12-29T18:31:19.949Z",
+    "retrievedAt": "2026-12-29T22:24:54.649Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -53,29 +53,6 @@
       "season": "2026-27",
       "contractRows": [
         {
-          "playerId": "203076",
-          "playerName": "Anthony Davis",
-          "age": null,
-          "contractId": "cy-203076-2026",
-          "contractType": "UNKNOWN",
-          "years": [
-            {
-              "contractId": "cy-203076-2026",
-              "playerId": "203076",
-              "franchiseId": "27",
-              "season": "2026-27",
-              "salary": 58456566,
-              "capHit": 58456566,
-              "guaranteedAmount": null,
-              "guaranteeStatus": "UNKNOWN",
-              "optionType": "UNKNOWN",
-              "source": "salary-index"
-            }
-          ],
-          "guaranteedTotal": null,
-          "href": "/players/203076"
-        },
-        {
           "playerId": "1629027",
           "playerName": "Trae Young",
           "age": null,
@@ -99,6 +76,52 @@
           "href": "/players/1629027"
         },
         {
+          "playerId": "203110",
+          "playerName": "Draymond Green",
+          "age": null,
+          "contractId": "cy-203110-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-203110-2026",
+              "playerId": "203110",
+              "franchiseId": "27",
+              "season": "2026-27",
+              "salary": 27678571,
+              "capHit": 27678571,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/203110"
+        },
+        {
+          "playerId": "204001",
+          "playerName": "Kristaps Porzingis",
+          "age": null,
+          "contractId": "cy-204001-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-204001-2026",
+              "playerId": "204001",
+              "franchiseId": "27",
+              "season": "2026-27",
+              "salary": 19512195,
+              "capHit": 19512195,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/204001"
+        },
+        {
           "playerId": "1643407",
           "playerName": "AJ Dybantsa",
           "age": null,
@@ -120,6 +143,29 @@
           ],
           "guaranteedTotal": null,
           "href": "/players/1643407"
+        },
+        {
+          "playerId": "1630541",
+          "playerName": "Moses Moody",
+          "age": null,
+          "contractId": "cy-1630541-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-1630541-2026",
+              "playerId": "1630541",
+              "franchiseId": "27",
+              "season": "2026-27",
+              "salary": 12500000,
+              "capHit": 12500000,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/1630541"
         },
         {
           "playerId": "1642259",
@@ -470,12 +516,12 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 194195153,
-          "playersUnderContract": 16
+          "totalSalaryDollars": 195429353,
+          "playersUnderContract": 18
         }
       ],
-      "playerSalaryCommitments": 194195153,
-      "playersWithSalary": 16,
+      "playerSalaryCommitments": 195429353,
+      "playersWithSalary": 18,
       "playersWithoutSalary": 2
     },
     "draftAssets": {
