@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-29",
-    "retrievedAt": "2026-12-29T22:24:54.649Z",
+    "snapshotDate": "2026-12-30",
+    "retrievedAt": "2026-12-30T18:15:55.481Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "5074c27b95b593abbf2a8493bcb694d2d66832babd0cdfebb539108981c90fa1",
+    "sourceHash": "624001d531c0af3b86be3a62b29ccb69aebb410b7a526f98b442afa1bddfd53a",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -398,6 +398,29 @@
           "href": "/players/1630560"
         },
         {
+          "playerId": "1642935",
+          "playerName": "Chucky Hepburn",
+          "age": null,
+          "contractId": "cy-1642935-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-1642935-2026",
+              "playerId": "1642935",
+              "franchiseId": "26",
+              "season": "2026-27",
+              "salary": 1366314,
+              "capHit": 1366314,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index-carry-forward"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/1642935"
+        },
+        {
           "playerId": "1631127",
           "playerName": "Harrison Ingram",
           "age": null,
@@ -442,41 +465,18 @@
           ],
           "guaranteedTotal": null,
           "href": "/players/1643265"
-        },
-        {
-          "playerId": "1641723",
-          "playerName": "Kobe Bufkin",
-          "age": null,
-          "contractId": "cy-1641723-2026",
-          "contractType": "UNKNOWN",
-          "years": [
-            {
-              "contractId": "cy-1641723-2026",
-              "playerId": "1641723",
-              "franchiseId": "26",
-              "season": "2026-27",
-              "salary": null,
-              "capHit": null,
-              "guaranteedAmount": null,
-              "guaranteeStatus": "UNKNOWN",
-              "optionType": "UNKNOWN",
-              "source": "espn-roster-no-salary"
-            }
-          ],
-          "guaranteedTotal": null,
-          "href": "/players/1641723"
         }
       ],
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 182955625,
-          "playersUnderContract": 16
+          "totalSalaryDollars": 184321939,
+          "playersUnderContract": 17
         }
       ],
-      "playerSalaryCommitments": 182955625,
-      "playersWithSalary": 16,
-      "playersWithoutSalary": 2
+      "playerSalaryCommitments": 184321939,
+      "playersWithSalary": 17,
+      "playersWithoutSalary": 1
     },
     "draftAssets": {
       "franchiseId": "26",
