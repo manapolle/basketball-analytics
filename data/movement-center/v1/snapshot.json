@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-30",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-30T18:06:06.708Z",
+    "builtAt": "2026-12-30T22:11:29.600Z",
     "rosterPlayerCount": 508,
-    "headlinesScanned": 31819,
-    "latestHeadlineAt": "2026-12-30T18:04:22.000Z",
+    "headlinesScanned": 31941,
+    "latestHeadlineAt": "2026-12-30T22:07:04.000Z",
     "latestTransactionDate": "2026-12-28",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -44,7 +44,7 @@
     },
     "outlet:cbs-sports": {
       "label": "CBS Sports",
-      "credibility": 16
+      "credibility": 12
     },
     "outlet:larry-brown-sports": {
       "label": "Larry Brown Sports",
@@ -104,7 +104,7 @@
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -1646,7 +1646,7 @@
     {
       "id": "mv-trade-4432816-20261013",
       "headline": "LaMelo Ball, Julius Randle and others: trade talk",
-      "primaryClaimId": "mv-f57e5cbae1adb764",
+      "primaryClaimId": "mv-e5d36d6a928eb824",
       "claimIds": [
         "mv-9d063012845160d0",
         "mv-bed5ef87d7e300f5",
@@ -1824,9 +1824,11 @@
         "mv-9988cbad2a836b4d",
         "mv-cfba095c042aaccd",
         "mv-79e6f31292ec5b66",
+        "mv-9cc1dd1f1e6ba912",
         "mv-d44a2bf535e1647e",
         "mv-6fd4cc1d9dbdc66d",
         "mv-582addbd9e5ba859",
+        "mv-3bd1cad62e7e9e73",
         "mv-cec1554936b3db38",
         "mv-a44328c692f51359",
         "mv-994fc9c8e0c29237",
@@ -1836,6 +1838,10 @@
         "mv-f57e5cbae1adb764",
         "mv-bc9ce06b17b9be55",
         "mv-671c0f4b5e0e836b",
+        "mv-873c09256cbe6ca1",
+        "mv-e5d36d6a928eb824",
+        "mv-16350ab7d8de8cf0",
+        "mv-ad59da91225d40c2",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -29784,6 +29790,26 @@
       "negotiationSpecificity": "contact"
     },
     {
+      "id": "mv-9cc1dd1f1e6ba912",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Steph Curry reportedly did not know about Draymond Green trade ahead of time",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-30T12:59:29.000Z",
+      "sourceId": "reporter:anthony-slater",
+      "sourceLabel": "NBC Sports Bay Area, citing Anthony Slater (ESPN)",
+      "reporterLabel": "Anthony Slater",
+      "sourceUrl": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-draymond-green-trade-report/1991939/",
+      "playerIds": [
+        "6589",
+        "3975"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
       "id": "mv-d44a2bf535e1647e",
       "clusterId": "mv-trade-4432816-20261013",
       "summary": "What are the next steps in the Anthony Davis trade?",
@@ -29843,6 +29869,27 @@
       ],
       "isOriginal": false,
       "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-3bd1cad62e7e9e73",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Shams predicts Wizards will trade or buy out Draymond Green",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Yahoo Sports, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/shams-predicts-wizards-trade-buy-140000590.html",
+      "playerIds": [
+        "6589"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
     },
     {
       "id": "mv-cec1554936b3db38",
@@ -30028,6 +30075,90 @@
       ],
       "teamIds": [
         "12"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-873c09256cbe6ca1",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "RealGM Radio: Breaking Down The Anthony Davis To The Warriors Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-30T18:30:14.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289161/RealGM-Radio-Breaking-Down-The-Anthony-Davis-To-The-Warriors-Trade",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e5d36d6a928eb824",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Warriors and Wizards Avoided “Very Muddy” Situation by Sidelining Rich Paul in Draymond Green-Anthony Davis Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-30T20:10:30.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-and-washington-wizards-avoided-very-muddy-situation-by-sidelining-rich-paul-in-draymond-green-anthony-davis-trade/",
+      "playerIds": [
+        "6583",
+        "6589"
+      ],
+      "teamIds": [
+        "9",
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-16350ab7d8de8cf0",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Wizards rumors: Why Washington felt compelled to accept Warriors’ trade offer for Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-30T21:28:32.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/washington-wizards/wizards-rumors-why-felt-compelled-accept-warriors-trade-offer-anthony-davis",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9",
+        "27"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "offer"
+    },
+    {
+      "id": "mv-ad59da91225d40c2",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-30T21:31:59.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout/",
+      "playerIds": [
+        "6589"
+      ],
+      "teamIds": [
+        "27"
       ],
       "isOriginal": false
     },
@@ -32033,7 +32164,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -32071,7 +32202,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -32080,7 +32211,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -32098,7 +32229,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -32116,7 +32247,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -32124,7 +32255,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -32144,7 +32275,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -32156,7 +32287,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -32164,7 +32295,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -32186,7 +32317,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -32194,7 +32325,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -32202,7 +32333,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -32210,7 +32341,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -32219,7 +32350,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -32229,7 +32360,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -32248,7 +32379,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -32256,7 +32387,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -32317,7 +32448,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -32325,7 +32456,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -32356,7 +32487,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -32384,7 +32515,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -32392,7 +32523,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -32410,7 +32541,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -32419,7 +32550,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4594268-20261028",
@@ -32427,7 +32558,7 @@
         "4594268"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
@@ -32452,7 +32583,7 @@
         "5211983"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4437244-20261029",
@@ -32470,7 +32601,7 @@
         "3907387"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-2991230-20261030",
@@ -32478,7 +32609,7 @@
         "2991230"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T18:06:06.708Z"
+      "resolvedAt": "2026-12-30T22:11:29.600Z"
     },
     {
       "clusterId": "mv-trade-4397688-20261030",
