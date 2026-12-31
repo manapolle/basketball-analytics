@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-30",
+    "snapshotDate": "2026-12-31",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-30T22:11:29.600Z",
+    "builtAt": "2026-12-31T18:12:56.078Z",
     "rosterPlayerCount": 508,
-    "headlinesScanned": 31941,
-    "latestHeadlineAt": "2026-12-30T22:07:04.000Z",
+    "headlinesScanned": 32248,
+    "latestHeadlineAt": "2026-12-31T17:59:34.000Z",
     "latestTransactionDate": "2026-12-28",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -76,7 +76,7 @@
     },
     "outlet:realgm": {
       "label": "RealGM",
-      "credibility": 8
+      "credibility": 16
     },
     "outlet:nbc-sports-bay-area": {
       "label": "NBC Sports Bay Area",
@@ -116,7 +116,7 @@
     },
     "outlet:heavy": {
       "label": "Heavy",
-      "credibility": 12
+      "credibility": 16
     },
     "reporter:malika-andrews": {
       "label": "Malika Andrews (ESPN)",
@@ -324,6 +324,14 @@
     },
     "reporter:anthony-slater-the": {
       "label": "Anthony Slater. The (ESPN)",
+      "credibility": 18
+    },
+    "reporter:omari-sankofa-ii": {
+      "label": "Omari Sankofa II (Detroit Free Press)",
+      "credibility": 22
+    },
+    "reporter:bill-simmons": {
+      "label": "Bill Simmons (The Ringer)",
       "credibility": 18
     },
     "ledger:nba-player-movement": {
@@ -720,7 +728,7 @@
     {
       "id": "mv-contract-6583-20260929",
       "headline": "Anthony Davis: extension talks with the Warriors",
-      "primaryClaimId": "mv-e9be94f8b860201c",
+      "primaryClaimId": "mv-996968985c8ba6c6",
       "claimIds": [
         "mv-fe22382571817f01",
         "mv-e60edd87d81db95b",
@@ -735,12 +743,13 @@
         "mv-c379da990d9a585a",
         "mv-9ef717a076417a2c",
         "mv-e9be94f8b860201c",
-        "mv-1b7aa6bee8469d69"
+        "mv-1b7aa6bee8469d69",
+        "mv-996968985c8ba6c6"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-09-29T16:09:17.000Z",
-      "lastMeaningfulAt": "2026-12-29T19:20:44.000Z",
+      "lastMeaningfulAt": "2026-12-30T22:13:27.000Z",
       "linkedPlayerIds": [
         "6583"
       ],
@@ -960,12 +969,13 @@
         "mv-2c38447b1348790e",
         "mv-ab603ddd5dcb6785",
         "mv-ffe47a0136feccab",
-        "mv-6afd8e943cb8bc0a"
+        "mv-6afd8e943cb8bc0a",
+        "mv-c2cf3897a2d038c0"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-28T17:55:32.000Z",
+      "lastMeaningfulAt": "2026-12-31T17:22:59.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1017,6 +1027,7 @@
         "24",
         "5",
         "16",
+        "3",
         "25",
         "23"
       ]
@@ -1646,7 +1657,7 @@
     {
       "id": "mv-trade-4432816-20261013",
       "headline": "LaMelo Ball, Julius Randle and others: trade talk",
-      "primaryClaimId": "mv-e5d36d6a928eb824",
+      "primaryClaimId": "mv-ab8f34f6b1d6fc6e",
       "claimIds": [
         "mv-9d063012845160d0",
         "mv-bed5ef87d7e300f5",
@@ -1842,6 +1853,20 @@
         "mv-e5d36d6a928eb824",
         "mv-16350ab7d8de8cf0",
         "mv-ad59da91225d40c2",
+        "mv-7c14a04501882e86",
+        "mv-41e4cd97be48ef50",
+        "mv-66148c0d667587d4",
+        "mv-ef4071e0821f050a",
+        "mv-e9fa78a961531dd4",
+        "mv-2843f77b25c3a9cc",
+        "mv-ab954e95412d034a",
+        "mv-7006d5eb2ff2f997",
+        "mv-f96ca7208103039a",
+        "mv-af56928a56d54356",
+        "mv-1cb8f62ac40df3fc",
+        "mv-ab8f34f6b1d6fc6e",
+        "mv-5225aebce73bc100",
+        "mv-75a65368bb8faf12",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -1880,7 +1905,9 @@
         "3102531",
         "5175737",
         "3202",
-        "4395724"
+        "4395724",
+        "3032976",
+        "5095151"
       ],
       "linkedTeamIds": [
         "16",
@@ -2788,7 +2815,7 @@
     {
       "id": "mv-trade-2595516-20261101",
       "headline": "Norman Powell, Lauri Markkanen and others: trade talk",
-      "primaryClaimId": "mv-5fd90e631be1ee5f",
+      "primaryClaimId": "mv-621f8356c992ad1f",
       "claimIds": [
         "mv-53c734b5259d58ad",
         "mv-17c1f682c46b7cf5",
@@ -2818,12 +2845,13 @@
         "mv-060e08fd73e62798",
         "mv-ddec4ebbf872adcb",
         "mv-41def7271ace53aa",
-        "mv-5fd90e631be1ee5f"
+        "mv-5fd90e631be1ee5f",
+        "mv-621f8356c992ad1f"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-01T13:58:47.000Z",
-      "lastMeaningfulAt": "2026-12-28T15:12:53.000Z",
+      "lastMeaningfulAt": "2026-12-30T22:26:50.000Z",
       "linkedPlayerIds": [
         "2595516",
         "4066336",
@@ -2884,17 +2912,19 @@
       "primaryClaimId": "mv-d6c2a1e6b18e4fe9",
       "claimIds": [
         "mv-d6c2a1e6b18e4fe9",
-        "mv-eb7916f69cc8fbb9"
+        "mv-eb7916f69cc8fbb9",
+        "mv-e4f802128b6d5a2b"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-05T00:09:21.000Z",
-      "lastMeaningfulAt": "2026-11-20T23:35:26.000Z",
+      "lastMeaningfulAt": "2026-12-31T14:28:52.000Z",
       "linkedPlayerIds": [
         "3147657"
       ],
       "linkedTeamIds": [
-        "18"
+        "18",
+        "30"
       ]
     },
     {
@@ -4852,17 +4882,19 @@
     },
     {
       "id": "mv-trade-4433621-20261227",
-      "headline": "Jalen Duren: trade talk",
-      "primaryClaimId": "mv-91f5a096fe2a936c",
+      "headline": "Jalen Duren and Ronald Holland II: trade talk",
+      "primaryClaimId": "mv-a906ee9b60bd3d92",
       "claimIds": [
-        "mv-91f5a096fe2a936c"
+        "mv-91f5a096fe2a936c",
+        "mv-a906ee9b60bd3d92"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-27T20:09:25.000Z",
-      "lastMeaningfulAt": "2026-12-27T20:09:25.000Z",
+      "lastMeaningfulAt": "2026-12-30T23:10:04.000Z",
       "linkedPlayerIds": [
-        "4433621"
+        "4433621",
+        "4683771"
       ],
       "linkedTeamIds": [
         "8"
@@ -4967,14 +4999,15 @@
     {
       "id": "mv-contract-6589-20261230",
       "headline": "Draymond Green: free agency",
-      "primaryClaimId": "mv-75a7805f2adcafc9",
+      "primaryClaimId": "mv-865f6a39aa82b113",
       "claimIds": [
-        "mv-75a7805f2adcafc9"
+        "mv-75a7805f2adcafc9",
+        "mv-865f6a39aa82b113"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-30T03:45:03.000Z",
-      "lastMeaningfulAt": "2026-12-30T03:45:03.000Z",
+      "lastMeaningfulAt": "2026-12-31T00:00:18.000Z",
       "linkedPlayerIds": [
         "6589"
       ],
@@ -4983,7 +5016,26 @@
         "8",
         "13",
         "20",
+        "24",
         "27"
+      ]
+    },
+    {
+      "id": "mv-trade-5105623-20261230",
+      "headline": "Kel'el Ware: trade talk",
+      "primaryClaimId": "mv-53531402d8abb418",
+      "claimIds": [
+        "mv-53531402d8abb418"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-30T23:43:27.000Z",
+      "lastMeaningfulAt": "2026-12-30T23:43:27.000Z",
+      "linkedPlayerIds": [
+        "5105623"
+      ],
+      "linkedTeamIds": [
+        "15"
       ]
     },
     {
@@ -30163,6 +30215,440 @@
       "isOriginal": false
     },
     {
+      "id": "mv-7c14a04501882e86",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA rumors: Why an Anthony Davis-Joel Embiid trade was never going to happen",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-30T21:49:08.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/philadelphia-76ers/nba-rumors-why-anthony-davis-joel-embiid-trade-never-going-happen",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-996968985c8ba6c6",
+      "clusterId": "mv-contract-6583-20260929",
+      "summary": "Warriors rumors: ClutchPoints insider makes $100 million Anthony Davis contract extension prediction",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "original_report",
+      "publishedAt": "2026-12-30T22:13:27.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://clutchpoints.com/nba/golden-state-warriors/warriors-rumors-clutchpoints-insider-makes-100-million-anthony-davis-contract-extension-prediction",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-621f8356c992ad1f",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Jazz ‘not actively’ looking to trade Lauri Markkanen before 2027 deadline",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-30T22:26:50.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/utah-jazz/jazz-news-utah-not-actively-looking-trade-lauri-markkanen-2027-deadline",
+      "playerIds": [
+        "4066336"
+      ],
+      "teamIds": [
+        "26"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-a906ee9b60bd3d92",
+      "clusterId": "mv-trade-4433621-20261227",
+      "summary": "Pistons Notes: Duren, Thompson, Holland, Trade Targets",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-30T23:10:04.000Z",
+      "sourceId": "reporter:omari-sankofa-ii",
+      "sourceLabel": "Hoops Rumors, citing Omari Sankofa II (Detroit Free Press)",
+      "reporterLabel": "Omari Sankofa II",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/pistons-notes-duren-holland-trade-targets.html",
+      "playerIds": [
+        "4433621",
+        "4683771"
+      ],
+      "teamIds": [
+        "8"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-53531402d8abb418",
+      "clusterId": "mv-trade-5105623-20261230",
+      "summary": "4 teams showed trade interest in Bucks’ Kel’el Ware per ClutchPoints insider",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-30T23:43:27.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/milwaukee-bucks/bucks-news-4-teams-showed-trade-interest-kelel-ware-clutchpoints-insider",
+      "playerIds": [
+        "5105623"
+      ],
+      "teamIds": [
+        "15"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-865f6a39aa82b113",
+      "clusterId": "mv-contract-6589-20261230",
+      "summary": "Draymond Green draws interest from the Spurs",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T00:00:18.000Z",
+      "sourceId": "reporter:shams-charania-the",
+      "sourceLabel": "TalkBasket, citing Shams Charania. The (ESPN)",
+      "reporterLabel": "Shams Charania. The, Shams Charania",
+      "sourceUrl": "https://www.talkbasket.net/237350-draymond-green-draws-interest-from-the-spurs",
+      "playerIds": [
+        "6589"
+      ],
+      "teamIds": [
+        "24"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-41e4cd97be48ef50",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Paolo Banchero is being linked to 1 team in trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T00:14:34.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Larry Brown Sports, citing Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://larrybrownsports.com/basketball/paolo-banchero-linked-team-trade-nets/784430",
+      "playerIds": [
+        "4432573"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-66148c0d667587d4",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Steph Curry’s feelings on the Draymond Green trade have been revealed",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T00:50:02.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Larry Brown Sports, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://larrybrownsports.com/basketball/steph-curry-feelings-draymond-green-trade/784443",
+      "playerIds": [
+        "6589",
+        "3975"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-ef4071e0821f050a",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Shams Charania Reveals Stephen Curry Was Shocked By Draymond Green Trade Decision",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T01:24:18.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Fadeaway World, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://fadeawayworld.net/nba/golden-state-warriors/shams-charania-reveals-stephen-curry-was-shocked-by-draymond-green-trade-decision",
+      "playerIds": [
+        "3975",
+        "6589"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e9fa78a961531dd4",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Wizards Reportedly Wanted 3 Timberwolves Players, Including Rudy Gobert, In Anthony Davis Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T03:25:24.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/minnesota-timberwolves/wizards-reportedly-wanted-3-timberwolves-players-including-rudy-gobert-in-anthony-davis-trade",
+      "playerIds": [
+        "6583",
+        "3032976"
+      ],
+      "teamIds": [
+        "16",
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-2843f77b25c3a9cc",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Suns Not Interested In Draymond Green If Bought Out By Wizards",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "denied",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-31T06:32:35.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289165/Suns-Not-Interested-In-Draymond-Green-If-Bought-Out-By-Wizards",
+      "playerIds": [
+        "6589"
+      ],
+      "teamIds": [
+        "21",
+        "27"
+      ],
+      "isOriginal": true,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-ab954e95412d034a",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Lakers Receive Draymond Green Update Amid ‘Serious’ Pursuit",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-31T11:11:53.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-draymond-green-update/",
+      "playerIds": [
+        "6589"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-7006d5eb2ff2f997",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "“That’s Your Job”: Rich Paul Admits He Warned Tristan Thompson to Fit In With LeBron James or Get Traded",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-31T11:35:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-legends-basketball-news-thats-your-job-rich-paul-admits-he-warned-tristan-thompson-to-fit-in-with-lebron-james-or-get-traded/",
+      "playerIds": [
+        "1966"
+      ],
+      "teamIds": [],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-f96ca7208103039a",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Hawks made the right decision not trading for Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "denied",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-31T13:00:00.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/hawks-made-decision-not-trading-130000287.html",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "1"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-e4f802128b6d5a2b",
+      "clusterId": "mv-trade-3147657-20261105",
+      "summary": "BOLD NY Knicks Trade Idea Emerges Sending Mikal Bridges to Charlotte Hornets in 3-Team Deal",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T14:28:52.000Z",
+      "sourceId": "reporter:bill-simmons",
+      "sourceLabel": "Sportsnaut, citing Bill Simmons (The Ringer)",
+      "reporterLabel": "Bill Simmons",
+      "sourceUrl": "https://sportsnaut.com/nba/new-york-knicks-charlotte-hornets-denver-nuggets-mikal-bridges-trade-idea",
+      "playerIds": [
+        "3147657"
+      ],
+      "teamIds": [
+        "18",
+        "30"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-af56928a56d54356",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Magic could consider Paolo Banchero in trade talks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T15:04:49.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "TalkBasket, citing Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://www.talkbasket.net/237492-magic-could-consider-paolo-banchero-in-trade-talks",
+      "playerIds": [
+        "4432573"
+      ],
+      "teamIds": [
+        "19"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-1cb8f62ac40df3fc",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA Minutes Report: Anthony Davis traded, Caleb Wilson returned, more",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T15:56:29.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/nba-minutes-report-anthony-davis-155629318.html",
+      "playerIds": [
+        "6583",
+        "5095151"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-ab8f34f6b1d6fc6e",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Warriors star rookie ‘messed up’ by Anthony Davis trade, pays tribute to Draymond Green",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-31T16:04:39.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/warriors-star-rookie-pays-tribute-160439436.html",
+      "playerIds": [
+        "6583",
+        "6589"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-5225aebce73bc100",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA rumors: What Wizards demanded from Timberwolves in Anthony Davis trade talks",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-31T17:20:42.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-rumors-what-wizards-demanded-from-timberwolves-in-anthony-davis-trade-talks",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "16",
+        "27"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-c2cf3897a2d038c0",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA rumors: Knicks looking at multiple Pelicans trade targets to help behind Karl-Anthony Towns",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-31T17:22:59.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-knicks-looking-multiple-pelicans-trade-targets-help-karl-anthony-towns",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "3",
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-75a65368bb8faf12",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Magic Mark 2 Players Safe From Trades But None Of Them Is Paolo Banchero",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T17:53:08.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Heavy, citing Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://heavy.com/sports/nba/orlando-magic/players-safe-from-trades-but-none-is-paolo-banchero/",
+      "playerIds": [
+        "4432573"
+      ],
+      "teamIds": [
+        "19"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -32164,7 +32650,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -32202,7 +32688,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -32211,7 +32697,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -32229,7 +32715,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -32247,7 +32733,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -32255,7 +32741,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -32275,7 +32761,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -32287,7 +32773,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -32295,7 +32781,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -32317,7 +32803,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -32325,7 +32811,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -32333,7 +32819,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -32341,7 +32827,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -32350,7 +32836,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -32360,7 +32846,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -32379,7 +32865,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -32387,7 +32873,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -32422,7 +32908,9 @@
         "3102531",
         "5175737",
         "3202",
-        "4395724"
+        "4395724",
+        "3032976",
+        "5095151"
       ],
       "outcome": "materialized",
       "resolvedAt": "2026-12-03T12:00:00.000Z",
@@ -32448,7 +32936,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -32456,7 +32944,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -32487,7 +32975,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -32515,7 +33003,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -32523,7 +33011,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -32541,7 +33029,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -32550,7 +33038,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4594268-20261028",
@@ -32558,7 +33046,7 @@
         "4594268"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
@@ -32583,7 +33071,7 @@
         "5211983"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4437244-20261029",
@@ -32601,7 +33089,7 @@
         "3907387"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-2991230-20261030",
@@ -32609,7 +33097,7 @@
         "2991230"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-30T22:11:29.600Z"
+      "resolvedAt": "2026-12-31T18:12:56.078Z"
     },
     {
       "clusterId": "mv-trade-4397688-20261030",
