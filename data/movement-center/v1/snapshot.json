@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2027-01-01",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2027-01-01T18:34:23.178Z",
+    "builtAt": "2027-01-01T22:21:41.843Z",
     "rosterPlayerCount": 508,
-    "headlinesScanned": 32604,
-    "latestHeadlineAt": "2027-01-01T18:13:53.000Z",
+    "headlinesScanned": 32668,
+    "latestHeadlineAt": "2027-01-01T22:19:04.000Z",
     "latestTransactionDate": "2026-12-31",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -104,7 +104,7 @@
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -1025,6 +1025,7 @@
         "mv-c2cf3897a2d038c0",
         "mv-f8d8f9375a1d3416",
         "mv-f0c9adcdeffc0bcb",
+        "mv-53935ae11002d99f",
         "mv-nba-tx-d7fc56e4cc462ef9~mv-trade-6442-20261001",
         "mv-nba-tx-d9a5b7abb056a984~mv-trade-6442-20261001",
         "mv-espn-tx-3754445243145519~mv-trade-6442-20261001",
@@ -2028,6 +2029,8 @@
         "mv-75a65368bb8faf12",
         "mv-11decc6de94fcff6",
         "mv-a5ec8e0cdefb74d9",
+        "mv-ef6f679d20feedec",
+        "mv-23257d3073feb269",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -3517,6 +3520,7 @@
         "mv-446321bdbedb638e",
         "mv-038c3cdd4bf1d3cd",
         "mv-172319d73f493b1b",
+        "mv-8c8eee2d7a2989bf",
         "mv-espn-tx-7d353f4b645bcff3~mv-trade-3907497-20261113",
         "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3907497-20261113"
       ],
@@ -4280,15 +4284,16 @@
     {
       "id": "mv-trade-3059319-20261207",
       "headline": "Andrew Wiggins: trade talk",
-      "primaryClaimId": "mv-00e640d035fb8b72",
+      "primaryClaimId": "mv-21cb5cb1295a9c69",
       "claimIds": [
         "mv-c0770e123b64c181",
-        "mv-00e640d035fb8b72"
+        "mv-00e640d035fb8b72",
+        "mv-21cb5cb1295a9c69"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-07T04:37:03.000Z",
-      "lastMeaningfulAt": "2026-12-16T17:21:33.000Z",
+      "lastMeaningfulAt": "2027-01-01T19:16:30.000Z",
       "linkedPlayerIds": [
         "3059319"
       ],
@@ -31210,6 +31215,111 @@
       "negotiationSpecificity": "contact"
     },
     {
+      "id": "mv-53935ae11002d99f",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Mavericks have not made Kyrie Irving available",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2027-01-01T18:59:11.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "TalkBasket, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://www.talkbasket.net/237738-mavericks-have-not-made-kyrie-irving-available",
+      "playerIds": [
+        "6442"
+      ],
+      "teamIds": [
+        "6"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-21cb5cb1295a9c69",
+      "clusterId": "mv-trade-3059319-20261207",
+      "summary": "4 Andrew Wiggins Trade Packages The Miami Heat Can Explore Following The Latest Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2027-01-01T19:16:30.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/4-andrew-wiggins-trade-packages-the-miami-heat-can-explore-following-the-latest-report",
+      "playerIds": [
+        "3059319"
+      ],
+      "teamIds": [
+        "14"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-ef6f679d20feedec",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA Rumors: Major Update on Sacramento Kings’ Pursuit of Julius Randle Trade with Brooklyn Nets",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2027-01-01T19:53:37.000Z",
+      "sourceId": "outlet:sportsnaut",
+      "sourceLabel": "Sportsnaut",
+      "sourceUrl": "https://sportsnaut.com/nba/nba-rumors-sacramento-kings-interest-julius-randle-trade",
+      "playerIds": [
+        "3064514"
+      ],
+      "teamIds": [
+        "17",
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-8c8eee2d7a2989bf",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "NBA rumors: Knicks linked to Dillon Brooks trade right before Suns destroyed them",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2027-01-01T20:55:25.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/new-york-knicks/nba-rumors-knicks-dillon-brooks-trade-suns",
+      "playerIds": [
+        "3155526"
+      ],
+      "teamIds": [
+        "18",
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-23257d3073feb269",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "NBA rumors: Nets insider drops hammer on Domantas Sabonis-Julius Randle trade with Kings",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2027-01-01T21:25:19.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-nets-insider-drops-hammer-domantas-sabonis-julius-randle-trade-kings",
+      "playerIds": [
+        "3064514",
+        "3155942"
+      ],
+      "teamIds": [
+        "17",
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -33763,7 +33873,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -33801,7 +33911,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-3062679-20260926",
@@ -33826,7 +33936,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -33844,7 +33954,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-6442-20261001",
@@ -33897,7 +34007,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -33905,7 +34015,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -33925,7 +34035,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -33937,7 +34047,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -33945,7 +34055,7 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-3133628-20261005",
@@ -33979,7 +34089,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -33987,7 +34097,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -33995,7 +34105,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -34003,7 +34113,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -34012,7 +34122,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -34022,7 +34132,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -34041,7 +34151,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -34049,7 +34159,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -34124,7 +34234,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -34132,7 +34242,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -34163,7 +34273,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -34191,7 +34301,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -34199,7 +34309,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -34217,7 +34327,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -34226,7 +34336,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4594268-20261028",
@@ -34234,7 +34344,7 @@
         "4594268"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
@@ -34259,7 +34369,7 @@
         "5211983"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4437244-20261029",
@@ -34277,7 +34387,7 @@
         "3907387"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-2991230-20261030",
@@ -34285,7 +34395,7 @@
         "2991230"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4397688-20261030",
@@ -34319,7 +34429,7 @@
         "4683778"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4683778-20261102",
@@ -34327,7 +34437,7 @@
         "4683778"
       ],
       "outcome": "expired",
-      "resolvedAt": "2027-01-01T18:34:23.178Z"
+      "resolvedAt": "2027-01-01T22:21:41.843Z"
     },
     {
       "clusterId": "mv-trade-4702384-20261108",

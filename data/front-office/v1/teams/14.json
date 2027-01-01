@@ -2,7 +2,7 @@
   "meta": {
     "methodologyVersion": "p18c2-1.0",
     "snapshotDate": "2027-01-01",
-    "retrievedAt": "2027-01-01T18:43:09.724Z",
+    "retrievedAt": "2027-01-01T22:26:13.865Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",

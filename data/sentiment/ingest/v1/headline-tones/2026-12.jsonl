@@ -12685,3 +12685,4 @@
 {"id":"news:c0ee8d657822bf3b:6589","store":"news","rowId":"c0ee8d657822bf3b","playerId":"6589","publishedAt":"2026-12-31T17:22:14.000Z","tone":1,"modelVersion":"headline-llama33-70b-v1","ratedAt":"2027-01-01T18:39:41.569Z"}
 {"id":"news:7807e6eaf67ef3dd:6589","store":"news","rowId":"7807e6eaf67ef3dd","playerId":"6589","publishedAt":"2026-12-31T22:14:10.000Z","tone":1,"modelVersion":"headline-llama33-70b-v1","ratedAt":"2027-01-01T18:39:42.892Z"}
 {"id":"news:a63941056e9cec4b:4709138","store":"news","rowId":"a63941056e9cec4b","playerId":"4709138","publishedAt":"2026-12-31T22:15:25.000Z","tone":-1,"modelVersion":"headline-llama33-70b-v1","ratedAt":"2027-01-01T18:39:46.183Z"}
+{"id":"news:0314d8f6164dfc55:5105817","store":"news","rowId":"0314d8f6164dfc55","playerId":"5105817","publishedAt":"2026-12-15T18:56:33.000Z","tone":0,"modelVersion":"headline-llama33-70b-v1","ratedAt":"2027-01-01T22:26:02.445Z"}
