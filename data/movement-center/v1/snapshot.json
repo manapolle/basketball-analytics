@@ -3,13 +3,13 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-31",
+    "snapshotDate": "2027-01-01",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-31T21:57:46.490Z",
+    "builtAt": "2027-01-01T18:34:23.178Z",
     "rosterPlayerCount": 508,
-    "headlinesScanned": 32339,
-    "latestHeadlineAt": "2026-12-31T21:56:50.000Z",
-    "latestTransactionDate": "2026-12-28",
+    "headlinesScanned": 32604,
+    "latestHeadlineAt": "2027-01-01T18:13:53.000Z",
+    "latestTransactionDate": "2026-12-31",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
       "Basketball News",
@@ -76,7 +76,7 @@
     },
     "outlet:realgm": {
       "label": "RealGM",
-      "credibility": 16
+      "credibility": 8
     },
     "outlet:nbc-sports-bay-area": {
       "label": "NBC Sports Bay Area",
@@ -100,7 +100,7 @@
     },
     "outlet:talkbasket": {
       "label": "TalkBasket",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
@@ -172,7 +172,7 @@
     },
     "outlet:essentiallysports": {
       "label": "EssentiallySports",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:brian-windhorst": {
       "label": "Brian Windhorst (ESPN)",
@@ -652,12 +652,16 @@
         "mv-fb60f94484086e75",
         "mv-d5beff3855a459c4",
         "mv-6d93b496c47f3d5c",
-        "mv-65e49fd49099b90b"
+        "mv-65e49fd49099b90b",
+        "mv-nba-tx-d7fc56e4cc462ef9",
+        "mv-nba-tx-d9a5b7abb056a984",
+        "mv-espn-tx-3754445243145519",
+        "mv-espn-tx-c317df925b4b1ee3"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-09-26T13:03:20.000Z",
-      "lastMeaningfulAt": "2026-12-27T21:14:17.000Z",
+      "lastMeaningfulAt": "2026-12-31T12:00:00.000Z",
       "linkedPlayerIds": [
         "3062679",
         "3136195",
@@ -673,7 +677,55 @@
         "15",
         "5",
         "27"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-31",
+        "sides": [
+          {
+            "teamId": "9",
+            "teamName": "Warriors",
+            "receives": [
+              {
+                "label": "Anthony Davis",
+                "playerId": "6583",
+                "fromTeamId": "27"
+              }
+            ]
+          },
+          {
+            "teamId": "27",
+            "teamName": "Wizards",
+            "receives": [
+              {
+                "label": "Moses Moody",
+                "playerId": "4432171",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "Kristaps Porziņģis",
+                "playerId": "3102531",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "Draymond Green",
+                "playerId": "6589",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "draft consideration",
+                "nonPlayer": true,
+                "fromTeamId": "9"
+              },
+              {
+                "label": "a 2032 first-round draft pick",
+                "nonPlayer": true,
+                "fromTeamId": "9"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Wizards. Reports had named the Knicks, the Lakers, the Bucks or the Cavaliers."
     },
     {
       "id": "mv-trade-4433621-20260928",
@@ -970,12 +1022,18 @@
         "mv-ab603ddd5dcb6785",
         "mv-ffe47a0136feccab",
         "mv-6afd8e943cb8bc0a",
-        "mv-c2cf3897a2d038c0"
+        "mv-c2cf3897a2d038c0",
+        "mv-f8d8f9375a1d3416",
+        "mv-f0c9adcdeffc0bcb",
+        "mv-nba-tx-d7fc56e4cc462ef9~mv-trade-6442-20261001",
+        "mv-nba-tx-d9a5b7abb056a984~mv-trade-6442-20261001",
+        "mv-espn-tx-3754445243145519~mv-trade-6442-20261001",
+        "mv-espn-tx-c317df925b4b1ee3~mv-trade-6442-20261001"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-31T17:22:59.000Z",
+      "lastMeaningfulAt": "2026-12-31T12:00:00.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1028,9 +1086,58 @@
         "5",
         "16",
         "3",
+        "17",
         "25",
         "23"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-31",
+        "sides": [
+          {
+            "teamId": "9",
+            "teamName": "Warriors",
+            "receives": [
+              {
+                "label": "Anthony Davis",
+                "playerId": "6583",
+                "fromTeamId": "27"
+              }
+            ]
+          },
+          {
+            "teamId": "27",
+            "teamName": "Wizards",
+            "receives": [
+              {
+                "label": "Moses Moody",
+                "playerId": "4432171",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "Kristaps Porziņģis",
+                "playerId": "3102531",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "Draymond Green",
+                "playerId": "6589",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "draft consideration",
+                "nonPlayer": true,
+                "fromTeamId": "9"
+              },
+              {
+                "label": "a 2032 first-round draft pick",
+                "nonPlayer": true,
+                "fromTeamId": "9"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Warriors. Reports had named the Mavericks, the Knicks, the Pistons, the Heat, the Lakers, the Grizzlies, the Jazz, the Raptors, the Hawks, the Clippers, the 76ers, the Suns, the Nuggets, the Celtics, the Bulls, the Trail Blazers, the Magic, the Bucks, the Spurs, the Cavaliers, the Timberwolves, the Pelicans or the Nets."
     },
     {
       "id": "mv-contract-4432241-20261001",
@@ -1274,12 +1381,16 @@
         "mv-1075a6f7192260ec",
         "mv-2d26905b75c3db32",
         "mv-9e18bcd0a08610a7",
-        "mv-0643e2bcf7805f83"
+        "mv-0643e2bcf7805f83",
+        "mv-nba-tx-d7fc56e4cc462ef9~mv-trade-3133628-20261005",
+        "mv-nba-tx-d9a5b7abb056a984~mv-trade-3133628-20261005",
+        "mv-espn-tx-3754445243145519~mv-trade-3133628-20261005",
+        "mv-espn-tx-c317df925b4b1ee3~mv-trade-3133628-20261005"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-10-05T23:59:00.000Z",
-      "lastMeaningfulAt": "2026-11-10T10:45:00.000Z",
+      "lastMeaningfulAt": "2026-12-31T12:00:00.000Z",
       "linkedPlayerIds": [
         "3133628",
         "3102531"
@@ -1290,7 +1401,55 @@
         "9",
         "15",
         "27"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-31",
+        "sides": [
+          {
+            "teamId": "9",
+            "teamName": "Warriors",
+            "receives": [
+              {
+                "label": "Anthony Davis",
+                "playerId": "6583",
+                "fromTeamId": "27"
+              }
+            ]
+          },
+          {
+            "teamId": "27",
+            "teamName": "Wizards",
+            "receives": [
+              {
+                "label": "Moses Moody",
+                "playerId": "4432171",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "Kristaps Porziņģis",
+                "playerId": "3102531",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "Draymond Green",
+                "playerId": "6589",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "draft consideration",
+                "nonPlayer": true,
+                "fromTeamId": "9"
+              },
+              {
+                "label": "a 2032 first-round draft pick",
+                "nonPlayer": true,
+                "fromTeamId": "9"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Wizards. Reports had named the Knicks or the Raptors."
     },
     {
       "id": "mv-contract-4683692-20261006",
@@ -1657,7 +1816,7 @@
     {
       "id": "mv-trade-4432816-20261013",
       "headline": "LaMelo Ball, Julius Randle and others: trade talk",
-      "primaryClaimId": "mv-ab8f34f6b1d6fc6e",
+      "primaryClaimId": "mv-a5ec8e0cdefb74d9",
       "claimIds": [
         "mv-9d063012845160d0",
         "mv-bed5ef87d7e300f5",
@@ -1868,6 +2027,7 @@
         "mv-5225aebce73bc100",
         "mv-75a65368bb8faf12",
         "mv-11decc6de94fcff6",
+        "mv-a5ec8e0cdefb74d9",
         "mv-espn-tx-7d353f4b645bcff3",
         "mv-espn-tx-c58fdf2e1fc1c354"
       ],
@@ -1908,7 +2068,8 @@
         "3202",
         "4395724",
         "3032976",
-        "5095151"
+        "5095151",
+        "5101761"
       ],
       "linkedTeamIds": [
         "16",
@@ -2032,19 +2193,24 @@
       "primaryClaimId": "mv-5771cd29f4e3f3c0",
       "claimIds": [
         "mv-dab3945f667dc615",
-        "mv-5771cd29f4e3f3c0"
+        "mv-5771cd29f4e3f3c0",
+        "mv-nba-tx-d7fc56e4cc462ef9~mv-contract-3102531-20261014",
+        "mv-nba-tx-d9a5b7abb056a984~mv-contract-3102531-20261014",
+        "mv-espn-tx-3754445243145519~mv-contract-3102531-20261014",
+        "mv-espn-tx-c317df925b4b1ee3~mv-contract-3102531-20261014"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-10-14T08:52:43.000Z",
-      "lastMeaningfulAt": "2026-11-03T16:45:52.000Z",
+      "lastMeaningfulAt": "2026-12-31T12:00:00.000Z",
       "linkedPlayerIds": [
         "3102531"
       ],
       "linkedTeamIds": [
         "9",
         "27"
-      ]
+      ],
+      "resolutionNote": "Traded to the Wizards before a new deal with the Warriors."
     },
     {
       "id": "mv-trade-4896372-20261016",
@@ -2847,12 +3013,16 @@
         "mv-ddec4ebbf872adcb",
         "mv-41def7271ace53aa",
         "mv-5fd90e631be1ee5f",
-        "mv-621f8356c992ad1f"
+        "mv-621f8356c992ad1f",
+        "mv-nba-tx-d7fc56e4cc462ef9~mv-trade-2595516-20261101",
+        "mv-nba-tx-d9a5b7abb056a984~mv-trade-2595516-20261101",
+        "mv-espn-tx-3754445243145519~mv-trade-2595516-20261101",
+        "mv-espn-tx-c317df925b4b1ee3~mv-trade-2595516-20261101"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-11-01T13:58:47.000Z",
-      "lastMeaningfulAt": "2026-12-30T22:26:50.000Z",
+      "lastMeaningfulAt": "2026-12-31T12:00:00.000Z",
       "linkedPlayerIds": [
         "2595516",
         "4066336",
@@ -2869,7 +3039,55 @@
         "11",
         "12",
         "27"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-31",
+        "sides": [
+          {
+            "teamId": "9",
+            "teamName": "Warriors",
+            "receives": [
+              {
+                "label": "Anthony Davis",
+                "playerId": "6583",
+                "fromTeamId": "27"
+              }
+            ]
+          },
+          {
+            "teamId": "27",
+            "teamName": "Wizards",
+            "receives": [
+              {
+                "label": "Moses Moody",
+                "playerId": "4432171",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "Kristaps Porziņģis",
+                "playerId": "3102531",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "Draymond Green",
+                "playerId": "6589",
+                "fromTeamId": "9"
+              },
+              {
+                "label": "draft consideration",
+                "nonPlayer": true,
+                "fromTeamId": "9"
+              },
+              {
+                "label": "a 2032 first-round draft pick",
+                "nonPlayer": true,
+                "fromTeamId": "9"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Wizards. Reports had named the Nets, the Kings, the Bulls, the Bucks, the Pelicans, the Jazz, the Pacers or the Clippers."
     },
     {
       "id": "mv-contract-4683778-20261102",
@@ -2879,7 +3097,7 @@
         "mv-130390198085c018"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-11-02T01:24:16.000Z",
       "lastMeaningfulAt": "2026-11-02T01:24:16.000Z",
       "linkedPlayerIds": [
@@ -2897,7 +3115,7 @@
         "mv-a44707019f5d7c18"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-11-02T10:08:24.000Z",
       "lastMeaningfulAt": "2026-11-02T10:08:24.000Z",
       "linkedPlayerIds": [
@@ -3295,6 +3513,10 @@
         "mv-ef605c19f7499f39",
         "mv-fcabcba75bea1a34",
         "mv-63e86b793c385da6",
+        "mv-110dadc2cd3a3e9d",
+        "mv-446321bdbedb638e",
+        "mv-038c3cdd4bf1d3cd",
+        "mv-172319d73f493b1b",
         "mv-espn-tx-7d353f4b645bcff3~mv-trade-3907497-20261113",
         "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3907497-20261113"
       ],
@@ -3312,7 +3534,10 @@
         "3155526",
         "6583",
         "4432158",
-        "6589"
+        "6589",
+        "3102531",
+        "2581184",
+        "4997537"
       ],
       "linkedTeamIds": [
         "3",
@@ -3325,8 +3550,8 @@
         "18",
         "17",
         "5",
-        "6",
-        "27"
+        "27",
+        "6"
       ],
       "deal": {
         "date": "2026-12-03",
@@ -3365,7 +3590,7 @@
           }
         ]
       },
-      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks, the Nets or the Cavaliers."
+      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks, the Nets, the Cavaliers or the Wizards."
     },
     {
       "id": "mv-trade-4251-20261114",
@@ -3850,6 +4075,7 @@
         "mv-73156d45eb21960a",
         "mv-4097e0c56ff88c2e",
         "mv-ffdebc2dbc68212b",
+        "mv-9571b2724a8c9527",
         "mv-nba-tx-c11d15616448d655~mv-trade-3936099-20261125",
         "mv-espn-tx-d2f7823aa7d1760e~mv-trade-3936099-20261125"
       ],
@@ -4480,20 +4706,22 @@
     {
       "id": "mv-trade-4065778-20261215",
       "headline": "Max Strus: trade talk",
-      "primaryClaimId": "mv-2604c29351ecea3f",
+      "primaryClaimId": "mv-3b03f96cf6ae63e8",
       "claimIds": [
-        "mv-2604c29351ecea3f"
+        "mv-2604c29351ecea3f",
+        "mv-3b03f96cf6ae63e8"
       ],
-      "evidenceClass": "rumored",
+      "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-15T17:45:47.000Z",
-      "lastMeaningfulAt": "2026-12-15T17:45:47.000Z",
+      "lastMeaningfulAt": "2027-01-01T10:30:02.000Z",
       "linkedPlayerIds": [
         "4065778"
       ],
       "linkedTeamIds": [
         "12",
-        "14"
+        "14",
+        "5"
       ]
     },
     {
@@ -4538,7 +4766,7 @@
     },
     {
       "id": "mv-trade-3934719-20261217",
-      "headline": "OG Anunoby and Naz Reid: trade talk",
+      "headline": "OG Anunoby, Naz Reid and others: trade talk",
       "primaryClaimId": "mv-711df4adbee1fafe",
       "claimIds": [
         "mv-240faa0bf2b08879",
@@ -4551,21 +4779,24 @@
         "mv-da01edc043d74814",
         "mv-3714371ed1865110",
         "mv-66edf5c5ed121752",
-        "mv-39c209d2363f8c2e"
+        "mv-39c209d2363f8c2e",
+        "mv-9258cfc6ab84bb75"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-17T13:07:55.000Z",
-      "lastMeaningfulAt": "2026-12-29T00:18:46.000Z",
+      "lastMeaningfulAt": "2027-01-01T12:50:00.000Z",
       "linkedPlayerIds": [
         "3934719",
-        "4396971"
+        "4396971",
+        "3062679"
       ],
       "linkedTeamIds": [
         "18",
         "13",
         "24",
         "10",
+        "21",
         "30"
       ]
     },
@@ -4795,19 +5026,21 @@
     {
       "id": "mv-trade-4396907-20261222",
       "headline": "Darius Garland: trade talk",
-      "primaryClaimId": "mv-5b2d502b90fb3552",
+      "primaryClaimId": "mv-1d76187905e3a147",
       "claimIds": [
-        "mv-5b2d502b90fb3552"
+        "mv-5b2d502b90fb3552",
+        "mv-1d76187905e3a147"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-12-22T17:00:46.000Z",
-      "lastMeaningfulAt": "2026-12-22T17:00:46.000Z",
+      "lastMeaningfulAt": "2027-01-01T01:00:00.000Z",
       "linkedPlayerIds": [
         "4396907"
       ],
       "linkedTeamIds": [
         "29",
+        "5",
         "12"
       ]
     },
@@ -5008,12 +5241,16 @@
       "primaryClaimId": "mv-865f6a39aa82b113",
       "claimIds": [
         "mv-75a7805f2adcafc9",
-        "mv-865f6a39aa82b113"
+        "mv-865f6a39aa82b113",
+        "mv-nba-tx-d7fc56e4cc462ef9~mv-contract-6589-20261230",
+        "mv-nba-tx-d9a5b7abb056a984~mv-contract-6589-20261230",
+        "mv-espn-tx-3754445243145519~mv-contract-6589-20261230",
+        "mv-espn-tx-c317df925b4b1ee3~mv-contract-6589-20261230"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-12-30T03:45:03.000Z",
-      "lastMeaningfulAt": "2026-12-31T00:00:18.000Z",
+      "lastMeaningfulAt": "2026-12-31T12:00:00.000Z",
       "linkedPlayerIds": [
         "6589"
       ],
@@ -5024,7 +5261,8 @@
         "20",
         "24",
         "27"
-      ]
+      ],
+      "resolutionNote": "Traded to the Wizards. Reports had named the Celtics, the Pistons, the Lakers, the 76ers or the Spurs."
     },
     {
       "id": "mv-trade-5105623-20261230",
@@ -30737,6 +30975,241 @@
       "isOriginal": false
     },
     {
+      "id": "mv-110dadc2cd3a3e9d",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Warriors and Wizards near Anthony Davis trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-31T22:32:47.000Z",
+      "sourceId": "reporter:jake-fischer",
+      "sourceLabel": "TalkBasket, citing Jake Fischer (The Stein Line)",
+      "reporterLabel": "Jake Fischer",
+      "sourceUrl": "https://www.talkbasket.net/237541-warriors-and-wizards-near-anthony-davis-trade",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9",
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-446321bdbedb638e",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Wizards Nearing Buyout With Kristaps Porzingis And Exploring Trade Market For Draymond Green",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-31T23:20:07.000Z",
+      "sourceId": "outlet:fadeaway-world",
+      "sourceLabel": "Fadeaway World",
+      "sourceUrl": "https://fadeawayworld.net/nba/wizards-nearing-buyout-with-kristaps-porzingis-and-exploring-trade-market-for-draymond-green",
+      "playerIds": [
+        "6589",
+        "3102531"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "framework"
+    },
+    {
+      "id": "mv-1d76187905e3a147",
+      "clusterId": "mv-trade-4396907-20261222",
+      "summary": "Darius Garland acknowledges trade from Cavs was ‘right decision’ for everyone",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2027-01-01T01:00:00.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/darius-garland-acknowledges-trade-cavs-010000327.html",
+      "playerIds": [
+        "4396907"
+      ],
+      "teamIds": [
+        "5"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-038c3cdd4bf1d3cd",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Wizards Waive Anthony Gill, Tristan Vukcevic To Complete Anthony Davis Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2027-01-01T06:24:32.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289178/Wizards-Waive-Anthony-Gill-Tristan-Vukcevic-To-Complete-Anthony-Davis-Trade",
+      "playerIds": [
+        "6583",
+        "2581184",
+        "4997537"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-3b03f96cf6ae63e8",
+      "clusterId": "mv-trade-4065778-20261215",
+      "summary": "Max Strus opens up about Cavaliers trade: ‘It kind of sucks’",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2027-01-01T10:30:02.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/237661-max-strus-opens-up-about-cavaliers-trade-it-kind-of-sucks",
+      "playerIds": [
+        "4065778"
+      ],
+      "teamIds": [
+        "5"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-a5ec8e0cdefb74d9",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Kings’ Domantas Sabonis won’t like what Mikel Brown Jr. said about him amid Nets trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2027-01-01T12:36:03.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/sacramento-kings/kings-news-domantas-sabonis-like-mikel-brown-comment-nets-win",
+      "playerIds": [
+        "3155942",
+        "5101761"
+      ],
+      "teamIds": [
+        "17",
+        "23"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-9258cfc6ab84bb75",
+      "clusterId": "mv-trade-3934719-20261217",
+      "summary": "$86M Suns Star Linked to Knicks Amid Question Mark Over OG Anunoby & Josh Hart’s Future",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2027-01-01T12:50:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-eighty-six-million-phoenix-suns-star-linked-to-new-york-knicks-amid-question-mark-over-og-anunoby-josh-harts-future/",
+      "playerIds": [
+        "3062679",
+        "3934719"
+      ],
+      "teamIds": [
+        "18",
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-9571b2724a8c9527",
+      "clusterId": "mv-trade-3936099-20261125",
+      "summary": "Chicago Bulls’ Jalen Smith Drawing Trade Interest From as Many as 10 NBA Teams",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2027-01-01T13:36:05.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/chicago-bulls/chicago-bulls-jalen-smith-drawing-trade-interest-from-as-many-as-10-nba-teams/",
+      "playerIds": [
+        "4397189"
+      ],
+      "teamIds": [
+        "4"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-172319d73f493b1b",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Knicks Have Shown Interest In Dillon Brooks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2027-01-01T13:51:38.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289179/Knicks-Have-Shown-Interest-In-Dillon-Brooks",
+      "playerIds": [
+        "3155526"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-f8d8f9375a1d3416",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Trade Rumors: Buying for Cooper Flagg, Grizzlies Decision, Knicks Target & More",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2027-01-01T13:56:00.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/new-york-knicks/nba-trade-rumors-buying-for-cooper-flagg-grizzlies-decision-knicks-target-more/",
+      "playerIds": [
+        "5041939",
+        "5105817"
+      ],
+      "teamIds": [
+        "18",
+        "29"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-f0c9adcdeffc0bcb",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Nets not interested in Domantas Sabonis trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "denied",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2027-01-01T15:06:59.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/237697-nets-not-interested-in-domantas-sabonis-trade",
+      "playerIds": [
+        "3155942"
+      ],
+      "teamIds": [
+        "17"
+      ],
+      "isOriginal": true,
+      "negotiationSpecificity": "contact"
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -30905,6 +31378,98 @@
       "isOriginal": true
     },
     {
+      "id": "mv-nba-tx-d7fc56e4cc462ef9",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Acquired forward Anthony Davis from Washington Wizards in exchange for guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d9a5b7abb056a984",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Acquired guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration from Golden State Warriors in exchange for forward Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-3754445243145519",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c317df925b4b1ee3",
+      "clusterId": "mv-trade-3062679-20260926",
+      "summary": "Acquired C Anthony Davis from Washington in exchange for Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-nba-tx-2dfd265ed33302ce",
       "clusterId": "mv-contract-4433629-20260930",
       "summary": "Signed guard Ryan Nembhard to a Two-Way Contract.",
@@ -30921,6 +31486,98 @@
       ],
       "teamIds": [
         "7"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d7fc56e4cc462ef9~mv-trade-6442-20261001",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Acquired forward Anthony Davis from Washington Wizards in exchange for guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d9a5b7abb056a984~mv-trade-6442-20261001",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Acquired guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration from Golden State Warriors in exchange for forward Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-3754445243145519~mv-trade-6442-20261001",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c317df925b4b1ee3~mv-trade-6442-20261001",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Acquired C Anthony Davis from Washington in exchange for Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
       ],
       "isOriginal": true
     },
@@ -30958,6 +31615,98 @@
       "sourceUrl": "/offseason",
       "playerIds": [
         "4709138"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d7fc56e4cc462ef9~mv-trade-3133628-20261005",
+      "clusterId": "mv-trade-3133628-20261005",
+      "summary": "Acquired forward Anthony Davis from Washington Wizards in exchange for guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d9a5b7abb056a984~mv-trade-3133628-20261005",
+      "clusterId": "mv-trade-3133628-20261005",
+      "summary": "Acquired guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration from Golden State Warriors in exchange for forward Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-3754445243145519~mv-trade-3133628-20261005",
+      "clusterId": "mv-trade-3133628-20261005",
+      "summary": "Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c317df925b4b1ee3~mv-trade-3133628-20261005",
+      "clusterId": "mv-trade-3133628-20261005",
+      "summary": "Acquired C Anthony Davis from Washington in exchange for Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
       ],
       "teamIds": [
         "9"
@@ -31063,6 +31812,98 @@
       ],
       "teamIds": [
         "2"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d7fc56e4cc462ef9~mv-contract-3102531-20261014",
+      "clusterId": "mv-contract-3102531-20261014",
+      "summary": "Acquired forward Anthony Davis from Washington Wizards in exchange for guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d9a5b7abb056a984~mv-contract-3102531-20261014",
+      "clusterId": "mv-contract-3102531-20261014",
+      "summary": "Acquired guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration from Golden State Warriors in exchange for forward Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-3754445243145519~mv-contract-3102531-20261014",
+      "clusterId": "mv-contract-3102531-20261014",
+      "summary": "Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c317df925b4b1ee3~mv-contract-3102531-20261014",
+      "clusterId": "mv-contract-3102531-20261014",
+      "summary": "Acquired C Anthony Davis from Washington in exchange for Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
       ],
       "isOriginal": true
     },
@@ -31321,6 +32162,98 @@
       ],
       "teamIds": [
         "17"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d7fc56e4cc462ef9~mv-trade-2595516-20261101",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Acquired forward Anthony Davis from Washington Wizards in exchange for guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d9a5b7abb056a984~mv-trade-2595516-20261101",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Acquired guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration from Golden State Warriors in exchange for forward Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-3754445243145519~mv-trade-2595516-20261101",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c317df925b4b1ee3~mv-trade-2595516-20261101",
+      "clusterId": "mv-trade-2595516-20261101",
+      "summary": "Acquired C Anthony Davis from Washington in exchange for Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
       ],
       "isOriginal": true
     },
@@ -31783,6 +32716,98 @@
       ],
       "teamIds": [
         "22"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d7fc56e4cc462ef9~mv-contract-6589-20261230",
+      "clusterId": "mv-contract-6589-20261230",
+      "summary": "Acquired forward Anthony Davis from Washington Wizards in exchange for guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-nba-tx-d9a5b7abb056a984~mv-contract-6589-20261230",
+      "clusterId": "mv-contract-6589-20261230",
+      "summary": "Acquired guard Moses Moody, forward Kristaps Porzingis, forward Draymond Green and draft consideration from Golden State Warriors in exchange for forward Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:nba-player-movement",
+      "sourceLabel": "Player movement log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-3754445243145519~mv-contract-6589-20261230",
+      "clusterId": "mv-contract-6589-20261230",
+      "summary": "Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c317df925b4b1ee3~mv-contract-6589-20261230",
+      "clusterId": "mv-contract-6589-20261230",
+      "summary": "Acquired C Anthony Davis from Washington in exchange for Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "6583",
+        "6589",
+        "3102531",
+        "4432171"
+      ],
+      "teamIds": [
+        "9"
       ],
       "isOriginal": true
     },
@@ -32738,7 +33763,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -32776,7 +33801,23 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
+    },
+    {
+      "clusterId": "mv-trade-3062679-20260926",
+      "playerIds": [
+        "3062679",
+        "3136195",
+        "3102531",
+        "3975",
+        "6589",
+        "3934672"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-31T12:00:00.000Z",
+      "transactionRef": "espn-tx-c317df925b4b1ee3",
+      "note": "Traded to the Wizards. Reports had named the Knicks, the Lakers, the Bucks or the Cavaliers.",
+      "suppressTradeSpeculation": true
     },
     {
       "clusterId": "mv-trade-4433621-20260928",
@@ -32785,7 +33826,7 @@
         "6583"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -32803,7 +33844,42 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
+    },
+    {
+      "clusterId": "mv-trade-6442-20261001",
+      "playerIds": [
+        "6442",
+        "6583",
+        "5041939",
+        "5105817",
+        "6430",
+        "6589",
+        "4277905",
+        "3112335",
+        "3136195",
+        "3102531",
+        "4395725",
+        "3059318",
+        "1966",
+        "3917376",
+        "4278073",
+        "3448",
+        "4432171",
+        "4701208",
+        "6450",
+        "3155942",
+        "3934672",
+        "3975",
+        "3064440",
+        "4066328",
+        "4065648"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-31T12:00:00.000Z",
+      "transactionRef": "espn-tx-c317df925b4b1ee3",
+      "note": "Traded to the Warriors. Reports had named the Mavericks, the Knicks, the Pistons, the Heat, the Lakers, the Grizzlies, the Jazz, the Raptors, the Hawks, the Clippers, the 76ers, the Suns, the Nuggets, the Celtics, the Bulls, the Trail Blazers, the Magic, the Bucks, the Spurs, the Cavaliers, the Timberwolves, the Pelicans or the Nets.",
+      "suppressTradeSpeculation": true
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -32821,7 +33897,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -32829,7 +33905,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -32849,7 +33925,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-6589-20261005",
@@ -32861,7 +33937,7 @@
         "4277922"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4278078-20261005",
@@ -32869,7 +33945,19 @@
         "4278078"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
+    },
+    {
+      "clusterId": "mv-trade-3133628-20261005",
+      "playerIds": [
+        "3133628",
+        "3102531"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-31T12:00:00.000Z",
+      "transactionRef": "espn-tx-c317df925b4b1ee3",
+      "note": "Traded to the Wizards. Reports had named the Knicks or the Raptors.",
+      "suppressTradeSpeculation": true
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -32891,7 +33979,7 @@
         "4683678"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-4432247-20261009",
@@ -32899,7 +33987,7 @@
         "4432247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-3059318-20261009",
@@ -32907,7 +33995,7 @@
         "3059318"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-6450-20261010",
@@ -32915,7 +34003,7 @@
         "6450"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-6430-20261011",
@@ -32924,7 +34012,7 @@
         "4066259"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4432907-20261011",
@@ -32934,7 +34022,7 @@
         "5104155"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-4712849-20261012",
@@ -32953,7 +34041,7 @@
         "4431823"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4683692-20261012",
@@ -32961,7 +34049,7 @@
         "4683692"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4432816-20261013",
@@ -32998,7 +34086,8 @@
         "3202",
         "4395724",
         "3032976",
-        "5095151"
+        "5095151",
+        "5101761"
       ],
       "outcome": "materialized",
       "resolvedAt": "2026-12-03T12:00:00.000Z",
@@ -33017,6 +34106,17 @@
       "suppressTradeSpeculation": false
     },
     {
+      "clusterId": "mv-contract-3102531-20261014",
+      "playerIds": [
+        "3102531"
+      ],
+      "outcome": "did_not_materialize",
+      "resolvedAt": "2026-12-31T12:00:00.000Z",
+      "transactionRef": "espn-tx-c317df925b4b1ee3",
+      "note": "Traded to the Wizards before a new deal with the Warriors.",
+      "suppressTradeSpeculation": false
+    },
+    {
       "clusterId": "mv-trade-4896372-20261016",
       "playerIds": [
         "4896372",
@@ -33024,7 +34124,7 @@
         "4684272"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4701208-20261016",
@@ -33032,7 +34132,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-2991043-20261016",
@@ -33063,7 +34163,7 @@
         "4871141"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-4601023-20261018",
@@ -33091,7 +34191,7 @@
         "4397233"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-3975-20261022",
@@ -33099,7 +34199,7 @@
         "3975"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-contract-4897943-20261022",
@@ -33117,7 +34217,7 @@
         "4395628"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-5060631-20261025",
@@ -33126,7 +34226,7 @@
         "5113969"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4594268-20261028",
@@ -33134,7 +34234,7 @@
         "4594268"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-3112335-20261028",
@@ -33159,7 +34259,7 @@
         "5211983"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4437244-20261029",
@@ -33177,7 +34277,7 @@
         "3907387"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-2991230-20261030",
@@ -33185,7 +34285,7 @@
         "2991230"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-31T21:57:46.490Z"
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4397688-20261030",
@@ -33199,6 +34299,35 @@
       "transactionRef": "nba-tx-0fe19ce661df6537",
       "note": "Traded to the Nets. Reports had named the Thunder, the Kings, the Pistons, the Suns, the Celtics, the Warriors, the Heat, the Knicks or the Lakers.",
       "suppressTradeSpeculation": true
+    },
+    {
+      "clusterId": "mv-trade-2595516-20261101",
+      "playerIds": [
+        "2595516",
+        "4066336",
+        "3102531"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-31T12:00:00.000Z",
+      "transactionRef": "espn-tx-c317df925b4b1ee3",
+      "note": "Traded to the Wizards. Reports had named the Nets, the Kings, the Bulls, the Bucks, the Pelicans, the Jazz, the Pacers or the Clippers.",
+      "suppressTradeSpeculation": true
+    },
+    {
+      "clusterId": "mv-contract-4683778-20261102",
+      "playerIds": [
+        "4683778"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
+    },
+    {
+      "clusterId": "mv-trade-4683778-20261102",
+      "playerIds": [
+        "4683778"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2027-01-01T18:34:23.178Z"
     },
     {
       "clusterId": "mv-trade-4702384-20261108",
@@ -33254,12 +34383,15 @@
         "3155526",
         "6583",
         "4432158",
-        "6589"
+        "6589",
+        "3102531",
+        "2581184",
+        "4997537"
       ],
       "outcome": "partially_materialized",
       "resolvedAt": "2026-12-03T12:00:00.000Z",
       "transactionRef": "espn-tx-c58fdf2e1fc1c354",
-      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks, the Nets or the Cavaliers.",
+      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz, the Celtics, the Knicks, the Nets, the Cavaliers or the Wizards.",
       "suppressTradeSpeculation": true
     },
     {
@@ -33363,6 +34495,17 @@
       "outcome": "materialized",
       "resolvedAt": "2026-12-25T12:00:00.000Z",
       "transactionRef": "nba-tx-9c06d46d1a370c91",
+      "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-contract-6589-20261230",
+      "playerIds": [
+        "6589"
+      ],
+      "outcome": "did_not_materialize",
+      "resolvedAt": "2026-12-31T12:00:00.000Z",
+      "transactionRef": "espn-tx-c317df925b4b1ee3",
+      "note": "Traded to the Wizards. Reports had named the Celtics, the Pistons, the Lakers, the 76ers or the Spurs.",
       "suppressTradeSpeculation": false
     },
     {
